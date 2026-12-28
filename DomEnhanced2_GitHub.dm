@@ -2940,7 +2940,7 @@
 #dmg 17
 #att 3
 #def 5
-#len 2
+#len 3 -- +1 from size
 #slash
 #magic
 #bonus
@@ -3263,12 +3263,14 @@
 #newweapon 1828 -- Bright Sword
 #copyweapon 472
 #name "Bright Sword"
+#len 2 -- +1 from size
 #bonus
 #end
 
 #newweapon 1829 -- Bright Sword ragnarok
 #copyweapon 472
 #name "Bright Sword"
+#len 2 -- +1 from size
 #bonus
 #armorpiercing
 #secondaryeffectalways 541 -- area fire
@@ -5705,6 +5707,11 @@
 #magicarmor
 #end
 
+#newarmor 583 -- Muttering Shield
+#copyarmor 61 -- Eye Shield
+#name "Muttering Shield"
+#end
+
 
 
 -- END OF NEW ARMORS
@@ -7410,6 +7417,7 @@
 #magicboost 2 -5 -- - Only knows Fire magic in Summer
 #magicboost 3 -5 -- /
 #forestsurvival
+#spiritsight
 #yearturn 5
 #decscale 2  -- Spread Heat
 #heal
@@ -9003,7 +9011,7 @@
 #prec 8
 #ap 13
 #mapmove 18
-#enc 3
+#enc 0
 #bird
 #eyes 2
 #itemslots 8192 -- Just the head slot, 'cause it's a head
@@ -9617,7 +9625,7 @@
 #spr2 "goldenhorde/tatthorse2.tga"
 #unmountedspr1 "goldenhorde/un_tatthorse.tga"
 #unmountedspr2 "goldenhorde/un_tatthorse2.tga"
-#descr "In Tartary the secrets of ritual tattooing have been passed down from the Sauromatian tribes. In most tribes only the most noble members are tattooed, however in the Pazyryk tribe all warriors receive ritual tattoos upon coming of age. The number of tattoos represent standing in society and more prominent warriors are covered in dark etchings. These tattoos can be awoken by a Shaman to provide protection and speed. These warriors are skilled in night riding and often scout ahead of the main armies of Tartary. Pazyryk can only be recruited in a province containing a Böö."
+#descr "In Tartary the secrets of ritual tattooing have been passed down from the Sauromatian tribes. In most tribes only the most noble members are tattooed, however in the Pazyryk tribe all warriors receive ritual tattoos upon coming of age. The number of tattoos represent standing in society and more prominent warriors are covered in dark etchings. These tattoos can be awoken by a Shaman to provide protection and riding skill. These warriors are skilled in night riding and often scout ahead of the main armies of Tartary. Pazyryk can only be recruited in a province containing a Böö."
 --#gcost 25
 --#rcost 1
 #rpcost 12
@@ -9724,7 +9732,7 @@
 #spr2 "goldenhorde/noyan2.tga"
 #unmountedspr1 "goldenhorde/un_noyan.tga"
 #unmountedspr2 "goldenhorde/un_noyan2.tga"
-#descr "A Noyan is a tribal ruler and military commander. Noyan rule over several tribes and carry out the orders of the Khans in times of war. Several tribes practice head binding or scarification to mark out the noble families, and in most tribes these families are ritually tattooed. The number and prominence of tattoos represent standing in society and often relate to the deeds of their owner. These tattoos can be awoken by a Shaman to provide protection and speed."
+#descr "A Noyan is a tribal ruler and military commander. Noyan rule over several tribes and carry out the orders of the Khans in times of war. Several tribes practice head binding or scarification to mark out the noble families, and in most tribes these families are ritually tattooed. The number and prominence of tattoos represent standing in society and often relate to the deeds of their owner. These tattoos can be awoken by a Shaman to provide protection and riding skill."
 #gcost 85
 #mor 12
 #prec 10
@@ -9750,7 +9758,7 @@
 #spr2 "goldenhorde/tkhan2.tga"
 #unmountedspr1 "goldenhorde/un_kheshig.tga"
 #unmountedspr2 "goldenhorde/un_kheshig2.tga"
-#descr "The Khans are the leaders of the steppes tribes and are skilled horsemen and warriors. Several tribes practice head binding or scarification to mark out the noble families, and in most tribes these families are ritually tattooed. These tattoos can be awoken by a Shaman to provide protection and speed. The Khans often fight side by side with the warriors, their bravery and skill inspiring the troops to heroic deeds. Barbarian horsemen will appear each month to serve their Khan."
+#descr "The Khans are the leaders of the steppes tribes and are skilled horsemen and warriors. Several tribes practice head binding or scarification to mark out the noble families, and in most tribes these families are ritually tattooed. These tattoos can be awoken by a Shaman to provide protection and riding skill. The Khans often fight side by side with the warriors, their bravery and skill inspiring the troops to heroic deeds. Barbarian horsemen will appear each month to serve their Khan."
 #gcost 10030
 #prec 10
 #mor 14
@@ -9925,7 +9933,7 @@
 #spr2 "goldenhorde/darkhad2.tga"
 #unmountedspr1 "goldenhorde/un_darkhad.tga"
 #unmountedspr2 "goldenhorde/un_darkhad2.tga"
-#descr "The Darkhad are a group of elite sacred warriors tasked with guarding the souls of the Khans after death. Tradition dictates that the body of a Khan must be buried in the Ikh Khorig, a secluded area sacred to the Tatars. The Darkhad live here, guarding this area fiercely against intrusion by all others and thus protecting the resting place of the Khans. In battle they ride specially bred horses wearing headgear fashioned to mimic the stag, the creature of the underworld that takes spirits to their rest. Several tribes practice head binding or scarification to mark out the noble families, and in most tribes these families are ritually tattooed. The number and prominence of tattoos represent standing in society and often relate to the deeds of their owner. These tattoos can be awoken by a Shaman to provide protection and speed. The Darkhad and their task are sacred to the Tatars."
+#descr "The Darkhad are a group of elite sacred warriors tasked with guarding the souls of the Khans after death. Tradition dictates that the body of a Khan must be buried in the Ikh Khorig, a secluded area sacred to the Tatars. The Darkhad live here, guarding this area fiercely against intrusion by all others and thus protecting the resting place of the Khans. In battle they ride specially bred horses wearing headgear fashioned to mimic the stag, the creature of the underworld that takes spirits to their rest. Several tribes practice head binding or scarification to mark out the noble families, and in most tribes these families are ritually tattooed. The number and prominence of tattoos represent standing in society and often relate to the deeds of their owner. These tattoos can be awoken by a Shaman to provide protection and riding skill. The Darkhad and their task are sacred to the Tatars."
 #gcost 50
 --#rcost 10
 #rpcost 36
@@ -18616,7 +18624,7 @@ Leonardo is not a greedy man and cares little for material wealth, being only in
 #name "Spirit Dancer"
 #spr1 "gondwana/dancer.tga"
 #spr2 "gondwana/dancer2.tga"
-#descr "The Shamans of Gondwana perform elaborate dances that allow them to enter a powerful trance state. These dances can last for many hours and are accompanied by specially trained Spirit Dancers. These women perform special rhythmic songs and dances to aid the Shaman in reaching the spirit world. Spirit Dancers will automatically enter chorus communions in combat, ready to lend their strength to the shamans and are otherwise inactive during the battle. They will dance until they collapse, exhausted and will then leave the communion. Cost 32 RP."
+#descr "The Shamans of Gondwana perform elaborate dances that allow them to enter a powerful trance state. These dances can last for many hours and are accompanied by specially trained Spirit Dancers. These women perform special rhythmic songs and dances to aid the Shaman in reaching the spirit world. Spirit Dancers will automatically enter chorus communions in combat, ready to lend their strength to the shamans and are otherwise inactive during the battle. They will dance until they collapse, exhausted, and even then the shamans can continue to draw upon their strength. This can be fatal. Cost 32 RP."
 #gcost 50
 #reclimit 1
 #mr 12
@@ -25718,6 +25726,7 @@ The Pantokrator beheld this slight, and called Iblis sinner, and banished him to
 #fixedname "Zhi Ming"
 #holy
 #amphibian
+#trample
 #homerealm 0
 #gcost 0
 #winterpower 25
@@ -26465,7 +26474,7 @@ The Pantokrator beheld this slight, and called Iblis sinner, and banished him to
 #name "Magma Spirit"
 #spr1 "magicenhanced/eemagma.tga"
 #spr2 "magicenhanced/eemagma2.tga"
-#descr "This is a creature of living magma raised by Abysians through the power of Rhuax. These creatures are seen as a sacred reminder of the heritage of the Abysian people and are revered. They are surrounded by a hellish heat and are dangerous to those unable to resist the flames. Barely humanoid they do not wield weapons or armor, however they have an innate understanding of the magics of Earth and Fire."
+#descr "This is a creature of living magma raised by Abysians through the power of Rhuax. These creatures are seen as a sacred reminder of the heritage of the Abysian people and are revered. They are surrounded by a hellish heat and are dangerous to those unable to resist the flames. Barely humanoid they do not wield weapons or armor, however they have an innate understanding of the magics of Earth and Fire. In warm lands they will be more difficult to harm, however the cold will make them brittle."
 #djinn
 #hp 23
 #str 16
@@ -26495,6 +26504,7 @@ The Pantokrator beheld this slight, and called Iblis sinner, and banished him to
 #clearweapons
 #weapon 229 -- Flame Strike
 #weapon 1921 -- Magma Bolts
+#icenatprot -1
 #end
 
 #newmonster 7314
@@ -26668,6 +26678,7 @@ The Pantokrator beheld this slight, and called Iblis sinner, and banished him to
 
 #newmonster 7328
 #copystats 2194  -- Draugadrott
+#shapechange 0
 #copyspr 2194  -- Draugadrott
 #name "Draug"
 #descr "This Draug is a dead hero brought back from the land of Hel by dark magic. The draug is a corporeal undead van. This body is incredibly strong and retains all of its magical powers. Draugar stink of decay and rotting flesh and are surrounded by the ice cold winds of Hel."
@@ -26760,7 +26771,6 @@ The Pantokrator beheld this slight, and called Iblis sinner, and banished him to
 #end
 
 #newmonster 7331
-#copystats 2192
 #copyspr 2192
 #name "Draugherse"
 #descr "The Draugherse is an ancient Vanir returned from Hel to walk the earth once more as a corporeal undead van. They are incredibly strong and retain limited magical powers. Draugar stink of decay and rotting flesh and are surrounded by the ice cold winds of Hel. They do not like to command the living and prefer the company of their dead fellows."
@@ -26803,7 +26813,6 @@ The Pantokrator beheld this slight, and called Iblis sinner, and banished him to
 #end
 
 #newmonster 7319
-#copystats 2192
 #copyspr 2192
 #name "Draugherse"
 #descr "The Draugherse is an ancient Vanir returned from Hel to walk the earth once more as a corporeal undead van. They are incredibly strong and retain limited magical powers. Draugar stink of decay and rotting flesh and are surrounded by the ice cold winds of Hel. They do not like to command the living and prefer the company of their dead fellows."
@@ -27287,11 +27296,11 @@ The Pantokrator beheld this slight, and called Iblis sinner, and banished him to
 #copystats 545  -- Shark Knight
 #spr1 "magicenhanced/eeffish.tga"
 #spr2 "magicenhanced/eeffish2.tga"
-#unmountedspr1 "magicenhanced/un_eeffish.tga"
-#unmountedspr2 "magicenhanced/un_eeffish2.tga"
 #clearweapons
 #cleararmor
 #clearspec
+#unmountedspr1 "magicenhanced/un_eeffish.tga"
+#unmountedspr2 "magicenhanced/un_eeffish2.tga"
 #name "Knight of the Volans"
 #descr "Life underneath the waves corresponds in many ways to that on dry land. The people of the undersea kingdoms have their own deities and celestial beings. One such are the Knights of the Volans, celestial warriors riding great fish that can swim through the air as easily as the water. The Knights are sacred to the people of Pelagia."
 #gcost 0
@@ -27341,11 +27350,11 @@ The Pantokrator beheld this slight, and called Iblis sinner, and banished him to
 #copystats 545  -- Shark Knight
 #spr1 "magicenhanced/eeffish.tga"
 #spr2 "magicenhanced/eeffish2.tga"
-#unmountedspr1 "magicenhanced/un_eeffish.tga"
-#unmountedspr2 "magicenhanced/un_eeffish2.tga"
 #clearweapons
 #cleararmor
 #clearspec
+#unmountedspr1 "magicenhanced/un_eeffish.tga"
+#unmountedspr2 "magicenhanced/un_eeffish2.tga"
 #name "Volans Knight Commander"
 #descr "Life underneath the waves corresponds in many ways to that on dry land. The people of the undersea kingdoms have their own deities and celestial beings. One such are the Knights of the Volans, celestial warriors riding great fish that can swim through the air as easily as the water. The Knights are sacred to the people of Pelagia. Knight Commanders lead the Knights of the Volans in their conquest of the mortal realm."
 #gcost 0
@@ -28096,6 +28105,7 @@ The Pantokrator beheld this slight, and called Iblis sinner, and banished him to
 #weapon 29  -- Claw
 #weapon 274 -- Enslave Mind
 #magicbeing
+#amphibian
 #magicskill 4 3 -- S
 #researchbonus 6
 #voidsanity 10
@@ -28414,9 +28424,10 @@ The Pantokrator beheld this slight, and called Iblis sinner, and banished him to
 #newmonster 7406
 #copystats 640  -- Magma Child
 #copyspr 640  -- Magma Child
-#descr "Magma children are beings composed of fire and molten rock. They serve Rhuax, one of the Kings of Elemental Fire and are sacred to the Abysian people."
+#descr "Magma children are beings composed of fire and molten rock. They serve Rhuax, one of the Kings of Elemental Fire and are sacred to the Abysian people. In warm lands they will be more difficult to harm, however the cold will make them brittle."
 #djinn
 #holy
+#icenatprot -1
 #end
 
 #newmonster 7407
@@ -30978,6 +30989,7 @@ While in the form of an old man, all paths are increased and allows the use of N
 #att 12
 #def 15
 #ap 12
+#enc 0
 #fireres -5
 #undead
 #spiritsight
@@ -32823,7 +32835,7 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #spr1 "magicenhanced/eeparamagma.tga"
 #spr2 "magicenhanced/eeparamagma2.tga"
 #name "Magma Warrior"
-#descr "This is a warrior summoned from the Para-elemental planes. Where the realms of Fire and Earth meet are the Endless Caverns of Magma. Magma Warriors have bodies composed of burning hot rock and are reminiscent of Abysians. They radiate constant heat and their weapons are always aflame. Para-elemental warriors are mindless magical beings and must be led by a mage."
+#descr "This is a warrior summoned from the Para-elemental planes. Where the realms of Fire and Earth meet are the Endless Caverns of Magma. Magma Warriors have bodies composed of burning hot rock and are reminiscent of Abysians. They radiate constant heat and their weapons are always aflame. Para-elemental warriors are mindless magical beings and must be led by a mage. In warm lands they will be more difficult to harm, however the cold will make them brittle."
 #gcost 0
 #prot 15
 #hp 15
@@ -32848,6 +32860,7 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #weapon 1641 -- Magma Axe
 #armor 143 -- Stone Shield
 #poisonres 25
+#icenatprot -1
 #end
 
 #newmonster 7610
@@ -35025,6 +35038,7 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #berserk 3
 #mr 18
 #mor 18
+#enc 0
 #flying
 #itemslots 860678
 #coldres 25
@@ -36551,10 +36565,10 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #name "Praefectus"
 #spr1 "magicenhanced/decurionb.tga"
 #spr2 "magicenhanced/decurionb2.tga"
-#unmountedspr1 "magicenhanced/un_decurion.tga"
-#unmountedspr2 "magicenhanced/un_decurion2.tga"
 #descr "Praefectus are commanders of the Imperial cavalry. Only the most able commanders are chosen for the task and only candidates with political backing, strong personalities and exceptional skill will receive the honor. These able men command great respect from their soldiers and will inspire them to great deeds."
 #clearspec
+#unmountedspr1 "magicenhanced/un_decurion.tga"
+#unmountedspr2 "magicenhanced/un_decurion2.tga"
 #clearmagic
 #mountmnr 3515 -- war horse
 #mountedinspector
@@ -41366,6 +41380,7 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #undead
 #demon
 #flying
+#trample
 #popkill 1
 #startage 200
 #maxage 600
@@ -44400,7 +44415,7 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #poorleader
 #twiceborn 6644 -- Wight Beast
 #clearmagic
-#magicskill 0 1
+#magicskill 7 1
 #magicskill 5 1
 #magicskill 6 1
 #clearweapons
@@ -44461,12 +44476,22 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #copystats 1706
 #copyspr 1706
 #descr "It is rumored that there is a great city in the God Forest where apes rule instead of men. Few believed this myth until the Ape Oracle was found. The Oracle is an ape of uncanny intelligence that was captured by a Voice of the Lion after she and her band caused some unrest in a remote region of the kingdom. The Oracle proved to be quite clever, but not clever enough to avoid capture. It was released by the Lion Kings when Mwaka, the Crowned Ape, arrived and made a plea for the Oracle's life. Mchumba seems to be only slightly brighter than an ordinary Ape, but she has some innate magical powers."
+#nobadevents 20
+#magicskill 4 2
+#magicskill 6 2
 #end
 
 #newmonster 8136
 #copystats 1426
 #copyspr 1426
 #descr "It is rumored that there is a great city in the God Forest where apes rule instead of men. Few believed this myth until Mwaka arrived. Dressed in a cloak colored royal scarlet and crowned as a king, he marched with his retinue to Mababwe and swore his allegiance in exchange for one hundred and one wives and the release of the Ape Oracle, an ape of uncanny intelligence that had been captured a month earlier. The Lion kings thought that if the powers of the Oracle were not sufficient to save her from being captured then she posed no danger and so was released. Mwaka now serves the Lion Clan and ever more apes are coming to his aid."
+#older -10
+#att 13
+#def 13
+#enc 2
+#itemslots 2040326
+#batstartsum2d6 1705  -- Great Ape
+#domsummon 1705  -- Great Ape
 #end
 
 #newmonster 8137
@@ -44578,7 +44603,11 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #enc 2
 #prec 8
 #ap 14
-#prot 0
+#prot 10
+#neednoteat
+#icenatprot -1
+#iceprotinspector -1
+#coldres -3
 #mr 16
 #mor 14
 #gcost 0
@@ -45529,6 +45558,7 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #firstshape 8164
 #itemslots 2040326
 #undead
+#spiritsight
 #neednoteat
 #mountainsurvival
 #forestsurvival
@@ -45545,7 +45575,7 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #supplybonus -5
 #weapon "Phantasmal Weapon"
 #mapmove 2
-#enc 1
+#enc 0
 #ap 14
 #prot 8
 #mr 16
@@ -47713,7 +47743,8 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin a
 #neednoteat
 #icenatprot -1
 #iceprotinspector -1
-#prot 3
+#prot 5
+#coldres -3
 #end
 
 #newmonster 8239
@@ -48387,6 +48418,7 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin a
 #poisonres 25
 #plant
 #heal
+#diseaseres 100
 #end
 
 
@@ -49801,6 +49833,7 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin a
 #heal
 #landshape 8596
 #nametype 159 -- Oceania Male
+#mor 13
 #end
 
 #newmonster 8596 -- MA Ichtytaur River Warrior land
@@ -49859,6 +49892,7 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin a
 #inspirational 2
 #holy
 #nametype 159 -- Oceania Male
+#mor 13
 #end
 
 #newmonster 8598 -- MA Ichtytaur Commander land
@@ -57574,7 +57608,7 @@ Abyssal Pillars can be recruited at all Basalt Cities."
 #spr2 "goldenhorde/bey2.tga"
 #unmountedspr1 "goldenhorde/un_bey.tga"
 #unmountedspr2 "goldenhorde/un_bey2.tga"
-#descr "A Bey is a tribal chieftain and capable leader in times of war. Several tribes practice head binding or scarification to mark out the noble families, and in most tribes these families are ritually tattooed. The number and prominence of tattoos represent standing in society and often relate to the deeds of their owner. These tattoos can be awoken by a Shaman to provide protection and speed."
+#descr "A Bey is a tribal chieftain and capable leader in times of war. Several tribes practice head binding or scarification to mark out the noble families, and in most tribes these families are ritually tattooed. The number and prominence of tattoos represent standing in society and often relate to the deeds of their owner. These tattoos can be awoken by a Shaman to provide protection and riding skill."
 #gcost 45
 #rcost -3
 #mor 12
@@ -57626,7 +57660,7 @@ Abyssal Pillars can be recruited at all Basalt Cities."
 #str 17
 #att 12
 #def 12
-#enc 2
+#enc 0
 #magicskill 0 1
 #magicskill 1 1
 #magicskill 5 1
@@ -57656,6 +57690,7 @@ Abyssal Pillars can be recruited at all Basalt Cities."
 #pooramphibian
 #cold 3
 #ressize 10
+#nofalldmg
 #end
 
 #newmonster 9166 -- com
@@ -57678,7 +57713,7 @@ Abyssal Pillars can be recruited at all Basalt Cities."
 #str 30
 #def 6
 #fear 5
-#enc 1
+#enc 0
 #holy
 #weapon 397  -- Kick
 #twiceborn 6644 -- Wight Beast
@@ -57711,6 +57746,7 @@ Abyssal Pillars can be recruited at all Basalt Cities."
 #def 12
 #att 12
 #mor 50
+#enc 0
 #holy
 #twiceborn 6644 -- Wight Beast
 #weapon 8 -- sword
@@ -60777,7 +60813,7 @@ Thram'zu Bacht practice the magic of the Thram'zu and can reanimate 8 deep fishb
 #newmonster 9313 -- EA Ishim
 #spr1 "zion/ishim1.png"
 #spr2 "zion/ishim2.png"
-#name "Ishim"
+#name "Ish"
 #descr "The Ishim are divine beings of the Celestial Sphere composed of divine fire and snow with beautiful souls of just men. Of the divine beings, they are closest to that of a man, almost within reach of the human mind, and for that reason they are called Men. They appear before Prophets to give them prophetic visions and are closest to the affairs of mortals. They appear as winged humans wielding a fiery blade and surrounded by an aura of divine splendor, and they can wield their divine power to permanently reduce the harm others can inflict, though it can be resisted by those with great conviction. Within the kingdom of Zion, even they serve the Prophet King and will go to war if commanded. Cost 56 RP."
 #rpcost 56
 #gcost 100
@@ -60820,7 +60856,7 @@ Thram'zu Bacht practice the magic of the Thram'zu and can reanimate 8 deep fishb
 #newmonster 9314 -- Summoned Ishim
 #spr1 "zion/ishim1.png"
 #spr2 "zion/ishim2.png"
-#name "Ishim"
+#name "Ish"
 #descr "The Ishim are divine beings of the Celestial Sphere composed of divine fire and snow with beautiful souls of just men. Of the divine beings, they are closest to that of a man, almost within reach of the human mind, and for that reason they are called Men. They appear before Prophets to give them prophetic visions and are closest to the affairs of mortals. They appear as winged humans wielding a fiery blade and surrounded by an aura of divine splendor, and they can wield their divine power to permanently reduce the harm others can inflict, though it can be resisted by those with great conviction."
 #rpcost 56
 #gcost 0
@@ -62520,7 +62556,7 @@ Companions are recruited in pairs and two must be recruited at once."
 #copystats 1337 -- Siddha
 #spr1 "magicenhanced/blue_mokshasiddha1.png"
 #spr2 "magicenhanced/blue_mokshasiddha2.png"
-#name "Moksha Sidda"
+#name "Moksha Siddha"
 #descr "The Moksha Siddha is a White One that has achieved physical and mental perfection and is freed from the cycle of Transmigration. They can manifest a Divine Body to act upon the earth at will, and if their body is destroyed they will simply go to the Celestial Sphere until they can manifest again. The Siddha has four arms and is surrounded by an Aura of Splendor that strikes mortals with awe. Siddhas are able to appear instantly wherever they want. They travel by Will and the Laws of Simultaneity."
 #immortal
 #reformtime -2
@@ -66650,6 +66686,7 @@ The whale's carcass has been entirely consumed, and the whale has gained more sk
 #mapmove 18
 #mountainsurvival
 #undisciplined
+#clumsy 1
 #fear 5
 #ap 10
 #gcost 10010
@@ -66841,7 +66878,7 @@ The whale's carcass has been entirely consumed, and the whale has gained more sk
 #clearweapons
 #weapon 141 -- Poison
 #weapon 92 -- Fist
-#weapon 239 -- Fangs
+#weapon 30 -- Venomous Fangs
 #shapechange 8945
 #end
 
@@ -68684,7 +68721,7 @@ Cannot be recruited until Break the Deadlock is cast."
 #armor 25 -- Turtle Shell Shield
 #gcost 12
 #formationfighter 2
-#poisonarmor 5
+#poisonarmor 3
 #landshape 9677
 #float
 #end
@@ -68705,7 +68742,7 @@ Cannot be recruited until Break the Deadlock is cast."
 #armor 25 -- Turtle Shell Shield
 #gcost 12
 #formationfighter 2
-#poisonarmor 5
+#poisonarmor 3
 #watershape 9676
 #amphibian
 #end
@@ -68744,7 +68781,7 @@ Cannot be recruited until Break the Deadlock is cast."
 #gcost 105
 #goodleader
 #formationfighter 2
-#poisonarmor 5
+#poisonarmor 3
 #landshape 9681
 #float
 #end
@@ -68765,7 +68802,7 @@ Cannot be recruited until Break the Deadlock is cast."
 #gcost 105
 #goodleader
 #formationfighter 2
-#poisonarmor 5
+#poisonarmor 3
 #watershape 9680
 #amphibian
 #end
@@ -73080,12 +73117,14 @@ Only three Queens of Elemental Air are known to exist."
 #end
 
 #selectmonster 910 -- Rhuax
+#descr "The King of Elemental Fire is a physical manifestation of the wild magic of Fire. Only three such spirits are known to exist and since the fall of Catharsis, only two are pure. Rhuax has a body of flames and molten rock and he appears as a huge, crowned king. He is innately skilled in Fire and Earth magic and is constantly surrounded by blazing flames. He can summon magma children from the depths of the Earth. In warm lands he will be more difficult to harm, however the cold will make him brittle."
 #clearmagic
 #magicskill 0 5
 #magicskill 3 2
 #makemonsters5 640 -- "Magma Child"
 #def 10
 #unsurr 2
+#icenatprot -1
 #end
 
 #selectmonster 909 -- Banefires
@@ -73866,7 +73905,7 @@ Only three Queens of Elemental Water are known to exist."
 #fixedname "Ahola"
 #humanoid
 #size 6
-#deathpower -1
+#growthpower 1
 #weapon 238  -- Magic Staff
 #weapon 1737 -- Thunder Bolt
 #armor 514 -- Enchanted Leather
@@ -73911,7 +73950,7 @@ Only three Queens of Elemental Water are known to exist."
 #fixedname "Soyal"
 #humanoid
 #size 6
-#deathpower -1
+#growthpower 1
 #weapon 92  -- Fist
 #armor 514 -- Enchanted Leather
 #armor 119  -- Leather Cap
@@ -73958,7 +73997,7 @@ Only three Queens of Elemental Water are known to exist."
 #fixedname "Tawa"
 #humanoid
 #size 6
-#deathpower -1
+#growthpower 1
 #weapon 151  -- Wand
 #armor 514 -- Enchanted Leather
 #awe 1
@@ -74002,7 +74041,7 @@ Only three Queens of Elemental Water are known to exist."
 #fixedname "Eototo"
 #humanoid
 #size 6
-#deathpower -1
+#growthpower 1
 #weapon 92  -- Fist
 #armor 514 -- Enchanted Leather
 #armor 119  -- Leather Cap
@@ -74047,7 +74086,7 @@ Only three Queens of Elemental Water are known to exist."
 #fixedname "Shalako-mana"
 #humanoid
 #size 4
-#deathpower -1
+#growthpower 1
 #weapon 92  -- Fist
 #armor 514 -- Enchanted Leather
 #armor 119  -- Leather Cap
@@ -74093,7 +74132,7 @@ Only three Queens of Elemental Water are known to exist."
 #fixedname "Pollik-mana"
 #humanoid
 #size 4
-#deathpower -1
+#growthpower 1
 #weapon 92  -- Fist
 #armor 514 -- Enchanted Leather
 #armor 119  -- Leather Cap
@@ -78859,6 +78898,7 @@ When the Void Essence is in an enemy territory, it will bring insanity to both e
 #ap 16
 #weapon 299  -- Enchanted Sickle
 #undead
+#pooramphibian
 #neednoteat
 #coldres 15
 #poisonres 25
@@ -82727,6 +82767,7 @@ The Mother of Pearls can filter water and moonlight to produce great quantities 
 #okleader
 #goodundeadleader
 #undead
+#spiritsight
 #immortal
 #pooramphibian
 #pierceres
@@ -85210,6 +85251,7 @@ The Worm Lord has learnt all of magic that it can and now there is nothing left 
 #mr 18
 #woundfend 2
 #enc 2
+#spiritsight
 #itemslots 860678
 #clearmagic
 #magicskill 0 1
@@ -91196,6 +91238,7 @@ In Bull form the Draugadrott loses some of his magic powers."
 #startage 40
 #neednoteat
 #icenatprot -1
+#coldres -3
 #iceprotinspector -1
 #prot 3
 #end
@@ -91518,7 +91561,6 @@ Initiates of the Deep can be recruited in any land fort."
 #end
 
 #selectmonster 148  -- friar
-#bodyguard 4
 #gcost 60
 #poormagicleader
 #magiccommand -5
@@ -92707,10 +92749,12 @@ Initiates of the Deep can be recruited in any land fort."
 #end
 
 #selectmonster 640  -- Magma Child
+#descr "Magma children are beings composed of fire and molten rock. They serve Rhuax, one of the Kings of Elemental Fire. In warm lands they will be more difficult to harm, however the cold will make them brittle."
 #montag 1053
 #magicskill 0 1
 #custommagic 1024 50
 #diseaseres 100
+#icenatprot -1
 #end
 
 #selectmonster 642  -- Great Lobster
@@ -92905,6 +92949,7 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #poisonres 25
 #plant
 #heal
+#diseaseres 100
 #end
 
 #selectmonster 713  -- Harpy Manikin
@@ -92927,6 +92972,7 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #poisonres 25
 #plant
 #heal
+#diseaseres 100
 #end
 
 #selectmonster 714  -- Carrion Centaur
@@ -92973,6 +93019,7 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #poisonres 25
 #plant
 #heal
+#diseaseres 100
 #itemslots 786432
 #end
 
@@ -92991,6 +93038,7 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #poisonres 25
 #plant
 #heal
+#diseaseres 100
 #itemslots 786432
 #end
 
@@ -93007,6 +93055,7 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #poisonres 25
 #plant
 #heal
+#diseaseres 100
 #itemslots 786432
 #montag 1061
 #end
@@ -93024,6 +93073,7 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #poisonres 25
 #plant
 #heal
+#diseaseres 100
 #itemslots 786432
 #montag 1061
 #montagweight 2
@@ -93041,6 +93091,7 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #poisonres 25
 #plant
 #heal
+#diseaseres 100
 #humanoid
 #end
 
@@ -93056,6 +93107,7 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #poisonres 25
 #plant
 #heal
+#diseaseres 100
 #humanoid
 #end
 
@@ -93071,6 +93123,7 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #poisonres 25
 #plant
 #heal
+#diseaseres 100
 #humanoid
 #end
 
@@ -93086,6 +93139,7 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #poisonres 25
 #plant
 #heal
+#diseaseres 100
 #humanoid
 #end
 
@@ -93101,6 +93155,7 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #poisonres 25
 #plant
 #heal
+#diseaseres 100
 #humanoid
 #end
 
@@ -93131,6 +93186,7 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #holy
 #berserk 5
 #heal
+#diseaseres 100
 #humanoid
 #slothpower 1
 #str 18
@@ -93899,6 +93955,7 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #poisonres 25
 #plant
 #heal
+#diseaseres 100
 #end
 
 #selectmonster 1006
@@ -93920,6 +93977,7 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #poisonres 25
 #plant
 #heal
+#diseaseres 100
 #itemslots 786432
 #end
 
@@ -94107,7 +94165,8 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #wastesurvival
 #end
 
-#selectmonster 3856 -- la ctis heavy
+#newmonster 9039 -- la ctis heavy
+#copystats 165 -- C'tissian Heavy Infantry
 #spr1 "vanilla/lactisheavy1.tga"
 #spr2 "vanilla/lactisheavy2.tga"
 #wastesurvival
@@ -96822,6 +96881,7 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #weapon 641 -- bronze trident
 #weapon 778 -- tail flipper
 #gcost 10035
+#mor 13
 #end
 
 #selectmonster 2381 -- EA Ichtytaur land
@@ -96833,7 +96893,7 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #weapon 641 -- bronze trident
 #hp 30
 #str 17
-#def 9
+#att 9
 #def 9
 #end
 
@@ -96987,6 +97047,7 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #weapon 641 -- bronze trident
 #weapon 778 -- tail flipper
 --#trample
+#mor 13
 #end
 
 #selectmonster 2413 -- MA Ichtytaur land
@@ -97002,7 +97063,7 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #weapon 641 -- bronze trident
 #hp 30
 #str 17
-#def 9
+#att 9
 #def 9
 #end
 
@@ -97017,6 +97078,7 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #weapon 641 -- bronze trident
 #weapon 778 -- tail flipper
 --#trample
+#mor 13
 #end
 
 #selectmonster 2415 -- MA Ichtytaur Warrior land
@@ -97031,7 +97093,7 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #weapon 641 -- bronze trident
 #hp 30
 #str 17
-#def 9
+#att 9
 #def 9
 #end
 
@@ -97998,12 +98060,22 @@ Abodai can travel on land, but doing so will dry out their skin and eventually b
 #twiceborn 6644 -- Wight Beast
 #end
 
+#selectmonster 2967  -- Hellspawn
+#neednoteat
+#end
+
 #selectmonster 2968  -- Hellspawn
 #poorundeadleader
+#neednoteat
 #end
 
 #selectmonster 2969  -- Hellspawn
 #poorundeadleader
+#neednoteat
+#end
+
+#selectmonster 2970  -- Hellspawn
+#neednoteat
 #end
 
 
@@ -98174,6 +98246,7 @@ Abodai can travel on land, but doing so will dry out their skin and eventually b
 
 #selectmonster 3061  -- Hellspawn
 #poorundeadleader
+#neednoteat
 #end
 
 #selectmonster 3070  -- Chunari upkeep
@@ -98350,7 +98423,7 @@ Abodai can travel on land, but doing so will dry out their skin and eventually b
 #selectmonster 3161  -- MA Shackled Mage
 #rpcost 1
 #gcost 10015
-#researchbonus -4
+#researchbonus -3
 #end
 
 #selectmonster 3220  -- LA Shackled Mage
@@ -98485,8 +98558,15 @@ Abodai can travel on land, but doing so will dry out their skin and eventually b
 #addupkeep -10 -- 80% redux
 #end
 
-#selectmonster 3296 -- vintefolei, mountains only, 20g
-#addupkeep -16 -- 80% redux?
+#newmonster 8522 -- Vintefolei Steppe Horse
+#copystats 3573 -- Steppe Horse
+#copyspr 3573 -- Steppe Horse
+#addupkeep -8 -- 80% redux
+#end
+
+#selectmonster 3296 -- vintefolei, mountains only, 20g (10 rider + 10 horse)
+#mountmnr 8522 -- Vintefolei Steppe Horse
+#addupkeep -8 -- 80% redux
 #end
 
 #selectmonster 3333 -- Nabean Camel Rider
@@ -100009,6 +100089,10 @@ Popes are devoted wholly to their God and are forbidden from learning the arcane
 #armor 158 -- Robes
 #end
 
+#selectmonster 215 -- Virtue
+#armor 230 -- Magic Robes
+#end
+
 #selectmonster 222 -- High Inquisitor
 #armor 158 -- Robes
 #end
@@ -100317,6 +100401,10 @@ Popes are devoted wholly to their God and are forbidden from learning the arcane
 #armor 230 -- Magic Robes
 #end
 
+#selectmonster 465 -- Arch Angel
+#armor 230 -- Magic Robes
+#end
+
 #selectmonster 477 -- Adept of the Iron Order
 #armor 158 -- Robes
 #end
@@ -100475,10 +100563,6 @@ Popes are devoted wholly to their God and are forbidden from learning the arcane
 
 #selectmonster 692 -- Tomb King
 #armor 158 -- Robes
-#end
-
-#selectmonster 715 -- Carrion Wolf
-#armor 230 -- Magic Robes
 #end
 
 #selectmonster 721 -- Warrior
@@ -100950,6 +101034,10 @@ Popes are devoted wholly to their God and are forbidden from learning the arcane
 #end
 
 #selectmonster 1367 -- Angel of the Heavenly Choir
+#armor 230 -- Magic Robes
+#end
+
+#selectmonster 1368 -- Seraph
 #armor 230 -- Magic Robes
 #end
 
@@ -101482,6 +101570,10 @@ Popes are devoted wholly to their God and are forbidden from learning the arcane
 #end
 
 #selectmonster 2066 -- Grigori
+#armor 230 -- Magic Robes
+#end
+
+#selectmonster 2067 -- Grigori
 #armor 230 -- Magic Robes
 #end
 
@@ -102957,6 +103049,10 @@ Popes are devoted wholly to their God and are forbidden from learning the arcane
 #armor 5 -- Leather Cuirass
 #end
 
+#selectmonster 3869 -- Harbinger of the Heavenly Choir
+#armor 230 -- Magic Robes
+#end
+
 #selectmonster 3887 -- Milesian Mage
 #armor 158 -- Robes
 #end
@@ -103617,6 +103713,14 @@ Popes are devoted wholly to their God and are forbidden from learning the arcane
 #armor 158 -- Robes
 #end
 
+#selectmonster 7473 -- Uriel
+#armor 230 -- Magic Robes
+#end
+
+#selectmonster 7477 -- Raphael
+#armor 230 -- Magic Robes
+#end
+
 #selectmonster 7490 -- Unknown
 #armor 230 -- Magic Robes
 #end
@@ -103635,6 +103739,10 @@ Popes are devoted wholly to their God and are forbidden from learning the arcane
 
 #selectmonster 7575 -- Unknown
 #armor 158 -- Robes
+#end
+
+#selectmonster 7608 -- Seraphim Warrior
+#armor 230 -- Magic Robes
 #end
 
 #selectmonster 7612 -- Unknown
@@ -106571,6 +106679,7 @@ Popes are devoted wholly to their God and are forbidden from learning the arcane
 
 #selectmonster 6986 -- Ogiso no innate speed
 #battleshape 12250
+#nofalldmg
 #end
 
 #newmonster 12252 -- Tree of Hate battle no innate
@@ -108057,7 +108166,7 @@ Popes are devoted wholly to their God and are forbidden from learning the arcane
 
 #newmonster 12366 -- Totem battle no innate
 #copystats 8260
-#copystats 8260
+#worldshape 8260 -- Totem
 #copyspr 8260
 #bonusspells 0
 #homerealm 0
@@ -108077,7 +108186,7 @@ Popes are devoted wholly to their God and are forbidden from learning the arcane
 #end 
 
 #selectmonster 8260 -- Totem no innate speed
-#battleshape 12364
+#battleshape 12366 -- Totem battle no innate
 #end
 
 #newmonster 12368 -- Menhir battle no innate
@@ -125865,6 +125974,7 @@ Popes are devoted wholly to their God and are forbidden from learning the arcane
 
 #selectsite 835 -- Oath Stone
 #rarity 1
+#defcom 2190 -- Draug
 #end
 
 #selectsite 871 -- Mandrake Gallows
@@ -128528,6 +128638,7 @@ Priests: Strong"
 #addgod 8280 -- Titan of the Sun
 #addgod 8281 -- Titan of the Dawn
 #addgod 8282 -- Diyin of Earth
+#addgod 8260 -- Totem
 
 #addgod 8261 --Great bear--
 #addgod 8262 --Storm Eagle--
@@ -130232,6 +130343,7 @@ Priests: Average, can cure disease"
 #addgod 8261 -- Great Bear
 #addgod 8272 -- Coyote Shaman
 #addgod 8274 -- Eagle Shaman
+#addgod 8260 -- Totem
 #addgod 8448 -- Statue of Sun and Rain
 #addgod 8449 -- Idol of the Sun
 #addgod 8452 -- Plague Idol
@@ -132525,7 +132637,6 @@ Dominion: Summons spectral troops in forts - more in Death scales. Dominion kill
 #hero2 555  -- Caractor, Arch Censor
 #hero3 2068  -- Putrescator, Dusk Elder
 #uwbuild 1
-#addgod 644 -- Dracolich
 #addgod 8450 -- Emissary of Antrax
 #addgod 8473 -- Unholy Reliquary
 #addgod 8409 -- Tartarian
@@ -134259,7 +134370,7 @@ Priests: Powerful, can perform blood sacrifices"
 #addrecunit 9064 -- militia
 #addrecunit 9061 -- light
 #addrecunit 9063 -- medium
-#addrecunit 3856 -- heavy
+#addrecunit 9039 -- heavy
 #addrecunit 3856 -- heavyb
 #addrecunit 9055 -- cityguard
 #addrecunit 3918 -- crossbow
@@ -136492,16 +136603,28 @@ Swamp Effect: Defense negates or Earth Grip Str +DRN vs 23 to get free for non-f
 #nreff 1
 #end
 
+#selectspell 4439 -- Celestial Lights nextspell, marks the province for the events
+#name "Celestial Lights Marker"
+#school -1
+#path 0 4
+#pathlevel 0 1
+#effect 10082
+#nreff 1
+#damage 155 -- Celestial Lights
+#fatiguecost 2000
+#end
+
 #selectspell 2165
 #name "Celestial Lights"
-#descr "Heavenly lights shine down onto a nearby province, bringing health and prosperity to those within. As long as the enchantment is active magic in the province is increased as are the ranges of rituals. Enemies fighting in the province are more easily affected by magic and have their magic resistance reduced. The ritual lasts longer for each gem spent whilst casting."
-#details "Magic scale +2, MR for enemies in province -2, ritual range +1"
+#descr "Heavenly lights shine down onto a nearby province, saturating the land with magic. As long as the enchantment is active magic in the province is increased as are the ranges of rituals. Enemies fighting in the province are more easily affected by magic and have their magic resistance reduced. The ritual lasts longer for each gem spent whilst casting."
+#details "Magic scale +1 each month up to +3, MR for enemies in province -2, ritual range +1"
 #school 5
 #researchlevel 6
 #path 0 4
 #pathlevel 0 5
 #effect 10082
 #damage 100  -- Geoglyphs
+#nextspell 4439 -- Celestial Lights marker
 #nreff 1
 #provrange 1
 #nogeodst 4100  -- Not caves or sea
@@ -138068,7 +138191,7 @@ Restore order to the world, return the dead to their rest, and end this terrible
 #researchlevel 0
 #effect 10082
 #damage 263 -- Ench63
-#fatiguecost 5000
+#fatiguecost 5500 -- keep equal to Lord of the Seasons (2299), or the effect lasts extra months
 #nreff 1
 #end
 
@@ -140604,7 +140727,7 @@ Restore order to the world, return the dead to their rest, and end this terrible
 #selectspell 2491
 #copyspell 280 -- Awaken Tattoos
 #name "Awaken Warriors"
-#descr "The caster activates the dormant powers of enchanted tattoos amongst a group of warriors. The unit gains limited invulnerability and increased stats depending on tattoo type. Horse tattoos grant increased defence skill and speed, bear tattoos grant increased strength, boar tattoos grant increased invulnerability, wolf tattoos grant increased attack skill and snake tattoos grant magic resistance."
+#descr "The caster activates the dormant powers of enchanted tattoos amongst a group of warriors. The unit gains limited invulnerability and increased stats depending on tattoo type. Horse tattoos grant riding skill, bear tattoos grant increased strength, boar tattoos grant increased invulnerability, wolf tattoos grant increased attack skill and snake tattoos grant magic resistance."
 #researchlevel 5
 #pathlevel 0 2
 #aoe 5010 -- 20+5
@@ -140613,7 +140736,7 @@ Restore order to the world, return the dead to their rest, and end this terrible
 
 #selectspell 2492
 #name "Awaken Army"
-#descr "The caster activates the dormant powers of enchanted tattoos amongst the entire army. The unit gains limited invulnerability and increased stats depending on tattoo type. Horse tattoos grant increased defence skill and speed, bear tattoos grant increased strength, boar tattoos grant increased invulnerability, wolf tattoos grant increased attack skill and snake tattoos grant magic resistance."
+#descr "The caster activates the dormant powers of enchanted tattoos amongst the entire army. The unit gains limited invulnerability and increased stats depending on tattoo type. Horse tattoos grant riding skill, bear tattoos grant increased strength, boar tattoos grant increased invulnerability, wolf tattoos grant increased attack skill and snake tattoos grant magic resistance."
 #school 4
 #researchlevel 7
 #path 0 6
@@ -140735,7 +140858,7 @@ Restore order to the world, return the dead to their rest, and end this terrible
 #name "Samhain"
 #descr "The caster lights a bonfire of gorse plants and performs a series of special rituals designed to bring the world of the fey closer to the mortal realm. As long as the rituals are performed again each night the season of Samhain persists and magic will suffuse the world until the enchantment is dispelled. Spirits will more easily traverse the barrier between worlds, both friendly and malevolent, and may bring boon or mischief to all lands. Summoning spells and all manner of enchantments will be easier to cast. Samhain is celebrated differently across nations and will draw different benefits from the enchantments. The Druids of Marverni will collect sacrifices and construct Wicker Men. The Fomorians demand offerings and summon Morrigans. Nations friendly to the fay will enlist their aide."
 #details "Scales (Turmoil, Misfortune, Magic, Luck, Cold, and Death) fluctuate throughout the world and may create unrest. Capital provinces gain 20% Conj and Ench bonus.
-Tir na n'Og, Eriu, Ys: Collect 1d6 Glamour gems per month, Aes Sidhe spawn in friendly provinces (1% chance per candle / 10% per candle at a Dolmen).
+Tir na n'Og, Eriu, Ys: Collect 1d6 Glamour gems per month, Aes Sidhe spawn in friendly provinces (greater chance with higher dominion and at a Dolmen).
 Fomoria: Provinces are affected by a plague, collect up to 3d6 Death gems. Morrigans spawn in friendly temples each month.
 Marverni: Collect 3d6 Blood Slaves per month. 1d6 Wicker Men spawn in friendly temples each month."
 #portent "The season of Samhain has fallen upon the world! The people of ##disnat## celebrate it monthly and the Otherworld draws closer. Spirits are able to cross the boundary between worlds more to easily causing chaos! The unnatural season of Samhain must end before the Otherworld completely dominates this one."
@@ -141754,27 +141877,39 @@ Marverni: Collect 3d6 Blood Slaves per month. 1d6 Wicker Men spawn in friendly t
 #descr "The caster locates the lair of a Grootslang. These primordial, gigantic snakelike creatures live in deep caves and fill their lairs with diamonds. The caster sneaks into such a cave and hurriedly grabs handfuls of diamonds before escaping. The more gems spent in the casting the larger lair will be located and the higher the skill of the casting mage the more gems they can grab before escaping. The Grootslang covets its diamonds and might come looking for them in coming months."
 #school -1
 #researchlevel 0
-#effect 10084
+#effect 10082 -- lasts 1 month, +1 per gem the main ritual costs above this spell
 #nreff 1
 #damage 283 -- Ench83 -- Grootslang Hunting
-#fatiguecost 100
+#fatiguecost 2700 -- main ritual costs 3000, so 4 months
+#end
+
+#selectspell 4438 -- Cave of the Grootslang nextspell
+#copyspell 759 -- Distill Gold
+#name "Grootslang Diamonds"
+#school -1
+#damage 1350
+#fatiguecost 3000
+#spec 0
+#nextspell 2574 -- Grootslang Hunting
 #end
 
 #selectspell 2575
-#copyspell 759 -- Distill Gold
+#copyspell 106 -- Record of Creation
 #name "Cave of the Grootslang"
-#descr "The caster locates the lair of a Grootslang. These primordial, gigantic snakelike creatures live in deep caves and fill their lairs with diamonds. The caster sneaks into such a cave and hurriedly grabs handfuls of diamonds before escaping. The more gems spent in the casting the larger lair will be located and the higher the skill of the casting mage the more gems they can grab before escaping. The Grootslang covets its diamonds and might come looking for them in coming months."
-#details "Gold gained: 350, 30% chance of Grootslang attack in coming months"
+#descr "The caster locates the lair of a Grootslang. These primordial, gigantic snakelike creatures live in deep caves and fill their lairs with diamonds. The caster sneaks into such a cave and hurriedly grabs handfuls of diamonds before escaping. The Grootslang covets its diamonds and might come looking for them in coming months."
+#details "Gold gained: 1350, 30% chance of Grootslang attack each month for 4 months"
 #school 4
 #researchlevel 3
 #path 0 6
-#damage 1350
+#pathlevel 0 1
+#effect 10083 -- aims at the caster's province
+#damage -1
 #fatiguecost 3000
 #spec 0
 #restricted 28 -- EA Machaka
 #restricted 76 -- MA Machaka
 #restricted 192 -- Great Arrada
-#nextspell 2574
+#nextspell 4438 -- Grootslang Diamonds
 #end
 
 #selectspell 2576
@@ -145646,7 +145781,7 @@ Defeat Surtr and put a halt to the end times, before the world is reduced to a s
 
 #selectspell 2846
 #name "Samsara"
-#descr "The mage casting this spell attains a deep understanding of Samsara, the cycle of death and rebirth. If slain their soul will transmigrate into a new body in the province where the spell was cast. Mages learned in Death magic may find the experience enhances their skills. This spell will have no effect if cast be a lifeless, undead or demonic being."
+#descr "The mage casting this spell attains a deep understanding of Samsara, the cycle of death and rebirth. If slain their soul will transmigrate into a new body in the province where the spell was cast. Mages learned in Death magic may find the experience enhances their skills. This spell will have no effect if cast by a lifeless, undead or demonic being."
 #researchlevel 2
 #school 5
 #path 0 4
@@ -145773,8 +145908,8 @@ Defeat Surtr and put a halt to the end times, before the world is reduced to a s
 
 #selectspell 2856
 #name "Attain Moksha"
-#descr "The highest goal of the White Ones is to achieve the state known as Moksha. In this state the White One is freed from the cycle of Transmigration and can simply manifest a Divine Body to act upon the earth at will. If the caster of this spell is killed they will return in the capital as a Divine Being, and no matter how many times their body is destroyed it will reform. This effect is permanent, however the spell can only be cast by the most exalted White Ones."
-#details "Each time caster is killed they are reborn in the capital as a Siddha"
+#descr "The highest goal of the White Ones is to achieve the state known as Moksha. In this state the White One is freed from the cycle of Transmigration and can simply manifest a Divine Body to act upon the earth at will. The caster of this spell immediately takes on the body of a Divine Being, and no matter how many times that body is destroyed it will reform in the capital. This effect is permanent, however the spell can only be cast by the most exalted White Ones."
+#details "The caster is transformed into an immortal Moksha Siddha"
 #school 5
 #researchlevel 8
 #path 0 4
@@ -146138,7 +146273,7 @@ Defeat Surtr and put a halt to the end times, before the world is reduced to a s
 #effect 10082
 #nreff 1
 #damage 265 -- Ench65
-#fatiguecost 3000
+#fatiguecost 4000 -- keep equal to Hitobashira (2883), or the effect lasts extra months
 #hiddenench 1
 #end
 
@@ -151482,7 +151617,7 @@ All effects scale with friendly Dominion."
 #effect 10082
 #damage 248 -- Ench48  -- Found Par-Ys
 #nreff 1
-#fatiguecost 5000
+#fatiguecost 6000 -- keep equal to 3308, or the effect lasts extra months
 #restricted 85 -- Ys
 #end
 
@@ -151815,7 +151950,7 @@ All effects scale with friendly Dominion."
 
 #selectspell 3332
 #name "Awaken Woad"
-#descr "The caster activates the dormant powers of enchanted tattoos amongst a small group of warriors. The unit gains limited invulnerability and increased stats depending on tattoo type. Horse tattoos grant increased defence skill and speed, bear tattoos grant increased strength, boar tattoos grant increased invulnerability, wolf tattoos grant increased attack skill and snake tattoos grant magic resistance."
+#descr "The caster activates the dormant powers of enchanted tattoos amongst a small group of warriors. The unit gains limited invulnerability and increased stats depending on tattoo type. Horse tattoos grant riding skill, bear tattoos grant increased strength, boar tattoos grant increased invulnerability, wolf tattoos grant increased attack skill and snake tattoos grant magic resistance."
 #school 7  -- Divine
 #researchlevel 0
 #path 0 9
@@ -151837,7 +151972,7 @@ All effects scale with friendly Dominion."
 
 #selectspell 3333
 #name "Awaken Woad Warriors"
-#descr "The caster activates the dormant powers of enchanted tattoos amongst a large group of warriors. The unit gains limited invulnerability and increased stats depending on tattoo type. Horse tattoos grant increased defence skill and speed, bear tattoos grant increased strength, boar tattoos grant increased invulnerability, wolf tattoos grant increased attack skill and snake tattoos grant magic resistance."
+#descr "The caster activates the dormant powers of enchanted tattoos amongst a large group of warriors. The unit gains limited invulnerability and increased stats depending on tattoo type. Horse tattoos grant riding skill, bear tattoos grant increased strength, boar tattoos grant increased invulnerability, wolf tattoos grant increased attack skill and snake tattoos grant magic resistance."
 #school 7  -- Divine
 #researchlevel 0
 #path 0 9
@@ -151859,7 +151994,7 @@ All effects scale with friendly Dominion."
 
 #selectspell 3334
 #name "Awaken Woad Army"
-#descr "The caster activates the dormant powers of enchanted tattoos amongst the entire army. The unit gains limited invulnerability and increased stats depending on tattoo type. Horse tattoos grant increased defence skill and speed, bear tattoos grant increased strength, boar tattoos grant increased invulnerability, wolf tattoos grant increased attack skill and snake tattoos grant magic resistance."
+#descr "The caster activates the dormant powers of enchanted tattoos amongst the entire army. The unit gains limited invulnerability and increased stats depending on tattoo type. Horse tattoos grant riding skill, bear tattoos grant increased strength, boar tattoos grant increased invulnerability, wolf tattoos grant increased attack skill and snake tattoos grant magic resistance."
 #school 7  -- Divine
 #researchlevel 0
 #path 0 9
@@ -155308,7 +155443,7 @@ All effects scale with friendly Dominion."
 
 #selectspell 3581
 #name "Spirit Awakening"
-#descr "The caster calls upon the spirits to activate the dormant powers of their enchanted tattoos. The tattoos of the tribes grant increased speed and limited invulnerability."
+#descr "The caster calls upon the spirits to activate the dormant powers of their enchanted tattoos. The tattoos of the tribes grant riding skill and limited invulnerability."
 #school 4
 #researchlevel 1
 #path 0 1
@@ -155325,7 +155460,7 @@ All effects scale with friendly Dominion."
 
 #selectspell 3582
 #name "Tattoo Chant"
-#descr "The caster chants loudly, calling the spirits to activate the dormant powers of enchanted tattoos for several soldiers. The tattoos of the tribes grant increased speed and limited invulnerability."
+#descr "The caster chants loudly, calling the spirits to activate the dormant powers of enchanted tattoos for several soldiers. The tattoos of the tribes grant riding skill and limited invulnerability."
 #school 4
 #researchlevel 2
 #path 0 1
@@ -156661,7 +156796,7 @@ All effects scale with friendly Dominion."
 #copyspell 1105 -- Aim
 #name "Desert Winds"
 #descr "The caster causes a hot wind to surround a large group of nearby soldiers. The winds will guide arrows fired by those affected and carry them to their targets, the heat causing them to burst into flames in flight."
-#details "+5 Precision, extra 8 AP fire dmg."
+#details "+4 Precision, extra 8 AP fire dmg."
 #researchlevel 3
 #path 0 0
 #pathlevel 0 2
@@ -157095,10 +157230,11 @@ All effects scale with friendly Dominion."
 #selectspell 3809 -- Water of River Styx
 #copyspell 1237 -- Nightmare Masks
 #name "Waters of the River Styx"
-#descr "To to half-men in the Grove of Bythos, on the boundary of Oceania and the Underworld, the magic of the underworld comes easily. The caster channels the magic of the underworld rivers and imbues a group of soldiers with water from the River Styx. The stygian water transforms the skin of all living entities making them almost impervious to physical damage."
+#descr "To the half-men in the Grove of Bythos, on the boundary of Oceania and the Underworld, the magic of the underworld comes easily. The caster channels the magic of the underworld rivers and imbues a group of soldiers with water from the River Styx. The stygian water transforms the skin of all living entities making them almost impervious to physical damage."
 #details "Grants Invulnerability 15"
 #aoe 25
-#damage 17179869184
+#damage 17179869184 -- Stygian Skin
+#spec 549470340 -- AN, ignore shields, friendly only, uwok, no inanimate, no spiritform
 #path 0 5 -- Death
 #pathlevel 0 2
 #path 1 2 -- Water
@@ -160254,7 +160390,7 @@ This Great Prayer is in the path of Blood, and may be extra potent depending on 
 #selectspell 4045
 #name "Shield of Aella"
 #descr "The Caelians of the Airya clan have long been on friendly terms with Aella, Queen of storms. The caster invokes her name and a protective wind encircles a few nearby soldiers. Violent gusts will bat away enemy projectiles, whilst the winds will guide their arrows straight and true."
-#details "Precision +5, Air Shield: 80"
+#details "Precision +4, Air Shield: 80"
 #school 1
 #researchlevel 2
 #path 0 1
@@ -162671,6 +162807,7 @@ This spell can only be cast in the capital after the Fourth Law of the Dreaming 
 #damage 8948 -- Berberoka
 #nreff 1
 #fatiguecost 800
+#onlygeosrc 32  -- Swamp
 #restricted 207 -- Bantay Tubig
 #end
 
@@ -164414,7 +164551,7 @@ Grants natural protection +10 (max up to 15), or +3 if already 12 or higher. Als
 #selectspell 4334 -- Summon Ishim
 #copyspell 935 -- Pack of Wolves
 #name "Call Ishim"
-#descr "The caster calls down a divine beings of the Celestial Sphere. They appear as winged humans wielding a fiery blade and surrounded by an aura of divine splendor, and they can wield their divine power to permanently reduce the harm others can inflict, though it can be resisted by those with great conviction."
+#descr "The caster calls down three Ishim, divine beings of the Celestial Sphere. They appear as winged humans wielding a fiery blade and surrounded by an aura of divine splendor, and they can wield their divine power to permanently reduce the harm others can inflict, though it can be resisted by those with great conviction."
 #school 0
 #researchlevel 5
 #path 0 4
@@ -164662,7 +164799,7 @@ Incompatible with other Constellations, and Light of the Northern Star when cast
 #path 0 1
 #pathlevel 0 1
 #nreff 1
-#fatiguecost 500
+#fatiguecost 400 -- 2 gems below Polar Night (4352), so it lasts 3 months
 #effect 10082
 #damage 97
 #end
@@ -166518,6 +166655,38 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #fatiguecost 600
 #end
 
+#selectspell 383 -- Revive Lictor
+#spec 8388608 -- castable underwater
+#end
+
+#selectspell 384 -- Revive Censor
+#spec 8388608 -- castable underwater
+#end
+
+#selectspell 385 -- Revive Acolyte
+#spec 8388608 -- castable underwater
+#end
+
+#selectspell 386 -- Revive Bishop
+#spec 8388608 -- castable underwater
+#end
+
+#selectspell 387 -- Revive Arch Bishop
+#spec 8388608 -- castable underwater
+#end
+
+#selectspell 391 -- Lictorian Guard
+#spec 8388608 -- castable underwater
+#end
+
+#selectspell 394 -- Lictorian Legion
+#spec 8388608 -- castable underwater
+#end
+
+#selectspell 395 -- Ermorian Legion
+#spec 8388608 -- castable underwater
+#end
+
 #selectspell 397 -- Lemur Centurion
 #fatiguecost 300
 #end
@@ -168259,6 +168428,16 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #fatiguecost 2000
 #end
 
+#selectspell 1468 -- Summon Unseelie Folk
+#researchlevel 2
+#nreff 2008
+#end
+
+#selectspell 1471 -- Summon Unseelie Knights
+#nreff 505
+#fatiguecost 2000
+#end
+
 #selectspell 1027 -- Great Eagles
 #nreff 508
 #end
@@ -168583,6 +168762,10 @@ Floating units cannot be targeted by some spells like earth grip or earthquakes.
 
 #selectspell 1174 -- Friendly Currents
 #nextspell 4283 -- Permanent Water Breathing
+#end
+
+#selectspell 1218 -- Thetis' Blessing
+#school -1 -- Temporarily disabled
 #end
 
 #selectspell 1173 -- Winter Ward
@@ -171875,23 +172058,23 @@ Can only be cast once per combat round."
 #selectitem 724
 #name "Horse Tattoo"
 #spr "magicenhanced/eeitatthorse.tga"
-#descr "These powerful enchanted tattoos are etched onto the skin and cannot be removed. Horse tattoos offer limited invulnerability, speed and defense to the recipient. Unlike regular enchanted tattoos they are permanently active, however they will not function if applied to an inanimate unit."
+#descr "These powerful enchanted tattoos are etched onto the skin and cannot be removed. Horse tattoos offer limited invulnerability and riding skill to the recipient, which only helps when mounted. Unlike regular enchanted tattoos they are permanently active, however they will not function if applied to an inanimate unit."
 #constlevel 5
 #type 8  -- Misc
 #mainpath 6
 #mainlevel 1
 #secondarypath 4
 #secondarylevel 1
-#itemcost1 -40
-#itemcost2 -40
+#itemcost1 -60 -- 2 gems
+#itemcost2 -60 -- 2 gems
 #invulnerable 10
-#def 5
-#swift 30
+#skilledrider 5
 #cursed
 #noinanim
 #nofind
 #restricted 12 -- Marv
 #restricted 9  -- Sauro
+#restricted 191 -- Tartary
 #end
 
 #selectitem 725
@@ -172685,6 +172868,7 @@ This will also prevent their skin from drying out."
 #mainlevel 1
 #type 5
 #armor "Armor of Knights"
+#hp 6
 #skilledrider 3
 #restricted 61
 #bestowtomount
@@ -173271,6 +173455,7 @@ This will also prevent their skin from drying out."
 #stealthboost -500
 #weapon 100  -- Standard
 #autospell "Illusory Army"
+#glamourmanip 1
 #end
 
 #selectitem 809
@@ -173685,7 +173870,7 @@ This will also prevent their skin from drying out."
 #secondarypath 1 -- A
 #secondarylevel 1
 #type 4
-#armor 61 -- eye shield
+#armor 583 -- Muttering Shield
 #autospell "Confusion Shield"
 #autospellrepeat 1
 #end
@@ -186166,10 +186351,11 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #rarity 5
 #req_land 1
 #req_pop0ok
+#req_unmagic -2 -- only while Magic is +2 or lower, so it stops at +3
+#req_rare 80 -- settles near +2 from a Magic 0 dominion
 #msg "Scale increase"
 #notext
 #nolog
-#decscale 3  -- Growth
 #decscale 5  -- Magic
 #end
 
@@ -187327,6 +187513,7 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_fort 1
 #req_owncapital 0
 #req_pop0ok
+#req_land 1
 #msg "Ghoul creation"
 #nation -2
 #kill 1
@@ -188399,6 +188586,7 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #nation -2
 #req_permonth 3
 #req_pop0ok
+#req_land 1
 #msg "Dom increase"
 #notext
 #nolog
@@ -189307,6 +189495,7 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_capital 0
 #req_permonth 1
 #req_pop0ok
+#req_land 1
 #msg "A Crone of Avalon that has escaped the fall of the Tower has pledged her services.[Fallen Tower]"
 #com 153  -- Crone of Avalon
 #end
@@ -196652,6 +196841,7 @@ It is now fully repaired and a new crew has been assigned to it."
 #req_fornation 105 -- Ragha
 #req_owncapital 1
 #req_cold -1 -- 1 heat or colder
+#req_nositenbr 2604 -- Airya Reign: no Zaotar preaching here
 #msg "Summer has arrived in Ragha, and with it the rule of the Turan."
 #header 2
 #nolog
@@ -196665,6 +196855,7 @@ It is now fully repaired and a new crew has been assigned to it."
 #req_fornation 105 -- Ragha
 #req_owncapital 1
 #req_heat -1 -- 1 cold or hotter
+#req_nositenbr 2603 -- Turan Reign: no Dastur preaching here
 #msg "Winter has arrived in Ragha, and with it the rule of the Airya."
 #header 2
 #nolog
@@ -197484,6 +197675,7 @@ It is now fully repaired and a new crew has been assigned to it."
 #newevent
 #rarity -2 -- Uncommon good
 #req_pop0ok
+#req_land 1
 #msg "A wizard has appeared. He claims to be returning to his fellows at the Academy of High Magics. Unfortunately he seems to have suffered from some kind of mind-addling magic and he cannot remember where it is located. Probably in this or adjoining provinces. In the meantime, he has agreed to serve. [Academy of Dark Magics]"
 #req_nearbysite 1
 #nation -2
@@ -197493,7 +197685,9 @@ It is now fully repaired and a new crew has been assigned to it."
 #newevent
 #rarity -2 -- Uncommon good
 #req_pop0ok
+#req_land 1
 #req_unluck 1
+#req_rare 10
 #msg "A wizard has appeared. He claims to be returning to his fellows at the Academy of High Magics. Unfortunately he seems to have suffered from some kind of mind-addling magic and he cannot remember where it is located. Probably in this or adjoining provinces. In the meantime, he has agreed to serve."
 #nation -2
 #com 3499 -- Wizard
@@ -197561,6 +197755,7 @@ It is now fully repaired and a new crew has been assigned to it."
 #newevent
 #rarity -2 -- Uncommon good
 #req_pop0ok
+#req_land 1
 #msg "A wizard has appeared. He claims to be returning to his fellows at the Academy of High Magics. Unfortunately he seems to have suffered from some kind of mind-addling magic and he cannot remember where it is located. Probably in this or adjoining provinces. In the meantime, he has agreed to serve. [Academy of Deep Waters]"
 #req_nearbysite 1
 #nation -2
@@ -197570,7 +197765,9 @@ It is now fully repaired and a new crew has been assigned to it."
 #newevent
 #rarity -2 -- Uncommon good
 #req_pop0ok
+#req_land 1
 #req_unluck 1
+#req_rare 10
 #msg "A wizard has appeared. He claims to be returning to his fellows at the Academy of High Magics. Unfortunately he seems to have suffered from some kind of mind-addling magic and he cannot remember where it is located. Probably in this or adjoining provinces. In the meantime, he has agreed to serve."
 #nation -2
 #com 3495 -- Wizard
@@ -197639,6 +197836,7 @@ It is now fully repaired and a new crew has been assigned to it."
 #newevent
 #rarity -2 -- Uncommon good
 #req_pop0ok
+#req_land 1
 #msg "A wizard has appeared. He claims to be returning to his fellows at the Academy of High Magics. Unfortunately he seems to have suffered from some kind of mind-addling magic and he cannot remember where it is located. Probably in this or adjoining provinces. In the meantime, he has agreed to serve. [Academy of Storms and Thunder]"
 #req_nearbysite 1
 #nation -2
@@ -197648,7 +197846,9 @@ It is now fully repaired and a new crew has been assigned to it."
 #newevent
 #rarity -2 -- Uncommon good
 #req_pop0ok
+#req_land 1
 #req_unluck 1
+#req_rare 10
 #msg "A wizard has appeared. He claims to be returning to his fellows at the Academy of High Magics. Unfortunately he seems to have suffered from some kind of mind-addling magic and he cannot remember where it is located. Probably in this or adjoining provinces. In the meantime, he has agreed to serve."
 #nation -2
 #com 3496 -- Wizard
@@ -197719,6 +197919,7 @@ It is now fully repaired and a new crew has been assigned to it."
 #newevent
 #rarity -2 -- Uncommon good
 #req_pop0ok
+#req_land 1
 #msg "A wizard has appeared. He claims to be returning to his fellows at the Academy of High Magics. Unfortunately he seems to have suffered from some kind of mind-addling magic and he cannot remember where it is located. Probably in this or adjoining provinces. In the meantime, he has agreed to serve. [Academy of Unseen Colors]"
 #req_nearbysite 1
 #nation -2
@@ -197728,7 +197929,9 @@ It is now fully repaired and a new crew has been assigned to it."
 #newevent
 #rarity -2 -- Uncommon good
 #req_pop0ok
+#req_land 1
 #req_unluck 1
+#req_rare 10
 #msg "A wizard has appeared. He claims to be returning to his fellows at the Academy of High Magics. Unfortunately he seems to have suffered from some kind of mind-addling magic and he cannot remember where it is located. Probably in this or adjoining provinces. In the meantime, he has agreed to serve."
 #nation -2
 #com 3498 -- Wizard
@@ -197796,6 +197999,7 @@ It is now fully repaired and a new crew has been assigned to it."
 #newevent
 #rarity -2 -- Uncommon good
 #req_pop0ok
+#req_land 1
 #msg "A wizard has appeared. He claims to be returning to his fellows at the Academy of High Magics. Unfortunately he seems to have suffered from some kind of mind-addling magic and he cannot remember where it is located. Probably in this or adjoining provinces. In the meantime, he has agreed to serve. [Academy of the Deeper Earth]"
 #req_nearbysite 1
 #nation -2
@@ -197805,7 +198009,9 @@ It is now fully repaired and a new crew has been assigned to it."
 #newevent
 #rarity -2 -- Uncommon good
 #req_pop0ok
+#req_land 1
 #req_unluck 1
+#req_rare 10
 #msg "A wizard has appeared. He claims to be returning to his fellows at the Academy of High Magics. Unfortunately he seems to have suffered from some kind of mind-addling magic and he cannot remember where it is located. Probably in this or adjoining provinces. In the meantime, he has agreed to serve."
 #nation -2
 #com 3494 -- Wizard
@@ -197875,6 +198081,7 @@ It is now fully repaired and a new crew has been assigned to it."
 #newevent
 #rarity -2 -- Uncommon good
 #req_pop0ok
+#req_land 1
 #msg "A wizard has appeared. He claims to be returning to his fellows at the Academy of High Magics. Unfortunately he seems to have suffered from some kind of mind-addling magic and he cannot remember where it is located. Probably in this or adjoining provinces. In the meantime, he has agreed to serve. [Academy of the Hidden Flame]"
 #req_nearbysite 1
 #nation -2
@@ -197884,7 +198091,9 @@ It is now fully repaired and a new crew has been assigned to it."
 #newevent
 #rarity -2 -- Uncommon good
 #req_pop0ok
+#req_land 1
 #req_unluck 1
+#req_rare 10
 #msg "A wizard has appeared. He claims to be returning to his fellows at the Academy of High Magics. Unfortunately he seems to have suffered from some kind of mind-addling magic and he cannot remember where it is located. Probably in this or adjoining provinces. In the meantime, he has agreed to serve."
 #nation -2
 #com 3493 -- Wizard
@@ -197954,6 +198163,7 @@ It is now fully repaired and a new crew has been assigned to it."
 #newevent
 #rarity -2 -- Uncommon good
 #req_pop0ok
+#req_land 1
 #msg "A wizard has appeared. He claims to be returning to his fellows at the Academy of High Magics. Unfortunately he seems to have suffered from some kind of mind-addling magic and he cannot remember where it is located. Probably in this or adjoining provinces. In the meantime, he has agreed to serve. [Academy of the Spheres]"
 #req_nearbysite 1
 #nation -2
@@ -197963,7 +198173,9 @@ It is now fully repaired and a new crew has been assigned to it."
 #newevent
 #rarity -2 -- Uncommon good
 #req_pop0ok
+#req_land 1
 #req_unluck 1
+#req_rare 10
 #msg "A wizard has appeared. He claims to be returning to his fellows at the Academy of High Magics. Unfortunately he seems to have suffered from some kind of mind-addling magic and he cannot remember where it is located. Probably in this or adjoining provinces. In the meantime, he has agreed to serve."
 #nation -2
 #com 3497 -- Wizard
@@ -198386,6 +198598,7 @@ It is now fully repaired and a new crew has been assigned to it."
 #rarity 5
 #req_pop0ok
 #req_targrealmnr 9366 -- E
+#req_fornation 12 -- EA Marverni, a besieger owns the province
 #nation 12 -- EA Marverni
 #msg "The Local Deity in ##landname## has graciously accepted the offering and returned some of the gems to the treasury."
 #req_targforeignok
@@ -198400,6 +198613,7 @@ It is now fully repaired and a new crew has been assigned to it."
 #rarity 5
 #req_pop0ok
 #req_targrealmnr 9367 -- S
+#req_fornation 12 -- EA Marverni, a besieger owns the province
 #nation 12 -- EA Marverni
 #msg "The Local Deity in ##landname## has graciously accepted the offering and returned some of the gems to the treasury."
 #req_targforeignok
@@ -198414,6 +198628,7 @@ It is now fully repaired and a new crew has been assigned to it."
 #rarity 5
 #req_pop0ok
 #req_targrealmnr 9368 -- N
+#req_fornation 12 -- EA Marverni, a besieger owns the province
 #nation 12 -- EA Marverni
 #msg "The Local Deity in ##landname## has graciously accepted the offering and returned some of the gems to the treasury."
 #req_targforeignok
@@ -198428,6 +198643,7 @@ It is now fully repaired and a new crew has been assigned to it."
 #rarity 5
 #req_pop0ok
 #req_targrealmnr 9369 -- B
+#req_fornation 12 -- EA Marverni, a besieger owns the province
 #nation 12 -- EA Marverni
 #msg "The Local Deity in ##landname## has graciously accepted the offering and returned some of the gems to the treasury."
 #req_targforeignok
@@ -198435,6 +198651,23 @@ It is now fully repaired and a new crew has been assigned to it."
 #nolog
 #req_varpos 6018
 #force2d6vis 8 -- B
+#killtarg
+#end
+
+#newevent
+#rarity 5
+#req_pop0ok
+#req_targrealmnr 9366 -- E
+#req_targrealmnr 9367 -- S
+#req_targrealmnr 9368 -- N
+#req_targrealmnr 9369 -- B
+#req_notfornation 12 -- EA Marverni, a besieger owns the province
+#nation 12 -- EA Marverni
+#msg "no refund under siege, kill dummy"
+#req_targforeignok
+#nolog
+#notext
+#req_varpos 6018
 #killtarg
 #end
 
@@ -200734,6 +200967,20 @@ The Grasping Maw is a mass of vines with a great maw in the middle of it. Once a
 
 #selectevent 3269 -- Blood hunt peasant assassination 2
 #req_minunrest 25
+#end
+
+#selectevent 2342 -- Witch in the woods: crossbreed never arrived, now joins the garrison
+#clear
+#rarity -1
+#req_targpath1 6
+#req_targmale 1
+#req_forest 1
+#req_magic 0
+#req_growth 0
+#req_targgod 0
+#msg "One of your mages has consorted with a witch in the woods. After an unnaturally short pregnancy, the crone gave birth to a monster, who now follows his father like a loyal dog."
+#nation -2
+#1unit -12 -- random crossbreed
 #end
 
 
