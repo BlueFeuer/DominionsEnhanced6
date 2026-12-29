@@ -39437,6 +39437,7 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #amphibian
 #giftofwater 20
 #skilledrider 7
+#nofalldmg
 #spellsinger
 #female
 #size 3
@@ -56991,6 +56992,7 @@ Abyssal Pillars can be recruited at all Basalt Cities."
 #polyimmune
 #mountmnr 9140 -- fel beast
 #skilledrider 5
+#nofalldmg
 #poisonres 25
 #coldres 15
 #fear 10
@@ -60592,6 +60594,7 @@ Thram'zu Bacht practice the magic of the Thram'zu and can reanimate 8 deep fishb
 #magicskill 9 3
 #mountmnr 9305
 #skilledrider 8
+#nofalldmg
 #latehero 8
 #end
 
@@ -66590,6 +66593,7 @@ The whale's carcass has been entirely consumed, and the whale has gained more sk
 #nametype 129 -- indian male
 #humanoid
 #skilledrider 3
+#nofalldmg
 #magicskill 9 2 -- Holy
 #holy
 #expertleader
@@ -66610,6 +66614,7 @@ The whale's carcass has been entirely consumed, and the whale has gained more sk
 #landshape -1
 #watershape 8934
 #mountmnr 8933
+#nofalldmg
 #mountedinspector
 --#shapechange 8936 -- Unmounted land shape
 #end
@@ -69492,10 +69497,12 @@ Cannot be recruited until Break the Deadlock is cast."
 
 #selectmonster 7854 -- Volans Knight Commander
 #skilledrider 7 -- 4 -> 7
+#nofalldmg
 #end
 
 #selectmonster 7782 -- Swan Champion
 #skilledrider 7 -- 4 -> 7
+#nofalldmg
 #end
 
 #selectmonster 7399 -- Red Knight
@@ -69608,6 +69615,7 @@ Cannot be recruited until Break the Deadlock is cast."
 
 #selectmonster 8141 -- Storm Knight
 #skilledrider 5 -- 3 -> 5
+#nofalldmg
 #end
 
 
@@ -69617,6 +69625,7 @@ Cannot be recruited until Break the Deadlock is cast."
 
 #selectmonster 8680 -- Son of Muspel
 #skilledrider 5 -- 2 -> 5
+#nofalldmg
 #end
 
 #selectmonster 6891 -- Tsowo
@@ -69677,6 +69686,7 @@ Cannot be recruited until Break the Deadlock is cast."
 
 #selectmonster 8250 -- Unconquered Warrior
 #skilledrider 4 -- 2 -> 4
+#nofalldmg
 #end
 
 #selectmonster 9608 -- Yan Lifida
@@ -70449,6 +70459,7 @@ Cannot be recruited until Break the Deadlock is cast."
 
 #selectmonster 2629 -- Zhayedan Spahbed
 #skilledrider 4 -- 1 -> 4
+#nofalldmg
 #end
 
 #selectmonster 2587 -- Zhayedan
@@ -70761,6 +70772,7 @@ Cannot be recruited until Break the Deadlock is cast."
 
 #selectmonster 887 -- Spider Lord
 #skilledrider 2 --  -> 2
+#nofalldmg
 #end
 
 #selectmonster 886 -- Spider Knight
@@ -70773,6 +70785,7 @@ Cannot be recruited until Break the Deadlock is cast."
 
 #selectmonster 890 -- Voice of the Hunters
 #skilledrider 1 --  -> 1
+#nofalldmg
 #end
 
 #selectmonster 545 -- Shark Knight
