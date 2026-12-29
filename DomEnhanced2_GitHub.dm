@@ -192914,7 +192914,7 @@ This event did not directly reduce income, and is only reporting on the income a
 
 #newevent -- Elf elves no dolmen
 #rarity 5
---#req_land 1
+#req_land 1
 #req_ench 221 -- Ench21 -- Samhain
 #req_nomonster 7662 -- Dolmen
 #req_domchance 1
@@ -192931,7 +192931,7 @@ This event did not directly reduce income, and is only reporting on the income a
 
 #newevent -- Elf elves dolmen
 #rarity 5
---#req_land 1
+#req_land 1
 #req_ench 221 -- Ench21 -- Samhain
 #req_monster 7662 -- Dolmen
 #req_domchance 20
@@ -192949,7 +192949,7 @@ This event did not directly reduce income, and is only reporting on the income a
 
 #newevent -- Elf elves dolmen 2
 #rarity 5
---#req_land 1
+#req_land 1
 #req_ench 221 -- Ench21 -- Samhain
 #req_monster 7662 -- Dolmen
 #req_domchance 20
