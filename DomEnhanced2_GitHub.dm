@@ -3506,6 +3506,12 @@
 #end
 
 
+#newweapon 1852 -- Shadow Grab and Swallow
+#copyweapon 609 -- Grab and Swallow
+#name "Shadow Grab and Swallow"
+#hardmrneg
+#end
+
 #newweapon 1853 -- Shadow Bite
 #copyweapon 281 -- Spectral Sword
 #name "Shadow Bite"
@@ -5515,7 +5521,7 @@
 #copyarmor 251
 #name "Lifidi Barding"
 #rcost 12
-#protparts 14 9
+#protparts 14 12
 #woodenarmor
 #magicarmor
 #end
@@ -9221,6 +9227,9 @@
 
 #newmonster 6639
 #copystats 2229  -- Forest Giant
+#clearspec -- removes undisciplined and forest survival
+#mountainsurvival
+#nametype 115
 #name "Stone Giant"
 #descr "Stone Giants are extremely large humanoids with a stony hide and limited intelligence. They delight in smashing smaller creatures with their massive clubs, and can be convinced to follow a commander as as long as they get a steady supply of targets. Stone Giants are nearly impervious to damage, but their simple minds leave them vulnerable to magic."
 #spr1 "nihuala/stonegiant.tga"
@@ -18405,6 +18414,8 @@ Leonardo is not a greedy man and cares little for material wealth, being only in
 #spr2 "gondwana/iyokuo2.tga"
 #descr "The Iyokuo are warriors drawn from local villages and towns. They must provide their own weapons and armor, however they earn plunder and other spoils of war. Seasoned warriors use spears and shields to form a battle line and most have obtained some armor."
 #rpcost 9
+#xpshape 40
+#xpshapemon 6963 -- Iyokuo Veteran
 #weapon 1  -- Spear
 #weapon 21  -- Javelin
 #armor 518 -- Llamelar Leather
@@ -18421,6 +18432,8 @@ Leonardo is not a greedy man and cares little for material wealth, being only in
 #spr2 "gondwana/iyokuolong2.tga"
 #descr "The Iyokuo are warriors drawn from local villages and towns. They must provide their own weapons and armor, however they earn plunder and other spoils of war. Seasoned warriors use spears and shields to form a battle line and most have obtained some armor."
 #rpcost 9
+#xpshape 40
+#xpshapemon 6964 -- Iyokuo Veteran Longspear
 #weapon 315  -- Machaka Spear
 #armor 518 -- Llamelar Leather
 #armor 135  -- Bronze Cap
@@ -19483,6 +19496,7 @@ Leonardo is not a greedy man and cares little for material wealth, being only in
 #weapon 8  -- Broad Sword
 #weapon 21  -- Javelin
 #armor 10  -- Leather Hauberk
+#armor 148  -- Crown
 #armor 2  -- Shield
 #end
 
@@ -19660,6 +19674,7 @@ Leonardo is not a greedy man and cares little for material wealth, being only in
 #weapon 8  -- Broad Sword
 #weapon 6  -- Short Sword
 #armor 10
+#armor 148  -- Crown
 #end
 
 #newmonster 7018
@@ -19687,6 +19702,7 @@ Leonardo is not a greedy man and cares little for material wealth, being only in
 #ambidextrous 2
 #weapon 8  -- Broad Sword
 #armor 10  -- Leather Hauberk
+#armor 148  -- Crown
 #armor 2  -- Shield
 #end
 
@@ -25035,7 +25051,7 @@ The Pantokrator beheld this slight, and called Iblis sinner, and banished him to
 #magicskill 2 2
 #magicskill 6 3
 #batstartsum2d6 1224  -- Dire Wolf
-#onebattlespell 1195 -- Grip of Winter
+#onebattlespell 1014 -- Howl
 #regeneration 10
 #prot 15
 #gcost 0
@@ -27460,6 +27476,8 @@ The Pantokrator beheld this slight, and called Iblis sinner, and banished him to
 #montag 1018
 #montagweight 4
 #mr 7
+#prot 20
+#ap 14
 #end
 
 
@@ -29649,7 +29667,7 @@ While in the form of an old man, all paths are increased and allows the use of N
 #custommagic 49024 100
 #custommagic 49024 100
 #gcost 210
-#monpresentrec 12006  -- Mind Lord
+#monpresentrec -1165  -- Mind Lord, Auluudh or First Spawn
 #slave
 #slowrec
 #end
@@ -31092,6 +31110,7 @@ While in the form of an old man, all paths are increased and allows the use of N
 #copyspr 925  -- Tarrasque
 #name "Awoken Tarrasque"
 #descr "The tarrasque is an ancient, poison-breathing dragon of tremendous size. It has been reawakened by some mad mage who hopes that it will aid him in battle. The tarrasque regenerates wounds, has an incredibly thick hide and is constantly surrounded by noxious vapors. Now the full power of the creature has been unleashed it will release clouds of poison that will pollute the entire battlefield and regenerate wounds at tremendous speed."
+#pooramphibian
 #onebattlespell 1211 -- Foul Vapours
 #regeneration 20  -- %
 #twiceborn 7223 -- Dracowight
@@ -31114,6 +31133,7 @@ While in the form of an old man, all paths are increased and allows the use of N
 #name "Awoken Ancient Presence"
 #descr "In the deepest parts of the most fearsome swamps there is something that devours everything that dares to enter its domain. This is known as the Ancient Presence. It is very old and grows larger by incorporating the victims that it devours whole as a part of itself. No hero can stand against the Ancient Presence, for it devours and incorporates anyone that gets close and only becomes stronger. Now the full power of the being has been unleashed it can release the souls those it has consumed to serve it and will pollute the battlefield with the essence of the swamp."
 #miscshape
+#pooramphibian
 #onebattlespell 1175 -- Quagmire
 #battlesum1 7520 -- summons 0-1 swamp ghost per turn
 #end
@@ -34555,7 +34575,7 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #spr2 "magicenhanced/eeicegolem2.tga"
 #clearweapons
 #name "Ice Golem"
-#descr "An Ice Golem is a magically animated statue constructed from solid ice. It is almost invulnerable in cold climates, however in warm lands it will soften and become easier to damage. It radiates cold and strikes with bladed fists of magical ice. The Ice Golem is a magical construct and will fall apart if left on the battlefield without magical leadership."
+#descr "An Ice Golem is a magically animated statue constructed from solid ice. It is almost invulnerable in cold climates, however in warm lands it will soften and become easier to damage. It radiates cold and strikes with bladed fists of magical ice. Its ice is harder than rock and can smash through a city's gates. The Ice Golem is a magical construct and will fall apart if left on the battlefield without magical leadership."
 #prot 18
 #hp 88
 #str 23
@@ -34566,6 +34586,7 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #iceprotinspector 2
 #cold 8
 #coldres 25
+#siegebonus 20
 #weapon 69  -- Icicle Fist
 #weapon 69  -- Icicle Fist
 #end
@@ -37316,17 +37337,20 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #mr 16
 #mor 30
 #str 15
-#att 12
-#def 12
+#att 13
+#def 13
 #ap 15
 #enc 2
+#darkpower 1
 #stealthy 5
 #fireres 5
 #poisonres 15
 #okundeadleader
 #okleader
-#custommagic 36864 100 -- 100% B/D
+#custommagic 16384 75 -- G
+#custommagic 32768 75 -- B
 #weapon 595  -- Hynpotize
+#weapon 207  -- Venomous Claw
 #weapon 207  -- Venomous Claw
 #weapon 68  -- Barbed Tail
 #end
@@ -37628,6 +37652,7 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #name "Black Drake"
 #descr "The Black Drake is a manifestation of the alchemical principle of nigredo, the process of blackening or putrefaction. It is a large, ethereal drakelike creature whose breath will cause matter to putrefy and decay. It is a magical, mindless being that must be commanded by a mage."
 #hp 22
+#size 5
 #str 14
 #ap 12
 #flying
@@ -37649,6 +37674,7 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #descr "The White Eagle is a manifestation of the alchemical principle of albedo, the process of whitening or purification. It is a large, ethereal eagle that can strike at impurity with its beak and has sharp talons. Wherever it strikes a cloud of purifying vitae will erupt that destroys undead and demonic beings. It is a magical, mindless being that must be commanded by a mage."
 #hp 28
 #str 14
+#def 14
 #ap 12
 #flying
 #mapmove 22
@@ -38581,7 +38607,7 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #name "Spirit"
 #spr1 "magicenhanced/eesolomoriah.tga"
 #spr2 "magicenhanced/eesolomoriah2.tga"
-#descr "Solomoriah is an ancient spirit that resides on the astral plane. Once a primordial spirit of nature, Solomoriah once served a previous Pantokrator and helped bring life to the world. However, when its services were no longer needed the spirit was bound in a huge stone statue for eternity. Eventually its powers began to manifest themselves and through a great effort of will it shattered the statue and escaped to the astral plane. Now freed from the material world, it appears as an ethereal winged beast with unearthly claws and a bit that can tear away the soul. Solomoriah has amassed great knowledge of the astral plane aswell as the earth and the sky during its long imprisonment. It is rumoured that a shard of the statue still exists, and can be used to summon and bind Solomoriah to this realm once more."
+#descr "Solomoriah is an ancient spirit that resides on the astral plane. Once a primordial spirit of nature, Solomoriah once served a previous Pantokrator and helped bring life to the world. However, when its services were no longer needed the spirit was bound in a huge stone statue for eternity. Eventually its powers began to manifest themselves and through a great effort of will it shattered the statue and escaped to the astral plane. Now freed from the material world, it appears as an ethereal winged beast with unearthly claws and a bite that can tear away the soul. Solomoriah has amassed great knowledge of the astral plane aswell as the earth and the sky during its long imprisonment. It is rumoured that a shard of the statue still exists, and can be used to summon and bind Solomoriah to this realm once more."
 #fixedname "Solomoriah"
 #unique
 #lizard -- Quadruped bugged
@@ -43821,6 +43847,10 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 
 #newmonster 8110
 #copystats 2229  -- Forest Giant
+#clearspec -- removes undisciplined
+#forestsurvival
+#nametype 115
+#poorleader
 #clearweapons
 #spr1 "fennoscandia/fsstallo.tga"
 #spr2 "fennoscandia/fsstallo2.tga"
@@ -43982,6 +44012,7 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #armor 192  -- Magic Furs
 #weapon 238  -- Magic Staff
 #twiceborn 9327 -- Troll Wight
+#lich 9328 -- Troll Lich
 #end
 
 #newmonster 8117
@@ -51922,6 +51953,7 @@ Dragon Priests can be recruited in any land fort."
 #fireres 15
 #mr 18
 #mor 30
+#fear 5
 #prec 10
 #mapmove 16
 #mountainsurvival
@@ -54175,7 +54207,7 @@ This ship is undergoing maintenance and will be fully repaired and recrewed at t
 #humanoid -- Equipment
 #itemslots 786432
 #weapon 1865 -- Shadow Club
-#weapon 609 -- Grab and Swallow
+#weapon 1852 -- Shadow Grab and Swallow
 #montagweight 1 -- Other tags
 #montag 1073 -- Shadow Troll
 #end
@@ -61159,6 +61191,15 @@ Companions are recruited in pairs and two must be recruited at once."
 #magicskill 5 2
 #end
 
+#newmonster 9328 -- Troll Lich
+#copystats 3947 -- Lich, size 5
+#spr1 "magicenhanced/blue_trollwight1.png"
+#spr2 "magicenhanced/blue_trollwight2.png"
+#name "Troll Lich"
+#descr "A Troll Lich is the dried husk of a troll adept in Death magic that has performed the Lichcraft ritual on himself. The caster removes his viscera and hides it in an urn outside his body, taking his own life in the process. Upon completing the ritual the caster becomes an immortal Lich with increased understanding and powers of death magic. Should the body of the lich be physically destroyed, a new one is formed from the dust of the dead."
+#reformtime 0
+#end
+
 #newmonster 9329 -- Feaster from the Stars
 #copyspr 1
 --#spr1 "xxxx"
@@ -67356,7 +67397,7 @@ The whale's carcass has been entirely consumed, and the whale has gained more sk
 #gcost 10025
 #rcost 8
 #rpcost 10000
-#holycost 2
+#holycost 1
 #hp 12
 #str 12
 #att 11
@@ -70367,6 +70408,7 @@ Cannot be recruited until Break the Deadlock is cast."
 
 #selectmonster 791 -- Red Guard
 #skilledrider 5 -- 2 -> 5
+#str 12 -- 10 -> 12
 #end
 
 #selectmonster 1207 -- Eponi Chieftain
@@ -71088,6 +71130,10 @@ Cannot be recruited until Break the Deadlock is cast."
 #selectmonster 208 -- War Shambler poison barbs
 #weapon 1808
 #descr "War shamblers are shamblers equipped with turtle-shell shields, coral glaives and coral armor. They are trained in combat and are fierce warriors"
+#end
+
+#selectmonster 1684 -- War Shambler (EA) stone spear in description
+#descr "War shamblers are shamblers equipped with turtle-shell shields, stone spears and sharkskin armor. They are trained in combat and are fierce warriors."
 #end
 
 
@@ -83292,8 +83338,8 @@ The Worm Lord has learnt all of magic that it can and now there is nothing left 
 #enc 1
 #mapmove 2
 #ap 12
-#weapon 823  -- Golden Claw
-#weapon 823  -- Golden Claw
+#weapon 838  -- Pincer
+#weapon 838  -- Pincer
 #fear 5
 #amphibian
 #darkvision 50
@@ -83925,7 +83971,7 @@ The Worm Lord has learnt all of magic that it can and now there is nothing left 
 #end
 
 #selectmonster 138 -- Gorgon
-#descr "The Gorgons were three divine sisters born at the dawn of time. When the youngest of them was assaulted by a servant of the Pantokrator they were collectively punished for defending her. The sisters were transformed into beasts of horrific appearance. Their hair are masses of snakes and their eyes burn with amber fire. Great flapping bat wings grow from their shoulders. So horrible were their appearance that anyone who looked upon their faces turned to stone. But this was not enough for the servant. On his request the Pantokrator imprisoned the three gorgons for eternity and the youngest sister was bereft of her immortality, should she ever escape her prison. Now with the Pantokrator gone one of the sisters is stirring and her shackles are weakening."
+#descr "The Gorgons were three divine sisters born at the dawn of time. When the youngest of them was assaulted by a servant of the Pantokrator they were collectively punished for defending her. The sisters were transformed into beasts of horrific appearance. Their hair are masses of snakes and their eyes burn with amber fire. Great flapping bat wings grow from their shoulders. So horrible were their appearance that anyone who looked upon their faces turned to stone. But this was not enough for the servant. On his request the Pantokrator imprisoned the three gorgons for eternity and the youngest sister was bereft of her immortality, should she ever escape her prison. Now with the Pantokrator gone the youngest sister is stirring and her shackles are weakening."
 #diseaseres 100
 #gcost 200
 #pathcost 40
@@ -89308,6 +89354,7 @@ He is accompanied by the souls of his subjects that have followed him into the w
 #mr 20
 #userestricteditem 8
 #amphibian
+#montag 1165  -- Unlocks Enslaved Mage
 #itemslots 786432
 #clearmagic
 #magicskill 2 1
@@ -90033,7 +90080,7 @@ He is accompanied by the souls of his subjects that have followed him into the w
 #end
 
 #selectmonster 3650 -- Immortal Gorgon
-#descr "The Gorgons were three divine sisters born at the dawn of time. When the youngest of them was assaulted by a servant of the Pantokrator they were collectively punished for defending her. The sisters were transformed into beasts of horrific appearance. Their hair are masses of snakes and their eyes burn with amber fire. Great flapping bat wings grow from their shoulders. So horrible were their appearance that anyone who looked upon their faces turned to stone. But this was not enough for the servant. On his request the Pantokrator imprisoned the three gorgons for eternity and the youngest sister was bereft of her immortality, should she ever escape her prison. Now with the Pantokrator gone one of the sisters is stirring and her shackles are weakening."
+#descr "The Gorgons were three divine sisters born at the dawn of time. When the youngest of them was assaulted by a servant of the Pantokrator they were collectively punished for defending her. The sisters were transformed into beasts of horrific appearance. Their hair are masses of snakes and their eyes burn with amber fire. Great flapping bat wings grow from their shoulders. So horrible were their appearance that anyone who looked upon their faces turned to stone. But this was not enough for the servant. On his request the Pantokrator imprisoned the three gorgons for eternity and the youngest sister was bereft of her immortality, should she ever escape her prison. Now with the Pantokrator gone one of the elder sisters is stirring and her shackles are weakening."
 #diseaseres 100
 #gcost 180
 #pathcost 60
@@ -92199,6 +92246,11 @@ Initiates of the Deep can be recruited in any land fort."
 #magicskill 9 3  -- 3H
 #end
 
+#selectmonster 475  -- Crusher
+#descr "A crusher is a magically animated stone construct of immense strength. It is almost invulnerable and strikes with stony fists. Its massive fists can pound castle walls and gates to rubble. The crusher is a magical construct and will fall apart if left on the battlefield without magical leadership."
+#siegebonus 40
+#end
+
 #selectmonster 476  -- Lumber Construct
 #magicskill 6 1  -- 1N
 #custommagic 8192 50  -- 50%N
@@ -92389,6 +92441,7 @@ Initiates of the Deep can be recruited in any land fort."
 
 #selectmonster 2221 -- Troll Seithberender
 #twiceborn 9327 -- Troll Wight
+#lich 9328 -- Troll Lich
 #end
 
 #selectmonster 521  -- Abomination
@@ -92400,6 +92453,14 @@ Initiates of the Deep can be recruited in any land fort."
 #selectmonster 522  -- Cave Drake
 #magicskill 3 1  -- 1E
 #custommagic 1024 50  -- 50% E
+#end
+
+#selectmonster 2529  -- Cave Drake
+#darkvision 100
+#end
+
+#selectmonster 3553  -- Cave Drake, mount of Cave Knight and Drake Lord
+#darkvision 100
 #end
 
 #selectmonster 523  -- Fire Drake
@@ -92754,6 +92815,7 @@ Initiates of the Deep can be recruited in any land fort."
 #weapon 68
 #weapon 1808
 #poisonres 5
+#montag 1054
 #end
 
 #selectmonster 639  -- Kraken King
@@ -92861,6 +92923,8 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #spr2 "vanilla/hellbredhorite_2.png"
 #clearweapons
 #weapon 17 -- axe
+#addrandomage 25 -- 35 -> 25
+#startaff 25 -- 50 -> 25
 #end
 
 #selectmonster 3067  -- Spectral Lictor
@@ -94659,6 +94723,10 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #bodyguard 4
 #end
 
+#selectmonster 1245 -- Aka-Oni Samurai
+#stealthy 0
+#end
+
 #selectmonster 1248 -- Yamabushi
 #descr "Yamabushi are ascetic warrior monks of the Sacred Mountain. Enlightenment is found through the study and contemplation of oneself. This might include heavy drinking and unsavory behavior. The practice of martial arts is a means to perfection of body and mind and the Yamabushi are among the most skilled warriors in all of Jomon, even able to deflect arrows with their blade. Yamabushi live in isolation in search for enlightenment. Therefore they rarely fight in armies and are not as disciplined as the Sohei warrior monks. Some even consider them cowardly."
 #airshield 50
@@ -95017,6 +95085,7 @@ Giboleths can travel on land, but doing so will dry out their skin and eventuall
 #descr "The Feathered Serpent is a serpent with great wings, capable of living in land, sea, or sky, and has a poisonous breath."
 #twiceborn 6830 -- Size 3 Necrophidian
 #amphibian
+#drake
 #end
 
 #selectmonster 1420
@@ -96648,7 +96717,19 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #end
 
 #selectmonster 2229  -- Forest Giant
+#clearspec -- removes undisciplined
+#forestsurvival
+#nametype 115
+#poorleader
 #twiceborn 7231 -- Wight Giant
+#end
+
+#selectmonster 2230  -- Hill Giant
+#clearspec -- removes undisciplined
+#mountainsurvival
+#digest 3
+#nametype 115
+#poorleader
 #end
 
 #selectmonster 2237  -- Sobek Sacred Guard
@@ -98075,20 +98156,48 @@ Abodai can travel on land, but doing so will dry out their skin and eventually b
 
 #selectmonster 2967  -- Hellspawn
 #neednoteat
+#addrandomage 150 -- 200 -> 150
+#startaff 15 -- 25 -> 15
 #end
 
 #selectmonster 2968  -- Hellspawn
 #poorundeadleader
 #neednoteat
+#addrandomage 15 -- 20 -> 15
+#startaff 25 -- 50 -> 25
 #end
 
 #selectmonster 2969  -- Hellspawn
 #poorundeadleader
 #neednoteat
+#addrandomage 15 -- 20 -> 15
+#startaff 25 -- 50 -> 25
 #end
 
 #selectmonster 2970  -- Hellspawn
 #neednoteat
+#addrandomage 200 -- 300 -> 200
+#startaff 25 -- 50 -> 25
+#end
+
+#selectmonster 2971  -- Hellspawn
+#addrandomage 100 -- 150 -> 100
+#startaff 25 -- 50 -> 25
+#end
+
+#selectmonster 2972  -- Hellspawn
+#addrandomage 150 -- 200 -> 150
+#startaff 25 -- 50 -> 25
+#end
+
+#selectmonster 2973  -- Hellspawn
+#addrandomage 150 -- 200 -> 150
+#startaff 25 -- 50 -> 25
+#end
+
+#selectmonster 2974  -- Hellspawn
+#addrandomage 150 -- 200 -> 150
+#startaff 25 -- 50 -> 25
 #end
 
 
@@ -98260,6 +98369,8 @@ Abodai can travel on land, but doing so will dry out their skin and eventually b
 #selectmonster 3061  -- Hellspawn
 #poorundeadleader
 #neednoteat
+#addrandomage 15 -- 20 -> 15
+#startaff 25 -- 50 -> 25
 #end
 
 #selectmonster 3070  -- Chunari upkeep
@@ -98268,6 +98379,8 @@ Abodai can travel on land, but doing so will dry out their skin and eventually b
 
 #selectmonster 3062  -- Hellbred Giant
 #twiceborn 7231 -- Wight Giant
+#addrandomage 300 -- 400 -> 300
+#startaff 25 -- 50 -> 25
 #end
 
 #selectmonster 3064  -- Anzu
@@ -103494,14 +103607,6 @@ Popes are devoted wholly to their God and are forbidden from learning the arcane
 #armor 158 -- Robes
 #end
 
-#selectmonster 6998 -- Unknown
-#armor 572 -- Pelts
-#end
-
-#selectmonster 6999 -- Unknown
-#armor 572 -- Pelts
-#end
-
 #selectmonster 7009 -- Unknown
 #armor 572 -- Pelts
 #end
@@ -104543,6 +104648,7 @@ Popes are devoted wholly to their God and are forbidden from learning the arcane
 
 #newmonster 12000 -- Mind Lord Hero landshape
 #copystats 1691
+#montag 1165  -- Unlocks Enslaved Mage
 #copyspr 1691
 #landdamage 10
 #shrinkhp 50
@@ -104648,6 +104754,7 @@ Popes are devoted wholly to their God and are forbidden from learning the arcane
 
 #newmonster 12006 -- Mind Lord landshape
 #copystats 1521
+#montag 1165  -- Unlocks Enslaved Mage
 #copyspr 1521
 #landdamage 10
 #shrinkhp 43
@@ -125382,7 +125489,6 @@ Popes are devoted wholly to their God and are forbidden from learning the arcane
 #rarity 5
 #earthrange 2
 #astralrange 2
-#scry 1
 #summonlvl3 3742 -- eele s5
 #end
 
@@ -131426,6 +131532,10 @@ Priests: Average"
 
 #selectnation 14 -- EA Pyrene
 #uwbuild 1
+#labcost 600
+#templecost 600
+#forestlabcost 300 -- also cave forests
+#foresttemplecost 300 -- also cave forests
 #addgod 3086 -- Deives of the Sun
 #addgod 8456 -- Bloodstained Edifice
 #addgod 8502 -- Worm Lord
@@ -134941,17 +135051,17 @@ Dominion: Increases unrest, spreads turmoil, creates Dreamers, Madmen and Void B
 
 #selectspell 2010
 #name "Manifest Rubedo"
-#descr "The alchemist conjures a manifestation of the alchemical principle of rubedo, the process of reddening or final transmutation. It is a large, ethereal rooster with a burning tail whose breath will transmute living tissue into base elements. It is a magical, mindless being that must be commanded by a mage."
+#descr "The alchemist conjures two manifestations of the alchemical principle of rubedo, the process of reddening or final transmutation. They are large, ethereal roosters with burning tails whose breath will transmute living tissue into base elements. They are magical, mindless beings that must be commanded by a mage."
 #school 1
 #researchlevel 7
 #path 0 0
 #pathlevel 0 2
 #path 1 3
 #pathlevel 1 1
-#fatiguecost 300
+#fatiguecost 600
 #effect 10001
 #damage 7859
-#nreff 1
+#nreff 2
 #end
 
 #selectspell 2011
@@ -136048,7 +136158,7 @@ Swamp Effect: Defense negates or Earth Grip Str +DRN vs 23 to get free for non-f
 #selectspell 2105
 #copyspell 1089 -- Crusher Construction
 #name "Ice Golem Construction"
-#descr "Creates one Ice Golem. An Ice Golem is a magically animated statue constructed from solid ice. It is almost invulnerable in cold climates, however in warm lands it will soften and become easier to damage. It radiates cold and strikes with bladed fists of ice. The Ice Golem is a magical construct and will fall apart if left on the battlefield without magical leadership."
+#descr "Creates one Ice Golem. An Ice Golem is a magically animated statue constructed from solid ice. It is almost invulnerable in cold climates, however in warm lands it will soften and become easier to damage. It radiates cold and strikes with bladed fists of ice. Its ice is harder than rock and can smash through a city's gates. The Ice Golem is a magical construct and will fall apart if left on the battlefield without magical leadership."
 #path 0 2
 #fatiguecost 500
 #damage 7687
@@ -136163,17 +136273,17 @@ Swamp Effect: Defense negates or Earth Grip Str +DRN vs 23 to get free for non-f
 
 #selectspell 2123
 #name "Manifest Nigredo"
-#descr "The alchemist conjures a manifestation of the alchemical principle of nigredo, the process of blackening or putrefaction. It is a large, ethereal drakelike creature whose breath will cause matter to putrefy and decay. It is a magical, mindless being that must be commanded by a mage."
+#descr "The alchemist conjures two manifestations of the alchemical principle of nigredo, the process of blackening or putrefaction. They are large, ethereal drakelike creatures whose breath will cause matter to putrefy and decay. They are magical, mindless beings that must be commanded by a mage."
 #school 1
 #researchlevel 5
 #path 0 3
 #pathlevel 0 2
 #path 1 5
 #pathlevel 1 1
-#fatiguecost 200
+#fatiguecost 400
 #effect 10001
 #damage 7857
-#nreff 1
+#nreff 2
 #end
 
 #selectspell 2124
@@ -136951,7 +137061,7 @@ Requires a Ring of Returning equipped to the recipient."
 
 #selectspell 2195
 #name "Displacer Beast"
-#descr "The caster summons a Displacer Beast, a semi-intelligent magical animal. They are highly magical creatures with the ability to teleport short distances and obscure their true location. They are often used as guard animals due to their intelligence, using their enhanced senses to detect skulking threats."
+#descr "The caster summons two Displacer Beasts, semi-intelligent magical animals. They are highly magical creatures with the ability to teleport short distances and obscure their true location. They are often used as guard animals due to their intelligence, using their enhanced senses to detect skulking threats."
 #school 0
 #researchlevel 3
 #path 0 7 -- G
@@ -136959,24 +137069,24 @@ Requires a Ring of Returning equipped to the recipient."
 #path 1 4 -- S
 #pathlevel 1 1
 #effect 10001
-#nreff 1
+#nreff 2
 #damage 7813 -- Displacer Beast
-#fatiguecost 200
+#fatiguecost 500
 #end
 
 #selectspell 2196
 #name "Manifest Albedo"
-#descr "The alchemist conjures a manifestation of the alchemical principle of albedo, the process of whitening or purification. It is a large, ethereal eagle that can tear away impurity with its claws and talons. Wherever it strikes a cloud of purifying vitae will erupt that destroys undead and demonic beings. It is a magical, mindless being that must be commanded by a mage."
+#descr "The alchemist conjures two manifestations of the alchemical principle of albedo, the process of whitening or purification. They are large, ethereal eagles that can tear away impurity with their claws and talons. Wherever they strike a cloud of purifying vitae will erupt that destroys undead and demonic beings. They are magical, mindless beings that must be commanded by a mage."
 #school 1
 #researchlevel 6
 #path 0 4
 #pathlevel 0 2
 #path 1 2
 #pathlevel 1 1
-#fatiguecost 100
+#fatiguecost 300
 #effect 10001
 #damage 7858
-#nreff 1
+#nreff 2
 #end
 
 #selectspell 2193
@@ -142964,7 +143074,7 @@ If Rivers of Lava is dispelled, the Rivers will begin to cool and disappear, and
 #researchlevel 5
 #pathlevel 0 3
 #fatiguecost 1200
-#nreff 3
+#nreff 4
 #restricted 63 -- MA Abysia
 #end
 
@@ -143636,7 +143746,7 @@ If Rivers of Lava is dispelled, the Rivers will begin to cool and disappear, and
 #copyspell 731 -- Wind of Death
 #name "Fetid Stench"
 #descr "With this horrible spell, the caster causes diseased fumes of the marshland to fill the air around the battle. The humid miasma settles over the battlefield, infecting the living with horrible swamp-borne diseases. Those affected will contract a terrible wasting malady that will only end in death."
-#researchlevel 5
+#researchlevel 6
 #path 1 6
 #damage 1  -- Disease
 #spec 537399296  -- MR Neg, Lifeless & Undead immune
@@ -146057,7 +146167,7 @@ Defeat Surtr and put a halt to the end times, before the world is reduced to a s
 #copyspell 748 -- Flames from the Sky
 #name "Brahmashirsha Astra"
 #descr "The caster uses a most powerful sacred mantra to imbue the power of the Brahmashirsha Astra into a single blade of grass. This weapon is a single projectile charged with all the power of the universe and must only be used as a last resort. When the weapon is invoked flames, thunder, and a thousand meteors will fall causing destruction in a targeted province. The majority of any army present in the province will die from this powerful attack, but since the entire army is rarely gathered in one camp at a given time, only half of the target province's army can be expected to be struck by the weapon. In addition thousands upon thousands of people will die and the province targeted will become entirely barren for a full year due to the destructive power unleashed."
-#details "Deals 15AP fire damage to half of army in province, Unrest +40, Population -40%. Province set to Death Scale 3 for 1 year."
+#details "Deals fire damage to half of army in province, Unrest +40, Population -40%. Province pushed up to Death Scale 5 over 1 year."
 #path 0 6
 #path 1 4
 #pathlevel 0 5
@@ -149931,7 +150041,7 @@ All effects scale with friendly Dominion."
 #pathlevel 0 1
 #pathlevel 1 1
 #effect 10001
-#fatiguecost 400
+#fatiguecost 300
 #damage 7896
 #nreff 1
 #onlyatsite 4  -- Swamps of Pythia
@@ -151066,7 +151176,7 @@ All effects scale with friendly Dominion."
 #pathlevel 0 1
 #path 1 9
 #pathlevel 1 1
-#fatiguecost 80
+#fatiguecost 50
 #aoe 2004
 #precision 10
 #restricted 116 -- Bogarus
@@ -151846,11 +151956,11 @@ All effects scale with friendly Dominion."
 #selectspell 3324
 #copyspell 1039 -- Contact Forest Giant
 #name "Summon Stallo"
-#descr "The caster calls a few Stallo from the wilderness to serve him. A Stallo is a giant humanoid native to Fennoscandia that likes to eat people and lives in the wilderness. They are related to trolls and can regenerate wounds."
+#descr "The caster calls two Stallo from the wilderness to serve him. A Stallo is a giant humanoid native to Fennoscandia that likes to eat people and lives in the wilderness. They are related to trolls and can regenerate wounds."
 #pathlevel 0 2
 #researchlevel 4
 #fatiguecost 500
-#nreff 3
+#nreff 2
 #damage 8110 -- Stallo
 #restricted 189
 #end
@@ -151862,7 +151972,7 @@ All effects scale with friendly Dominion."
 #fatiguecost 800
 #researchlevel 6
 #damage 8110 -- Stallo
-#nreff 1003 -- 6+
+#nreff 1002 -- 5+
 #restricted 189
 #end
 
@@ -152300,8 +152410,8 @@ All effects scale with friendly Dominion."
 #selectspell 3353
 #copyspell 1423 -- Ritual of five gates
 #name "Bind Infernal Host"
-#descr "Under the direct guidance of the Prophet King his seals can be used for even greater feats. With great care the caster manipulates a great Prince of Demons to provide servants from each of the Infernal realms. Five demonic beings will be extorted and forced to serve the caster. This spell can only be cast at the Palace of the Prophet King."
-#details "Summons a Fiend of Darkness, Devil, Frost Fiend, Storm Demon, and Demon Knight."
+#descr "Under the direct guidance of the Prophet King his seals can be used for even greater feats. With great care the caster manipulates a great Prince of Demons to provide servants from each of the Infernal realms. Demonic beings from all five realms will be extorted and forced to serve the caster. This spell can only be cast at the Palace of the Prophet King."
+#details "Summons 3 Fiends of Darkness, 3 Devils, 3 Frost Fiends, 3 Storm Demons, and 3 Demon Knights."
 #school 0
 #researchlevel 6
 #path 0 4
@@ -154141,7 +154251,7 @@ All effects scale with friendly Dominion."
 #selectspell 3495
 #name "Enter the Dreamtime"
 #descr "Through a great act of meditation the Dreamtime is brought back to the world. The entire world will become infused with magic and magical research will become easier. Magical events will become commonplace and those sensitive to magic will feel its presence wherever they go. As a result creatures from the Dreamtime will appear in great numbers to aid the Alcherans. This enchantment lasts until someone dispels it or the caster dies."
-#details "Magic scales greatly increase across the world. 2-6 Yowies and 1-3 Bunyips appear in capital each month & 25% chance a Dreamhunter commander may appear. 40% chance that Mimis, Yowies or Bunyips will appear in each friendly province every month"
+#details "Magic scales increase by 1 each month across the world, up to +4. 2-12 Yowies and 1-3 Bunyips appear in capital each month & 25% chance a Dreamhunter commander may appear. 40% chance that Mimis, Yowies or Bunyips will appear in each friendly province every month"
 #portent "The Dreamtime has been brought to the world, and magic infuses the land. The followers of ##godname## rejoice at the return of their ancestors, however others see only a plague of magical creatures and bizarre happenings. Will the Dreamtime persist, or will sanity and order be restored to the world?"
 #school 4
 #researchlevel 7
@@ -154242,14 +154352,26 @@ All effects scale with friendly Dominion."
 #onlycoastsrc 1
 #end
 
+#selectspell 4440
+#name "Dragon Mastery"
+#school -1
+#effect 10501  -- +2
+#nreff 1
+#damage 270  -- Dragon Master
+#end
+
 #selectspell 3502
 #copyspell 1073 -- Dragon Master
 #name "Dragon Master"
-#descr "By calling upon the name of the Dragon Kings lesser draconic beings can be compelled to serve the caster.  Every time the caster summons a Drake, Wyvern or Sea Serpent, not one but three beasts will heed the call."
-#details "Grants Dragon Mastery +2."
+#descr "By calling upon the name of the Dragon Kings lesser draconic beings can be compelled to serve a chosen commander. Every time that commander summons a Drake, Wyvern, Feathered Serpent or Sea Serpent, not one but three beasts will heed the call."
+#details "Choose a commander in the caster's province. Grants the target Dragon Mastery +2."
 #researchlevel 6
 #path 0 2
+#effect 10131
+#nreff 1
+#damage 0
 #fatiguecost 1000
+#nextspell 4440
 #restricted 203
 #end
 
@@ -155103,15 +155225,15 @@ All effects scale with friendly Dominion."
 
 #selectspell 3558
 #name "Summon Stone Giants"
-#descr "The caster summons a few Stone Giants. Stone giants are huge, cruel humanoids who delight in smashing smaller creatures with their clubs. Their stony hide makes them almost impervious to damage."
+#descr "The caster summons two Stone Giants. Stone giants are huge, cruel humanoids who delight in smashing smaller creatures with their clubs. Their stony hide makes them almost impervious to damage."
 #school 0  -- Conjuration
 #researchlevel 4
 #path 0 3  -- -----\ Earth 2
 #pathlevel 0 2  -- /
 #effect 10001
 #damage 6639
-#nreff 3
-#fatiguecost 700
+#nreff 2
+#fatiguecost 600
 #restricted 198 -- EA Nihuala
 #restricted 199 -- MA Nihuala
 #restricted 200 -- LA Nihuala
@@ -162448,21 +162570,29 @@ Applies the effects of Holy Avenger to the caster"
 #spec 17626554187776 -- UWOK, MRNHard, Ignore Shields, Bypass mirror image
 #end
 
+#selectspell 4117 -- Blink for Into Thin Air, normal MR
+#copyspell 1262 -- Blink
+#name "A New Place"
+#school -1
+#aoe 0
+#spec 34368147456 -- UWOK, MRN, Ignore Shields, Bypass mirror image
+#end
+
 #selectspell 4174 -- Confusion
 #copyspell 44 -- Extra Cripple
 #name "Directionless"
 #effect 11
 #damage 17179869184 -- Confusion
 #aoe 0
-#spec 17626554187776 -- UWOK, MRNHard, Ignore Shields, Bypass mirror image
-#nextspell 4173
+#spec 34368147456 -- UWOK, MRN, Ignore Shields, Bypass mirror image
+#nextspell 4117
 #end
 
 #selectspell 4175 -- Into Thin Air
 #copyspell 637 -- Gust of Winds
 #name "Into Thin Air"
 #descr "Getting lost and losing things alike is commonplace in the land of dreams, where terrain shifts and spatial reasoning fails. The caster attempts to shift the target's spatial reference in a similar manner, and if successful may move their entire being to a new location either on the battlefield or even as far as a neighboring province. Getting lost is a universal phenomenon and even the mindless or inanimate are not immune."
-#details "MRN to force the target to retreat, otherwise MRN Hard for battlefield teleport and confusion"
+#details "MRN to force the target to retreat, and MRN for battlefield teleport and confusion"
 #school 5 -- thaum
 #researchlevel 5
 #path 0 7
@@ -162482,7 +162612,7 @@ Applies the effects of Holy Avenger to the caster"
 #selectspell 4176 -- Shimmering Cloak
 #copyspell 784
 #name "Shimmering Cloak"
-#descr "The caster cloaks a small group of soldiers in glamour. The images will surround the targets and make it harder for enemies to figure out which one to strike. The images will surround them and make it harder for enemies to figure out which one to strike. A strike will have an equal chance of hitting each image and the original. If an image is hit it will disappear. Unlike some other glamour effects, mirror images are not negated by true sight."
+#descr "The caster cloaks a small group of soldiers in glamour. The images will surround the targets and make it harder for enemies to figure out which one to strike. A strike will have an equal chance of hitting each image and the original. If an image is hit it will disappear. Unlike some other glamour effects, mirror images are not negated by true sight."
 #details "Images created: 2"
 #aoe 3
 #range 5
@@ -162498,7 +162628,7 @@ Applies the effects of Holy Avenger to the caster"
 #selectspell 4177 -- Cloak of Mirrors
 #copyspell 784
 #name "Cloak of Mirrors"
-#descr "The caster cloaks a large group of soldiers in glamour. The images will surround the targets and make it harder for enemies to figure out which one to strike. The images will surround them and make it harder for enemies to figure out which one to strike. A strike will have an equal chance of hitting each image and the original. If an image is hit it will disappear. Unlike some other glamour effects, mirror images are not negated by true sight."
+#descr "The caster cloaks a large group of soldiers in glamour. The images will surround the targets and make it harder for enemies to figure out which one to strike. A strike will have an equal chance of hitting each image and the original. If an image is hit it will disappear. Unlike some other glamour effects, mirror images are not negated by true sight."
 #details "Images created: 2"
 #aoe 3006 -- 15+3
 #range 5
@@ -163028,7 +163158,7 @@ This spell can only be cast in the capital after the Fourth Law of the Dreaming 
 #selectspell 4240 -- Harrespil nextspell
 #name "Blacksteel Forge"
 #descr "The caster creates great forges in the fortress to allow the creation of magical blacksteel armaments in large quantities. The forge is specially designed to allow the creation of incredibly sharp blades that can cut through even the most protective armor. Each sword is made by a master craftsman and requires an immense amount of resources to forge."
-#details "Generates 50 resources and allows recruitment of Blacksteel Swordsmen and Blacksteel Zweihanders."
+#details "Generates 100 resources and allows recruitment of Blacksteel Swordsmen and Blacksteel Zweihanders."
 #school -1
 #researchlevel 0
 #path 0 3 -- E
@@ -163042,7 +163172,7 @@ This spell can only be cast in the capital after the Fourth Law of the Dreaming 
 #copyspell 106  -- Record of Creation
 #name "Create Blacksteel Forge"
 #descr "The caster creates great forges in the fortress to allow the creation of magical blacksteel armaments in large quantities. The forge is specially designed to allow the creation of incredibly sharp blades that can cut through even the most protective armor. Each sword is made by a master craftsman and requires an immense amount of resources to forge."
-#details "Generates 50 resources and allows recruitment of Blacksteel Swordsmen and Blacksteel Zweihanders. Upgrades to an Angel Forge when an Iron Angel is present."
+#details "Generates 100 resources and allows recruitment of Blacksteel Swordsmen and Blacksteel Zweihanders. Upgrades to an Angel Forge when an Iron Angel is present."
 #school 3
 #researchlevel 4
 #path 0 0
@@ -163727,7 +163857,7 @@ Underwater: Targets must resist both effects of the spell a second time with an 
 #pathlevel 0 3
 #pathlevel 1 2
 #fatiguecost 300
-#nreff 1000
+#nreff 1001
 #school 6
 #damage 3757
 #end
@@ -166790,7 +166920,7 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #restricted 58 -- Eriu
 #end
 
-#selectspell 440 -- Curse of Balor
+#selectspell 444 -- Curse of Balor
 #range 5015
 #end
 
@@ -167650,7 +167780,7 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #selectspell 723 -- Ice Strike
 #copyspell 694 -- Falling Frost
 #name "Ice Strike"
-#descr "The caster conjures ice spikes above their enemies to fall upon and impale them. Cold resistance offers no protection against this spell, but heavy armor does. More powerful casters can create more spikes."
+#descr "The caster conjures ice spikes above their enemies to fall upon and impale them. Cold resistance offers no protection against this spell, but heavy armor does."
 #aoe 0
 #path 0 2
 #pathlevel 0 2
@@ -167663,7 +167793,7 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #spec 564324342972480 -- Piercing, Slashing, AP, Ignore shields, More likely to hit head
 #flightspr 10068
 #explspr 10088
-#precision 18
+#precision 16
 #nextspell 0
 #fatiguecost 30
 #end
@@ -167738,7 +167868,7 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #end
 
 #selectspell 756 -- Strand of Arcane Power
-#researchlevel 7
+#researchlevel 8
 #end
 
 #selectspell 757 -- Stellar Strike
@@ -168071,6 +168201,12 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #nextspell 3883 -- heated water cloud
 #end
 
+#selectspell 854 -- Manifest Vitriol
+#descr "The alchemist conjures two manifestations of the alchemical principle of vitriol. They appear as large, green, ethereal lions, whose breath will destroy all metals but gold. They are magical, mindless beings that must be commanded by a mage."
+#fatiguecost 600
+#nreff 2
+#end
+
 #selectspell 850 -- Hellscape
 #fatiguecost 500
 #end
@@ -168278,6 +168414,12 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #end
 
 
+#selectspell 940 -- Bind Scorpion Beast
+#descr "The caster summons and binds two huge scorpions. Scorpion Beasts have mighty stingers, which are poisonous and can pierce even the thickest armor."
+#fatiguecost 400
+#nreff 2
+#end
+
 #selectspell 941 -- Summon Lesser Air Elemental
 #notfornation 73
 #end
@@ -168295,6 +168437,7 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #end
 
 #selectspell 950 -- Cave Crab
+#descr "The Cave Crab resembles an ordinary crab, only larger than a horse instead of a lot smaller than one. It has a thick outer skeleton and one enormous claw that is capable of pinching through just about anything. The Cave Crab is usually not aggressive but wise beings leave it alone as it scuttles along sideways in the caverns. The crab feeds mainly on fungi and dead cave beings, but if presented with the opportunity it might very well produce a few extra dead cave beings to feed on later. With this ritual the mage summons two of the giant crabs and makes them ready to be released upon an enemy army."
 #fatiguecost 300
 #nreff 2
 #end
@@ -168355,6 +168498,10 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #nreff 2008
 #end
 
+#selectspell 965 -- Summon Fire Drake
+#fatiguecost 500
+#end
+
 #selectspell 970 -- School of Sharks
 #nreff 2002 -- 6++
 #end
@@ -168371,9 +168518,10 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 
 #selectspell 983
 #notfornation 28 -- EA Machaka
-#descr "The caster summons a Kithaironic Lion and binds it to his service. The Lion is large and has an exceptionally thick hide along with magical golden fangs and claws."
-#details "Summons 1 Kithaironic Lion with magical attacks."
-#fatiguecost 300
+#descr "The caster summons two Kithaironic Lions and binds them to his service. The Lions are large and have exceptionally thick hides along with magical golden fangs and claws."
+#details "Summons 2 Kithaironic Lions with magical attacks."
+#fatiguecost 600
+#nreff 2
 #end
 
 #selectspell 986 -- At the End of the Rainbow - why isn't this underwater castable??
@@ -168551,8 +168699,14 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 
 #selectspell 1073 -- Dragon Master
 #notfornation 203
+#descr "By calling upon the name of the Dragon Kings lesser draconic beings can be compelled to serve a chosen commander. Every time that commander summons a Drake, Wyvern, Feathered Serpent or Sea Serpent, not one but three beasts will heed the call."
+#details "Choose a commander in the caster's province. Grants the target Dragon Mastery +2."
 #researchlevel 6
+#effect 10131
+#nreff 1
+#damage 0
 #fatiguecost 1000
+#nextspell 4440
 #end
 
 #selectspell 1074 -- Wild Growth
@@ -168597,6 +168751,7 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #end
 
 #selectspell 1089 -- Crusher Construction
+#descr "Creates one Crusher. A Crusher is a magically animated rock construction of immense strength. It is almost invulnerable and strikes with stony fists. Its massive fists can pound castle walls and gates to rubble. The Crusher is a magical construct and will fall apart if left on the battlefield without magical leadership."
 #spec 8388608
 #fatiguecost 600
 #end
@@ -168609,6 +168764,10 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #end
 
 #selectspell 1220 -- Weapons of Sharpness
+#end
+
+#selectspell 1093 -- Iron Gryphon
+#fatiguecost 500
 #end
 
 #selectspell 1096 -- Mechanical Men
@@ -168631,7 +168790,7 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 
 #selectspell 1100 -- Mechanical Militia
 #notfornation 5  -- EA Arco
-#researchlevel 6
+#researchlevel 8
 #fatiguecost 6000
 #end
 
@@ -169171,6 +169330,12 @@ Floating units cannot be targeted by some spells like earth grip or earthquakes.
 #notmnr 6526 -- Cruel Magician
 #end
 
+#selectspell 1155 -- Vile Water
+#descr "The alchemist creates two baths of water and vitriol. The vitriolic water is given form and purpose through powerful alchemical rituals. The alchemical entities are known as Gelatinous Cubes. They slowly slide forward and swallow anything they pass over. Swallowed beings quickly dissolve in the vitriol, unless the cube is destroyed and its magic unraveled."
+#fatiguecost 400
+#nreff 2
+#end
+
 #selectspell 1160 -- Behemoth
 #fatiguecost 500
 #end
@@ -169689,7 +169854,7 @@ Floating units cannot be targeted by some spells like earth grip or earthquakes.
 
 #selectspell 1391 -- Bind Spine Devils
 #name "Bind Spine Devils"
-#descr "The caster sacrifices several blood slaves to contact and bind a trio of Spine Devils. Spine Devils are spine-covered, wingless demons that fight with two venomous claws and a barbed tail. The spines covering their bodies are poisonous and anyone attacking them with short weapons may get poisoned."
+#descr "The caster sacrifices several blood slaves to contact and bind four Spine Devils. Spine Devils are spine-covered, wingless demons that fight with two venomous claws and a barbed tail. The spines covering their bodies are poisonous and anyone attacking them with short weapons may get poisoned."
 #fatiguecost 1100
 #nreff 4
 #end
@@ -169775,7 +169940,7 @@ Floating units cannot be targeted by some spells like earth grip or earthquakes.
 --#nowatertrace 1
 #copyspell 1303 -- Teleport
 #name "Hell Ride"
-#descr "The caster summons a swarm of imps and commands them to carry him to a distant province with haste. Although supernaturally fast the imps are not very strong and can't lift anything heavier than a human. While the imps are faster than normal fliers they cannot teleport and can have the path blocked by impassable mountains, cave walls or the Sea of Ice global enchantment. Larger beings will require more imps and therefore more payment."
+#descr "The caster summons a swarm of imps and commands them to carry him to a distant province with haste. Although supernaturally fast the imps are not very strong. While the imps are faster than normal fliers they cannot teleport and can have the path blocked by impassable mountains, cave walls or the Sea of Ice global enchantment. Larger beings will require more imps and therefore more payment."
 #walkable 1
 #provrange 3
 #fatiguecost 1900
@@ -169852,6 +170017,7 @@ Floating units cannot be targeted by some spells like earth grip or earthquakes.
 #end
 
 #selectspell 1423 -- Ritual of Five Gates
+#details "Summons 3 Fiends of Darkness, 3 Devils, 3 Frost Fiends, 3 Storm Demons, and 3 Demon Knights."
 #fatiguecost 7500
 #nreff 3
 #pathlevel 0 4
@@ -169894,7 +170060,7 @@ Floating units cannot be targeted by some spells like earth grip or earthquakes.
 
 #selectspell 1449 -- The Looming Hell
 #descr "Devils will appear in the dreams of some unfortunate enemies whenever they try to sleep. These Devils, through various threats, will try to persuade their victims to sell their souls and join in the killing of their own commander. The strength of the threats depends on the strength of the God's Dominion, but extreme courage is always required to defy the Devils. The Devils are totally powerless if they are unable to persuade any victims, which may well happen should the enemy commander be more feared than they are. Sometimes the Devils will convince enemy soldiers garrisoned in enemy held provinces to attack and seize control. Whilst active the Infernal powers will provide demonic servants to your Pretender God each month, attempting to curry favour with the Lord of the Looming Hell."
-#details "Up to 5 random enemy units inside the dominion will be offered to sell their souls. Morale save vs 10 + dominion to refuse (4 easier to refuse if commander has fear). Chance for enemy province to be attacked is 2% per Dominion candle. Pretender receives 3-10 demonic troops per month plus demonic leader."
+#details "Up to 5 random enemy units inside the dominion will be offered to sell their souls. Morale save vs 10 + dominion to refuse (4 easier to refuse if commander has fear). Chance for enemy province to be attacked is 2% per Dominion candle. Pretender receives 1 random group of demons per month, led by a demonic commander: 14-22 Imps, Fiery Imps or Shadow Imps, or 8-12 Devils, Fiends of Darkness, Serpent Fiends or Spine Devils."
 #researchlevel 8
 #end
 
@@ -169905,7 +170071,7 @@ Floating units cannot be targeted by some spells like earth grip or earthquakes.
 #path 1 5
 #pathlevel 1 2
 #nreff 1005
-#fatiguecost 6200
+#fatiguecost 5400
 #nextspell 4373
 #end
 
@@ -169913,7 +170079,7 @@ Floating units cannot be targeted by some spells like earth grip or earthquakes.
 #descr "The caster summons and binds any army of Devils and Imps. Devils are infernal beings of great strength. They are born in the fires of the Inferno and are impervious to heat and flame. Their glowing bodies radiate heat and bat-like wings grow from their shoulders. They are armed with an infernal trident and their barbed tail can sting opponents in close combat."
 #researchlevel 7
 #nreff 1008
-#fatiguecost 8000
+#fatiguecost 6900
 #nextspell 4368
 #end
 
@@ -169921,21 +170087,21 @@ Floating units cannot be targeted by some spells like earth grip or earthquakes.
 #descr "The caster calls upon the Lord of the Plague Wind to unleash an infernal tempest. From within the foul gale come several Storm and Disease Demons bent on wreaking havoc. The caster binds them to his service before they can destroy his laboratory. Storm Demons are devils of the tempest realm. They are ethereal and can unleash blasts of infernal lightning upon their enemies. The disease demon is a bringer of disease and illness. It feeds on the prayers and promises given by the despairing victims of its fevers."
 #researchlevel 8
 #nreff 1003
-#fatiguecost 12400
+#fatiguecost 12200
 #nextspell 4374
 #end
 
 #selectspell 1453 -- Forces of Ice
 #researchlevel 7
 #nreff 1009
-#fatiguecost 7400
+#fatiguecost 7200
 #nextspell 4370 
 #end
 
 #selectspell 1454 -- Infernal Crusade
 #descr "The caster summons and binds a demonic force of demon knights leading spine devils clad in armour forged within the depths of hell. Demon Knights are armored demons riding demonic steeds with glowing red eyes. Demon Knights are horrible to behold and their mere presence will cause panic among weaker troops. Spine Devils are spine-covered, wingless demons summoned from the Abyss with human sacrifice. The infernal knights have equipped these devils with armor and cruel weaponry to better inflict suffering upon their enemies."
 #researchlevel 8
-#nreff 1004
+#nreff 1006
 #fatiguecost 13300
 #nextspell 4375
 #end
@@ -170982,7 +171148,9 @@ Can only be cast once per combat round."
 #copyitem 416 -- Pocket Ship
 #spr "magicenhanced/eeilapis.tga"
 #name "Token of the Deep"
-#descr "This unassuming Lapis Lazuli token was created by Thalassa, Queen of the Sea, and originally granted to an adventurer that had performed a great service for her people. The token allows the bearer and a great host beside to step into the ocean where they will be born along by the waves to their destination, wherever that may be. The largest creatures may be too heavy for the waves and will be unable to travel in this manner. The token will also grant passage below the waves, and when beneath the surface the bearer will be accompanied by elemental guardians."
+#descr "This unassuming Lapis Lazuli token was created by Thalassa, Queen of the Sea, and originally granted to an adventurer that had performed a great service for her people. The token allows the bearer and a great host beside to step into the ocean where they will be born along by the waves to their destination, wherever that may be. The largest creatures may be too heavy for the waves and will be unable to travel in this manner. The token will also grant passage below the waves, and when beneath the surface the bearer will be accompanied by elemental guardians.
+
+This item is unique. Only one can exist at a time."
 #giftofwater 200
 #mainpath 2
 #secondarypath 1
@@ -171001,7 +171169,9 @@ Can only be cast once per combat round."
 #copyitem 4 -- Blacksteel Sword
 #spr "magicenhanced/eeistarstaff.tga"
 #name "Rod of Falling Stars"
-#descr "This powerful artifact was fashioned by a great Sorceress and enchanted to draw stars from the heavens onto the heads of her enemies. Unfortunately the stars are not too accurate and when the rod was first used one landed right on the mage, squashing her flat. Since then the Rod has had several owners, however as often as not they have perished beneath one of the very stars they called from the skies."
+#descr "This powerful artifact was fashioned by a great Sorceress and enchanted to draw stars from the heavens onto the heads of her enemies. Unfortunately the stars are not too accurate and when the rod was first used one landed right on the mage, squashing her flat. Since then the Rod has had several owners, however as often as not they have perished beneath one of the very stars they called from the skies.
+
+This item is unique. Only one can exist at a time."
 #mainpath 4
 #secondarypath 3
 #mainlevel 3
@@ -171055,7 +171225,9 @@ Can only be cast once per combat round."
 #copyitem 309 -- Ring of Fire
 #spr "magicenhanced/eeiastra.tga"
 #name "Pashupatastra"
-#descr "The Pashupatastra is a divine weapon created by the Pantokrator to destroy a powerful foe long ago. Since then the Pantrokrator has decreed it should never be used again and it was sealed away forever. In the intervening aeons the weapon has lost a great deal of its power, but even in a weakened state it still holds incredible power. The weapon can be fired from a bow and will cause great damage to fortifications and defences."
+#descr "The Pashupatastra is a divine weapon created by the Pantokrator to destroy a powerful foe long ago. Since then the Pantrokrator has decreed it should never be used again and it was sealed away forever. In the intervening aeons the weapon has lost a great deal of its power, but even in a weakened state it still holds incredible power. The weapon can be fired from a bow and will cause great damage to fortifications and defences.
+
+This item is unique. Only one can exist at a time."
 #mainpath 4
 #type 3
 #secondarypath 0
@@ -171085,7 +171257,9 @@ Can only be cast once per combat round."
 #copyitem 309 -- Ring of Fire
 #spr "magicenhanced/eeiheartstone.tga"
 #name "The Heartstone"
-#descr "The Heartstone is an enchanted necklace created for a long forgotten princess by her mother, a great sorceress queen. The Heartstone is enchanted with powerful fire magic that protects its bearer from harm. Should any attempt to strike at them the necklace will glow with brilliant light, distracting and disorienting the attacker. Furthermore, fire spirits from the surrounding area will be drawn to the bearer whenever they are in danger and compelled to protect them from harm."
+#descr "The Heartstone is an enchanted necklace created for a long forgotten princess by her mother, a great sorceress queen. The Heartstone is enchanted with powerful fire magic that protects its bearer from harm. Should any attempt to strike at them the necklace will glow with brilliant light, distracting and disorienting the attacker. Furthermore, fire spirits from the surrounding area will be drawn to the bearer whenever they are in danger and compelled to protect them from harm.
+
+This item is unique. Only one can exist at a time."
 #mainpath 0
 #mainlevel 4
 #constlevel 7
@@ -171102,7 +171276,9 @@ Can only be cast once per combat round."
 #copyitem 4 -- Blacksteel Sword
 #spr "magicenhanced/eeichisel.tga"
 #name "Blessed Chisel"
-#descr "Once a skilled Stonemason lived in a great city that was besieged by heathens. The Stonemason prayed to his God to grant him the means to defend his home, and in the morning a gleaming chisel was laid upon his workbench. The Stonemason knew this was a sign and set to work crafting fierce beasts using the divine instrument. Sure enough, once the barbarians broke through the gates the stone creations roared to life and fell upon the surprised warriors. Their stony forms were strong and tough and soon the invaders were in full retreat. The Stonemason kept the chisel and never used it again. Upon his death it was seized by a local official and sold to cover outstanding debts, after which it has surfaced several times. The chisel can create magical enchanted beasts that will spring to life, and the bearer will be protected by enchanted bodyguards at all times."
+#descr "Once a skilled Stonemason lived in a great city that was besieged by heathens. The Stonemason prayed to his God to grant him the means to defend his home, and in the morning a gleaming chisel was laid upon his workbench. The Stonemason knew this was a sign and set to work crafting fierce beasts using the divine instrument. Sure enough, once the barbarians broke through the gates the stone creations roared to life and fell upon the surprised warriors. Their stony forms were strong and tough and soon the invaders were in full retreat. The Stonemason kept the chisel and never used it again. Upon his death it was seized by a local official and sold to cover outstanding debts, after which it has surfaced several times. The chisel can create magical enchanted beasts that will spring to life, and the bearer will be protected by enchanted bodyguards at all times.
+
+This item is unique. Only one can exist at a time."
 #weapon 637  -- Tool
 #mainpath 3
 #mainlevel 3
@@ -171117,7 +171293,9 @@ Can only be cast once per combat round."
 #copyitem 322 -- Owl Quill
 #spr "magicenhanced/eeiwisdombowl.tga"
 #name "Bowl of Prophecy"
-#descr "This bowl was carved from the shell of the first sea creature by an ancient God of the Sea and is a powerful tool of prophecy. The bowl can be filled with pure spring water and anyone drinking from it will receive flashes of insight and visions of future events. These visions have been used for centuries by rulers and Gods alike, however the insights will also aid those performing magical research."
+#descr "This bowl was carved from the shell of the first sea creature by an ancient God of the Sea and is a powerful tool of prophecy. The bowl can be filled with pure spring water and anyone drinking from it will receive flashes of insight and visions of future events. These visions have been used for centuries by rulers and Gods alike, however the insights will also aid those performing magical research.
+
+This item is unique. Only one can exist at a time."
 #mainpath 2
 #mainlevel 3
 #constlevel 5
@@ -171130,7 +171308,9 @@ Can only be cast once per combat round."
 #copyitem 310 -- Ring of Tamed Lightning
 #spr "magicenhanced/eeiairring.tga"
 #name "Obscuro's Ring"
-#descr "This ring was forged by Obscuro, the Hidden Master and was used by the illusionist for many years. It holds the power to misdirect and confuse others about the bearers true position. But its greatest power however manifests when taken to mountain peaks under clear skies during the twilight hours. There it will capture and direct the moon's rays into pure gems of Glamour. Eventually Obscuro was captured by a rival mage, and whilst the wily wizard escaped with his life the ring was seized and its whereabouts are currently unknown."
+#descr "This ring was forged by Obscuro, the Hidden Master and was used by the illusionist for many years. It holds the power to misdirect and confuse others about the bearers true position. But its greatest power however manifests when taken to mountain peaks under clear skies during the twilight hours. There it will capture and direct the moon's rays into pure gems of Glamour. Eventually Obscuro was captured by a rival mage, and whilst the wily wizard escaped with his life the ring was seized and its whereabouts are currently unknown.
+
+This item is unique. Only one can exist at a time."
 #mainpath 7
 #mainlevel 3
 #constlevel 5
@@ -171143,7 +171323,9 @@ Can only be cast once per combat round."
 #copyitem 383 -- Amulet of Resilience
 #spr "magicenhanced/eeiplant.tga"
 #name "Simbeline"
-#descr "The Simbeline is a legendary flower that sprouted on the grave of the hero Simbul. The flower was picked by his lover and worn in memory, however it never wilted or faded. The bearer of the flower will feel refreshed and as tireless as the great hero from which it takes its name. In addition, when taken to a forest glade the flower will bloom and shed fragrant blossoms. These blossoms can be refined to create magical nature gems."
+#descr "The Simbeline is a legendary flower that sprouted on the grave of the hero Simbul. The flower was picked by his lover and worn in memory, however it never wilted or faded. The bearer of the flower will feel refreshed and as tireless as the great hero from which it takes its name. In addition, when taken to a forest glade the flower will bloom and shed fragrant blossoms. These blossoms can be refined to create magical nature gems.
+
+This item is unique. Only one can exist at a time."
 #mainpath 6
 #mainlevel 3
 #constlevel 5
@@ -171154,7 +171336,9 @@ Can only be cast once per combat round."
 #copyitem 363 -- Amulet of the fish
 #copyspr 508 -- Dragon Pearl
 #name "Mother Pearl"
-#descr "The Mother Pearl is a great pearl that has existed since the dawn of time. Legends claim it was used in the creation of the world and still retains an echo from that distant time. Whatever the source it is imbued with powerful astral magic, and will both protect the bearer and enable them to exist both above and below the waves. When held deep underwater it will occasionally birth smaller pearls that can be collected and transported to the treasury. The pearl is highly prized and several wars have been fought in the undersea over who has the right to claim it."
+#descr "The Mother Pearl is a great pearl that has existed since the dawn of time. Legends claim it was used in the creation of the world and still retains an echo from that distant time. Whatever the source it is imbued with powerful astral magic, and will both protect the bearer and enable them to exist both above and below the waves. When held deep underwater it will occasionally birth smaller pearls that can be collected and transported to the treasury. The pearl is highly prized and several wars have been fought in the undersea over who has the right to claim it.
+
+This item is unique. Only one can exist at a time."
 #mr 4
 #mainpath 4
 #mainlevel 2
@@ -171168,7 +171352,9 @@ Can only be cast once per combat round."
 #copyitem 324 -- Amulet of Missile Protection
 #spr "magicenhanced/eeidiamond.tga"
 #name "Sky Diamond"
-#descr "This huge diamond fell from the sky one day in a remote province and was found by a simple farmer. He soon discovered that the power of the gem could surround him with protective winds and call magical birds from the clouds to do his bidding. Visions of wealth and avarice filled his head, however he could not resist bragging about his good fortune to others. Word spread and eventually a powerful demon appeared and slew the farmer and his family in search of the jewel. Since then it has remained in the hands of the powerful, and its story has been told as a warning to those that yearn for power without the means to hold onto it."
+#descr "This huge diamond fell from the sky one day in a remote province and was found by a simple farmer. He soon discovered that the power of the gem could surround him with protective winds and call magical birds from the clouds to do his bidding. Visions of wealth and avarice filled his head, however he could not resist bragging about his good fortune to others. Word spread and eventually a powerful demon appeared and slew the farmer and his family in search of the jewel. Since then it has remained in the hands of the powerful, and its story has been told as a warning to those that yearn for power without the means to hold onto it.
+
+This item is unique. Only one can exist at a time."
 #mainpath 1
 #mainlevel 6
 #constlevel 7
@@ -171422,7 +171608,9 @@ Can only be cast once per combat round."
 #selectitem 689
 #spr "magicenhanced/eeikeystone.tga"
 #name "The Keystone"
-#descr "This ancient stone has been carved with magical runes related to construction and building. It has been used for centuries by artificers and architechts to prevent their greatest creations from coming to harm. By integrating the stone into an inanimate being it will constantly reconstruct itself when damaged."
+#descr "This ancient stone has been carved with magical runes related to construction and building. It has been used for centuries by artificers and architechts to prevent their greatest creations from coming to harm. By integrating the stone into an inanimate being it will constantly reconstruct itself when damaged.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #mainpath 3
 #mainlevel 2
@@ -171859,7 +172047,9 @@ Can only be cast once per combat round."
 #copyitem 413 -- Ring of Wizardry
 #copyspr 452  -- Carcator
 #name "The Head of Mimir"
-#descr "This is the head of the eternally wise and knowing Mimir, guardian of the Well of Knowledge. It was severed in ages past, however it has been preserved with herbs and charms and will whisper cosmic secrets of magic to its bearer."
+#descr "This is the head of the eternally wise and knowing Mimir, guardian of the Well of Knowledge. It was severed in ages past, however it has been preserved with herbs and charms and will whisper cosmic secrets of magic to its bearer.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #unique
 #mainlevel 5
@@ -172308,6 +172498,7 @@ Can only be cast once per combat round."
 #type 8
 #mainpath 6
 #mainlevel 2
+#itemcost1 -50 -- 5 gems
 #secondarypath 4
 #secondarylevel 1
 #batstartsum1 7589 -- Nymph of Gaia
@@ -172597,7 +172788,9 @@ This will also prevent their skin from drying out."
 #selectitem 755
 #name "Charm of Corix"
 #spr "magicenhanced/eeicorix.tga"
-#descr "This charm was once owned by the Druid Corix and is imbued with great mystical power. It has been used by many generals of Marverni to ensure a favourable campaign. The bearer and all his allies will have great fortune in battle."
+#descr "This charm was once owned by the Druid Corix and is imbued with great mystical power. It has been used by many generals of Marverni to ensure a favourable campaign. The bearer and all his allies will have great fortune in battle.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #mainpath 4
 #secondarypath 6
@@ -172709,7 +172902,9 @@ This will also prevent their skin from drying out."
 #selectitem 762
 #spr "magicenhanced/eeibookdead.tga"
 #name "Book of the Dead"
-#descr "The Book of the Dead is a collections ancient spells dealing with death and the dead. Through the secrets contained within many secrets can be learned and the users ability with Death magic will be increased. In addition, through application of the spells within dead heroes can be mummified and brought back to the mortal realm."
+#descr "The Book of the Dead is a collections ancient spells dealing with death and the dead. Through the secrets contained within many secrets can be learned and the users ability with Death magic will be increased. In addition, through application of the spells within dead heroes can be mummified and brought back to the mortal realm.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #mainpath 5
 #mainlevel 4
@@ -172910,7 +173105,9 @@ This will also prevent their skin from drying out."
 #selectitem 773
 #spr "magicenhanced/eeirelic.tga"
 #name "Holy Relic"
-#descr "This is a holy relic from ages past that reminds the faithful of their duty to the True God. The relic will boost the bearers priestly powers and will bless all the faithful before a battle is joined. If held in the capital by a high level priest a special Sanctum will be constructed to hold the relic that will inspire fanatical devotion in the faithful. Whilst the relic remains on view at the Sanctum any that receive the blessing of the Lord will gain almost unshakeable morale and will fight on through grevious wounds."
+#descr "This is a holy relic from ages past that reminds the faithful of their duty to the True God. The relic will boost the bearers priestly powers and will bless all the faithful before a battle is joined. If held in the capital by a high level priest a special Sanctum will be constructed to hold the relic that will inspire fanatical devotion in the faithful. Whilst the relic remains on view at the Sanctum any that receive the blessing of the Lord will gain almost unshakeable morale and will fight on through grevious wounds.
+
+This item is unique. Only one can exist at a time."
 #constlevel 5
 #mainpath 0
 #mainlevel 5
@@ -175194,6 +175391,9 @@ Increases Natural Protection by 2 for each level of heat in the province."
 #end
 
 #selectitem 97
+#descr "This sceptre was created long ago for a powerful Abysian warlord.  The sceptre makes it possible to command more men and hurl huge balls of flame at the enemy. It grants partial protection from cold and, if used in melee, will inflict fatigue on anyone close to where it strikes.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #autospell "Flare"
 #autospellrepeat 1
@@ -175205,11 +175405,17 @@ Increases Natural Protection by 2 for each level of heat in the province."
 #end
 
 #selectitem 99 -- Ember
+#descr "Ember is the sword that is cold and hot at the same time. Where Ember strikes, fire and frost will strike as well, killing the victim and anyone foolish enough to stand too close. The wielder of this sword is granted resistance to both heat and cold.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #unique
 #end
 
 #selectitem 100 -- Sword of Justice
+#descr "This sword will increase the priestly authority of any priest who wields it. When used in combat, it will burst into flames and can be used to imprison enemies in fire.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -33
 #itemcost2 -33
 #constlevel 7
@@ -175223,6 +175429,9 @@ Increases Natural Protection by 2 for each level of heat in the province."
 #end
 
 #selectitem 102 -- Winter Bringer
+#descr "The wielder of this wand can shower frost and ice among the enemy ranks.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #autospell "Falling Frost"
 #autospellrepeat 1
@@ -175234,11 +175443,17 @@ Increases Natural Protection by 2 for each level of heat in the province."
 #end
 
 #selectitem 104 -- Dawn Fang
+#descr "At the dawn of time a great Enkidu hero crafted a set of magical weapons under the tutelage of the Sun. Now known only as the Dawn Warrior, he forged the First Kingdom. His items were crafted from bronze and set with lapis lazuli, the stone of the sky and the kings of old. Under the rays of the sun, the items grant their wearer the prowess and splendor of the Sun himself. The items also grant their wearer resistance against wounds and and protection from magic.
+
+This item is unique. Only one can exist at a time."
 #constlevel 5
 #unique
 #end
 
 #selectitem 105 -- The Summit
+#descr "This beautiful axe was once used by a great Dwarf Lord. The pure quality of this weapon has never been surpassed. In fact the axe is of such quality that there are no known means to withstand the damage caused by this weapon.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #unique
 #end
@@ -175266,11 +175481,17 @@ Increases Natural Protection by 2 for each level of heat in the province."
 #end
 
 #selectitem 111 -- Twin Spear
+#descr "This is one of two spears made for the sons of a king in ancient times. The spears give the wielder increased leadership and luck in battle. One spear was given power over Death and the other was given power over the Void. The first one reanimates those killed by its deadly point. The second spear allows the wielder to call Lesser Horrors in battle.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #unique
 #end
 
 #selectitem 112 -- Twin Spear
+#descr "This is one of two spears made for the sons of a king in ancient times. The spears give the wielder increased leadership and luck in battle. One spear was given power over Death and the other was given power over the Void. The first one reanimates those killed by its deadly point. The second spear allows the wielder to call Lesser Horrors in battle.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #unique
 #end
@@ -175305,6 +175526,9 @@ Increases Natural Protection by 2 for each level of heat in the province."
 #end
 
 #selectitem 119 -- Sword of Injustice
+#descr "A simple sword of ordinary appearance, this blade was once not unlike other swords. After it was worn and wielded by the Grand Censor of Ermor who used it to mete out his depraved justice, it acquired considerable power from the innumerable innocents that died on its blade. The residue of these injustices residing in the blade was enhanced during the cataclysmic fall of Ermor, when it absorbed considerable amounts of unholy energy. The sword will now increase the holy might of its wielder and will strike anyone it hits with the rot of Hell. It also enables the owner to protect his undead minions from banishment.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -40
 #constlevel 7
 #unique
@@ -175321,6 +175545,11 @@ Increases Natural Protection by 2 for each level of heat in the province."
 #end
 
 #selectitem 122 -- Picus Axe
+#descr "Picus and Procas were two brothers who ruled a kingdom together. They were both wise mages: Picus was a specialist in Blood magic and Procas in Death magic. In order to strengthen their hold on the kingdom, they decided to forge a set of magic weapons together. Picus's axe was made to strengthen and protect the brothers and Procas's axe was made to put fear in both their enemies and the population.
+
+Whenever a citizen was to be punished, one of the brothers would chop off one of the citizen's arms and soon the axes became known as the Axes of Evil. The magic of the axes only manifested when the axes were wielded by both brothers simultaneously. Picus and Procas later died trying to defend their kingdom against a barbarian horde. The barbarian chief then managed to unleash the power of the axes by using one in each hand.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -50
 #stoneskin
 #constlevel 7
@@ -175328,6 +175557,9 @@ Increases Natural Protection by 2 for each level of heat in the province."
 #end
 
 #selectitem 123 -- Sharpest Tooth
+#descr "This is the sharpest tooth from the most venomous Wyrm ever known to have lived. It is now empowered with two sets of runes. The first amplifies the potency of the tooth's venom and enhances the poison resistance of its wielder. The second rune will grant the wielder extreme patience and enhanced awareness of his surroundings, which can make an assassin extremely efficient. There is no handle as such, but the base of the tooth is wrapped in angel skin to nullify the otherwise baneful effect on the wielder. It is so venomous that it will affect even poison-immune creatures.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #unique
 #end
@@ -175340,6 +175572,11 @@ Increases Natural Protection by 2 for each level of heat in the province."
 #end
 
 #selectitem 125 -- Procas Axe
+#descr "Picus and Procas were two brothers who ruled a kingdom together. They were both wise mages: Picus was a specialist in Blood magic and Procas in Death magic. In order to strengthen their hold on the kingdom, they decided to forge a set of magic weapons together. Picus's axe was made to strengthen and protect the brothers and Procas's axe was made to put fear in both their enemies and the population.
+
+Whenever a citizen was to be punished, one of the brothers would chop off one of the citizen's arms and soon the axes became known as the Axes of Evil. The magic of the axes only manifested when the axes were wielded by both brothers simultaneously. Picus and Procas later died trying to defend their kingdom against a barbarian horde. The barbarian chief then managed to unleash the power of the axes by using one in each hand.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -50
 #incunrest -50
 #fear 5
@@ -175348,6 +175585,9 @@ Increases Natural Protection by 2 for each level of heat in the province."
 #end
 
 #selectitem 126 -- Harvest Blade
+#descr "A large and robust scythe with a rusty blade, it is always accompanied by an overpowering smell of blood. When this blade is wielded, the smell of blood becomes ever stronger and its wielder is filled with the rapturous joy of slaughter. Wading into the enemy ranks, the wielder swings the hungry blade in wide arcs, cutting off the calves of his horrified enemies, who are felled like rye at harvest.
+
+This item is unique. Only one can exist at a time."
 #constlevel 5
 #unique
 #nofind
@@ -175355,6 +175595,9 @@ Increases Natural Protection by 2 for each level of heat in the province."
 #end
 
 #selectitem 128 -- Infernal Sword
+#descr "This sword was first forged by Igarak the Arch Devil and given to a devoted servant in the world of the living. Anyone struck by the sword will be banished from the world and sent to the Inferno. Getting back from there is not easy, but stories have been told of great heroes who were banished to the Inferno and made their way back alive.
+
+This item is unique. Only one can exist at a time."
 #constlevel 5
 #unique
 #end
@@ -175448,12 +175691,18 @@ Increases Natural Protection by 2 for each level of heat in the province."
 #end
 
 #selectitem 181 -- Immaculate Shield
+#descr "A shield once worn by a great warrior prophet. It shines with holy splendor and sings like a choir of angels. A priest bearing the shield has his priestly authority increased.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -33
 #constlevel 7
 #unique
 #end
 
 #selectitem 182 -- Barrier
+#descr "This great shield is inscribed with runes of fortitude and swiftness. It is said to be indestructible until its creator has died. The shield grants its bearer strength from the Earth itself, as well as protection from fire and lightning. Tower shields cannot be used by mounted troops.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #unique
 #end
@@ -175463,6 +175712,9 @@ Increases Natural Protection by 2 for each level of heat in the province."
 #end
 
 #selectitem 184 -- Shield of the Dawn
+#descr "At the dawn of time a great Enkidu hero crafted a set of magical weapons under the tutelage of the Sun. Now known only as the Dawn Warrior, he forged the First Kingdom. His items were crafted from bronze and set with lapis lazuli, the stone of the sky and the kings of old. Under the rays of the sun, the items grant their wearer the prowess and splendor of the Sun himself. The items also grant their wearer resistance against wounds and and protection from magic.
+
+This item is unique. Only one can exist at a time."
 #constlevel 5
 #unique
 #end
@@ -175542,6 +175794,9 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 216 -- Helmet of the Dawn
+#descr "At the dawn of time a great Enkidu hero crafted a set of magical weapons under the tutelage of the Sun. Now known only as the Dawn Warrior, he forged the First Kingdom. His items were crafted from bronze and set with lapis lazuli, the stone of the sky and the kings of old. Under the rays of the sun, the items grant their wearer the prowess and splendor of the Sun himself. The items also grant their wearer resistance against wounds and and protection from magic.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -50
 #constlevel 7
 #unique
@@ -175552,11 +175807,17 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 217 -- Crown of the Ivy King
+#descr "This crown was worn by the High King of the exalted Vine Men in ancient times, when the Vine Men were still a great race. Vine Men perceive the wearer of this crown as their rightful king and will gladly serve him. The crown is of great help when awakening vine creatures in the forests and will increase the effect of the Awaken Vine Men and Awaken Vine Ogre spells.  Animals confronted with the crown will feel its power and hesitate before striking. The wearer of the crown will also be resistant to poison and regenerate wounds very quickly.
+
+This item is unique. Only one can exist at a time."
 #constlevel 5
 #unique
 #end
 
 #selectitem 218 -- Crown of Despair
+#descr "This beautiful but ominous crown was originally crafted by the sorcerer-king Raigömur, who was also the high priest of the Prince of Death. Those who behold the crown will quiver in fear. The crown is of great help when performing Death magic and when animating the dead, but the crown also makes the wearer grow attached to it and only death will see them apart.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #unique
 #end
@@ -175714,6 +175975,9 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 273 -- Aseftiks Armor
+#descr "This golden full plate armor was crafted for the hero Aseftik to wear in his battle against Harakhtor of the Black Coven. The armor is more skillfully crafted than any other armor ever made. Only the black Monolith Armor worn by the lord whom Aseftik fought is heavier. The armor is said to have protected Aseftik from the magic of the Black Coven.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -20
 #nofind
 #constlevel 7
@@ -175725,11 +175989,17 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 275 -- Armor of the Dawn
+#descr "At the dawn of time a great Enkidu hero crafted a set of magical weapons under the tutelage of the Sun. Now known only as the Dawn Warrior, he forged the First Kingdom. His items were crafted from bronze and set with lapis lazuli, the stone of the sky and the kings of old. Under the rays of the sun, the items grant their wearer the prowess and splendor of the Sun himself. The items also grant their wearer resistance against wounds and and protection from magic.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #unique
 #end
 
 #selectitem 276 -- Robe of Calius
+#descr "This robe was created by Calius to protect him from magic and all of the Elements. As a side effect, this also enabled him to breathe underwater.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -33
 #constlevel 5
 #unique
@@ -175801,6 +176071,9 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 305
+#descr "These worn sandals of unknown origin will teleport the wearer around the battlefield.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #unique
 #end
@@ -175810,6 +176083,9 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 307 -- Boots of Calius
+#descr "This pair of boots was created by the powerful druid Calius. These boots reinvigorate the wearer at an incredible rate.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -20
 #constlevel 7
 #unique
@@ -176156,6 +176432,9 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 427
+#descr "This fetish will disease its bearer and use the heat of his fever to produce magical Fire gems. It usually takes a few months for the fever to become intense enough to produce the magic gems, but putting the amulet on a wounded soldier can speed up the process.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #unique
 #end
@@ -176167,6 +176446,9 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 431 -- Igor Konhelms Tome
+#descr "Herr Könhelm was famous for his ability to put together parts of corpses and reanimate them with the power of lightning. With the help of this tome, a mage will be able to produce corpse constructs at a much higher rate than normal. The owner of this book will also become much more physically powerful during a storm.
+
+This item is unique. Only one can exist at a time."
 #itemcost2 -50
 #tmpairgems 2
 #tmpdeathgems 2
@@ -176183,12 +176465,18 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 434 -- Krupps Bracers
+#descr "These magical steel bracers were specially made for the warlord Krupp. The bracers not only increase the defense of their wearer and the strength of his armor, but they also reinvigorate him so that he can fight for a very long time without tiring.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -50
 #constlevel 7
 #unique
 #end
 
 #selectitem 435 -- Draupnir
+#descr "A golden ring of dwarven craftsmanship. Every night it gives birth to eight identical rings.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -75
 #constlevel 7
 #unique
@@ -176200,17 +176488,26 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 437 -- Holger the Head
+#descr "This is a small and very fierce head that belongs to that most renowned and admired of all Hoburg heroes, Holger the Headless Hoburg Hero.  As soon as it is known that Holger lives again, many would-be Hoburg heroes are likely to flock to him, in order to join his next adventure.  When this head is held and boldly presented to the enemy, Holger will come rushing from wherever he is stuffing his headless neck with pre-chewed food or filtered soup.  Once the battle is joined, Holger will do his best to finish it quickly, so that he might once more return to his headless gluttony. Should Holger's body be slain, a new one will grow after a few days and start stuffing itself with food.
+
+This item is unique. Only one can exist at a time."
 #constlevel 5
 #unique
 #end
 
 #selectitem 438 -- Percival
+#descr "Percival the Pocket Knight is, as his name implies, a Pocket Knight. He was made by an unknown craftsman long ago and has since shown up in various battles throughout the ages. Percival looks much like any knight, except that he is made out of tin. He also behaves much like an ordinary knight, except that he lives in a pocket. When the horns of battle call, Percival will charge out of his owner's pocket, land on the ground, grow to full size and deliver fierce battle to the enemy. Percival's main diet is lint, with an occasional shot of tin polish.
+
+This item is unique. Only one can exist at a time."
 #constlevel 5
 #unique
 #itemcost1 -50
 #end
 
 #selectitem 439 -- Alchemist's Stone
+#descr "This stone allows the wearer to transmute base metals into gold, resulting in greatly enhanced gains from alchemical transmutation.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #unique
 #end
@@ -176248,6 +176545,9 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 447 -- Nethgul
+#descr "Nethgul is an ancient Starspawn whose body has been dead for a very long time. Part of his mind has been preserved in an enchanted jar. From this jar, Nethgul can cast powerful spells at any enemies who come within sight.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -33
 #constlevel 7
 #unique
@@ -176258,6 +176558,9 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 452 -- Carcator
+#descr "Carcator is a Pocket Lich. In fact, he is the only known existing Pocket Lich. Several hundred years ago, an unimaginably powerful entity tore off the head of a Lich that annoyed it, shrunk the head, and bound the will of the Lich to the head. Carcator's head is now the size of a big apple and the magic that binds him makes him serve his owner to the best of his abilities. Carcator has become increasingly grumpy over the years and spits and whispers foul curses at anyone nearby.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -40
 #constlevel 7
 #unique
@@ -176275,22 +176578,34 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 454 -- Disease Grinder
+#descr "This item will grind down one disease per month and the resulting disease powder can be used to fuel Death magic.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #unique
 #autodisgrinder 5
 #end
 
 #selectitem 456 -- The Green Eye
+#descr "This eye once belonged to a mighty druid. If the owner replaces his own eye with this one, the Green Eye will come alive and assist him by casting spells at any enemy who comes within sight. The Green Eye will also give increased magic penetration when the owner of the eye casts spells.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #unique
 #end
 
 #selectitem 457 -- Wondrous Box of Monsters
+#descr "When opened in battle, random monsters will start to appear and attack the owner's enemies. In rare cases the box may malfunction and pop a few monsters that try to kill the wrong side.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #unique
 #end
 
 #selectitem 458 -- Fountain of Youth
+#descr "When the Fountain of Youth was first discovered it was too far away from the kings who would surely benefit the most from a very long life. So a large royal barrel was filled up with the water. The fountain dried up shortly after but, on the other hand, the barrel seems to never run out of its magic water. By drinking a spoonful of water from the barrel once a week you can halt most of the aging process and expect a significantly longer life. Everyone in the same province as the barrel will be able to drink from it and receive this benefit.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -33
 #itemcost2 -33
 #constlevel 7
@@ -176298,6 +176613,9 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 459 -- Midget's Revenge
+#descr "Once upon a time there was Gustafus, who was a little person. Even though he was little, he was large in his faith and prayed every day to become larger so he could punish the large people who were often cruel to him. One day his God was in a good mood and gave him an amulet that enabled him to take revenge upon the people in his village. Gustafus was killed by a mob shortly after he had killed a substantial number of the villagers. The amulet can only be used by units with a natural size that is smaller than a human.
+
+This item is unique. Only one can exist at a time."
 #constlevel 5
 #unique
 #end
@@ -176320,6 +176638,9 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 464 -- Manual of Crossbreeding
+#descr "This tome contains the results of cross breeding between all kinds of different species using various techniques. It is an immense help when performing experimental cross breeding and will increase the amount of surviving subjects, as well as increasing the chance of breeding something powerful.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -33
 #itemcost2 -33
 #tainted 0
@@ -176328,6 +176649,9 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 466 -- Ardmon's Soul Trap
+#descr "This trap was devised by the feared Blood mage Ardmon. Inside it he trapped the heads of those opponents he deemed worthy to be preserved. In battle a few of the trapped spirits will emerge and aid the wielder of the Soul Trap. Some heads come from mighty warriors and some come from Fire and Earth mages. Holding this many souls is demanding and will tax the strength of the wielder of the Soul Trap.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -66
 #constlevel 7
 #unique
@@ -176350,24 +176674,36 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 472 -- Orb of Elemental Fire
+#descr "This orb was forged from pure fire and is constantly radiating heat from the fire inside it. A mage wielding this orb will be able to greatly increase his power over fire. However the orb's true power lies in the summoning of fire elementals, which will be extremely powerful if summoned while wielding the orb.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #itemcost1 60
 #unique
 #end
 
 #selectitem 473 -- Orb of Elemental Air
+#descr "This orb was sculpted from pure air and is constantly sparkling and crackling from the lightning trapped inside it. A mage wielding this orb will be able to greatly increase his power over air. However the orb's true power lies in the summoning of air elementals, which will be extremely powerful if summoned while wielding the orb.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #itemcost1 60
 #unique
 #end
 
 #selectitem 474 -- Orb of Elemental Water
+#descr "This orb was sculpted from pure water and is constantly making pleasant sounds from the waves trapped inside it. A mage wielding this orb will be able to greatly increase his power over water. However the orb's true power lies in the summoning of water elementals, which will be extremely powerful if summoned while wielding the orb.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #itemcost1 60
 #unique
 #end
 
 #selectitem 475 -- Orb of Elemental Earth
+#descr "This orb was forged from pure earth and is extremely heavy. A mage strong enough to wield this orb will be able to greatly increase his power over earth. However the orb's true power lies in the summoning of earth elementals, which will be extremely powerful if summoned while wielding the orb.
+
+This item is unique. Only one can exist at a time."
 #constlevel 7
 #itemcost1 60
 #unique
@@ -176507,6 +176843,9 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 219 -- Crown of the Fire King
+#descr "This crown has an ancient, powerful fire being trapped in its rubies. Anyone putting on the crown will soon become influenced by the fire being and claim the crown as his forever. The wearer of the crown will radiate severe heat and will also be protected by two fire elementals whenever he is threatened.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -40
 #nofind
 #fireelementals 1
@@ -176516,6 +176855,9 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 220 -- Crown of the Frost King
+#descr "This crown has an ancient, powerful frost being trapped in its diamonds. Anyone putting on the crown will soon become influenced by the elemental being and claim the crown as his forever. The wearer of the crown will radiate severe cold and will also be protected by two ice elementals whenever he is threatened.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -40
 #nofind
 #waterelementals 1
@@ -176549,6 +176891,9 @@ This headband does not require activation in combat."
 #end
 
 #selectitem 467 -- Tome of Masons
+#descr "Master Masons are known for their great skill at constructing fortifications, but there was a trio of Masons who showed skills that were far beyond that which other Master Masons could achieve. The trio of Masons constructed some of the most wonderful buildings before they disappeared and were never heard from again. Most people forgot about them, but the Master Masons remembered and continued to research how they could construct such buildings. Rumor says the trio made a pact with infernal powers using blood sacrifices to gain their great skills. The owner of this tome will be able to construct forts that are one level better than what would otherwise be possible.
+
+This item is unique. Only one can exist at a time."
 #itemcost1 -50
 #constlevel 7
 #unique
@@ -185229,19 +185574,163 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #id 45
 #end
 
+-- The Looming Hell: troops of one random kind and a leader each month. Imps come as 10 + 4d3 (14-22), the rest as 6 + 2d3 (8-12).
+-- Variable 6022 is raised here, then exactly one of the seven events below takes it away.
 #newevent
 #rarity 5
 #req_myench 42  -- Looming Hell
 #req_land 1
 #req_targgod 1
+#req_varzero 6022
 #nation -2
+#incvar 6022
+#msg "Looming Hell roll"
+#notext
+#nolog
+#end
+
+#newevent
+#rarity 5
+#req_varpos 6022
+#req_rare 20  -- 20%
+#nation -2
+#decvar 6022
 #msg "The Infernal powers have sent emissaries to serve ##godname## as Lord of the Looming Hell."
 #nolog
 #header 1
-#1unit -1054  -- Random Devil
-#1d3units -1054  -- Random Devil
-#1d6units -1054  -- Random Devil
-#com -1054  -- Random Devil
+#1unit 303  -- Imp
+#1unit 303  -- Imp
+#1unit 303  -- Imp
+#1unit 303  -- Imp
+#1unit 303  -- Imp
+#1unit 303  -- Imp
+#1unit 303  -- Imp
+#1unit 303  -- Imp
+#1unit 303  -- Imp
+#1unit 303  -- Imp
+#4d3units 303  -- Imp
+#com 304  -- Devil
+#end
+
+#newevent
+#rarity 5
+#req_varpos 6022
+#req_rare 25  -- 25% of the 80 left = 20%
+#nation -2
+#decvar 6022
+#msg "The Infernal powers have sent emissaries to serve ##godname## as Lord of the Looming Hell."
+#nolog
+#header 1
+#1unit 304  -- Devil
+#1unit 304  -- Devil
+#1unit 304  -- Devil
+#1unit 304  -- Devil
+#1unit 304  -- Devil
+#1unit 304  -- Devil
+#2d3units 304  -- Devil
+#com 304  -- Devil
+#end
+
+#newevent
+#rarity 5
+#req_varpos 6022
+#req_rare 33  -- 33% of the 60 left = 20%
+#nation -2
+#decvar 6022
+#msg "The Infernal powers have sent emissaries to serve ##godname## as Lord of the Looming Hell."
+#nolog
+#header 1
+#1unit 2286  -- Fiery Imp
+#1unit 2286  -- Fiery Imp
+#1unit 2286  -- Fiery Imp
+#1unit 2286  -- Fiery Imp
+#1unit 2286  -- Fiery Imp
+#1unit 2286  -- Fiery Imp
+#1unit 2286  -- Fiery Imp
+#1unit 2286  -- Fiery Imp
+#1unit 2286  -- Fiery Imp
+#1unit 2286  -- Fiery Imp
+#4d3units 2286  -- Fiery Imp
+#com 304  -- Devil
+#end
+
+#newevent
+#rarity 5
+#req_varpos 6022
+#req_rare 25  -- 25% of the 40 left = 10%
+#nation -2
+#decvar 6022
+#msg "The Infernal powers have sent emissaries to serve ##godname## as Lord of the Looming Hell."
+#nolog
+#header 1
+#1unit 88  -- Fiend of Darkness
+#1unit 88  -- Fiend of Darkness
+#1unit 88  -- Fiend of Darkness
+#1unit 88  -- Fiend of Darkness
+#1unit 88  -- Fiend of Darkness
+#1unit 88  -- Fiend of Darkness
+#2d3units 88  -- Fiend of Darkness
+#com 88  -- Fiend of Darkness
+#end
+
+#newevent
+#rarity 5
+#req_varpos 6022
+#req_rare 33  -- 33% of the 30 left = 10%
+#nation -2
+#decvar 6022
+#msg "The Infernal powers have sent emissaries to serve ##godname## as Lord of the Looming Hell."
+#nolog
+#header 1
+#1unit 526  -- Serpent Fiend
+#1unit 526  -- Serpent Fiend
+#1unit 526  -- Serpent Fiend
+#1unit 526  -- Serpent Fiend
+#1unit 526  -- Serpent Fiend
+#1unit 526  -- Serpent Fiend
+#2d3units 526  -- Serpent Fiend
+#com 526  -- Serpent Fiend
+#end
+
+#newevent
+#rarity 5
+#req_varpos 6022
+#req_rare 50  -- 50% of the 20 left = 10%
+#nation -2
+#decvar 6022
+#msg "The Infernal powers have sent emissaries to serve ##godname## as Lord of the Looming Hell."
+#nolog
+#header 1
+#1unit 2287  -- Shadow Imp
+#1unit 2287  -- Shadow Imp
+#1unit 2287  -- Shadow Imp
+#1unit 2287  -- Shadow Imp
+#1unit 2287  -- Shadow Imp
+#1unit 2287  -- Shadow Imp
+#1unit 2287  -- Shadow Imp
+#1unit 2287  -- Shadow Imp
+#1unit 2287  -- Shadow Imp
+#1unit 2287  -- Shadow Imp
+#4d3units 2287  -- Shadow Imp
+#com 88  -- Fiend of Darkness
+#end
+
+#newevent
+#rarity 5
+#req_varpos 6022
+#nation -2
+#decvar 6022
+#msg "The Infernal powers have sent emissaries to serve ##godname## as Lord of the Looming Hell."
+#nolog
+#header 1
+#1unit 638  -- Spine Devil
+#1unit 638  -- Spine Devil
+#1unit 638  -- Spine Devil
+#1unit 638  -- Spine Devil
+#1unit 638  -- Spine Devil
+#1unit 638  -- Spine Devil
+#2d3units 638  -- Spine Devil
+#com 638  -- Spine Devil
 #end
 
 #newevent
@@ -185255,7 +185744,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_domchance 2
 #req_permonth 2
 #nationench 42  -- Looming Hell
-#msg "Members of the local garrison have sold their souls to a Devil and are attempting to take control of the province!"
+#msg "Traitors have sold their souls in ##landname##!
+
+Members of the local garrison have sold their souls to a Devil and are attempting to take control of the province!"
+#header 2
 #tempunits 1
 #com 304  -- Devil
 #2d6units 39  -- Heavy Inf
@@ -185396,7 +185888,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #rarity 13
 #req_permonth 1
 #req_pop0ok
-#msg "Servants of ##godname## across the world have reported a strange feeling of being watched by alien eyes."
+#msg "Alien eyes are watching!
+
+Servants of ##godname## across the world have reported a strange feeling of being watched by alien eyes."
+#header 2
 #nolog
 #end
 
@@ -185473,7 +185968,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_commander 1
 #req_targpath1 8
 #req_pop0ok
-#msg "Suddenly a terrible being appeared from beyond to strike at ##targname##!"
+#msg "A horror has hunted a blood mage in ##landname##!
+
+Suddenly a terrible being appeared from beyond to strike at ##targname##!"
+#header 2
 #gainmark
 #nolog
 #assassin -6
@@ -185487,7 +185985,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_commander 1
 #req_targpath2 8
 #req_pop0ok
-#msg "Suddenly a terrible being appeared from beyond to strike at ##targname##!"
+#msg "A horror has hunted a blood mage in ##landname##!
+
+Suddenly a terrible being appeared from beyond to strike at ##targname##!"
+#header 2
 #gainmark
 #nolog
 #assassin -6
@@ -185501,7 +186002,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_commander 1
 #req_targpath3 8
 #req_pop0ok
-#msg "Suddenly a terrible being appeared from beyond to strike at ##targname##!"
+#msg "A horror has hunted a blood mage in ##landname##!
+
+Suddenly a terrible being appeared from beyond to strike at ##targname##!"
+#header 2
 #gainmark
 #nolog
 #assassin -6
@@ -185515,7 +186019,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_commander 1
 #req_targpath4 8
 #req_pop0ok
-#msg "Suddenly a terrible being appeared from beyond to strike at ##targname##!"
+#msg "A horror has hunted a blood mage in ##landname##!
+
+Suddenly a terrible being appeared from beyond to strike at ##targname##!"
+#header 2
 #gainmark
 #nolog
 #assassin -6
@@ -185525,10 +186032,13 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_mnr 8519 -- Spirit of Hope
 #req_friendlyench 57  -- Astral Corruption
 #rarity 5
-#req_rare 10
+#req_rare 5
 #req_pop0ok
 #nation 2
-#msg "Suddenly a terrible being appeared from beyond and attacked the garrison!"
+#msg "A horror has attacked ##landname##!
+
+Suddenly a terrible being appeared from beyond and attacked the garrison!"
+#header 2
 #nolog
 #com -7  -- Horror
 #end
@@ -185557,6 +186067,28 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #end
 
 #newevent
+#req_mnr 8519 -- Spirit of Hope
+#rarity 5
+#req_pop0ok
+#nation -2
+#msg "Remove Dummy"
+#notext
+#nolog
+#killcom 8519 -- Spirit of Hope
+#end
+
+#newevent
+#req_mnr 8519 -- Spirit of Hope
+#rarity 5
+#req_pop0ok
+#nation -2
+#msg "Remove Dummy"
+#notext
+#nolog
+#killcom 8519 -- Spirit of Hope
+#end
+
+#newevent
 #req_ench 80  -- Kindly Ones
 #rarity 5
 #req_rare 20
@@ -185564,7 +186096,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targorder 8  -- Bloodhunting
 #req_pop0ok
 #req_targnoaff 33554432  -- Feeblemind
-#msg "The baying of the Sisters in their dreams has driven one of your Bloodhunters to madness. Their mind is gone and now they merely babble incoherently."
+#msg "The Sisters have driven a Bloodhunter mad in ##landname##!
+
+The baying of the Sisters in their dreams has driven one of your Bloodhunters to madness. Their mind is gone and now they merely babble incoherently."
+#header 2
 #nolog
 #gainaff 33554432  -- Feeblemind
 #end
@@ -185577,7 +186112,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targpath1 8
 #req_pop0ok
 #req_targnoaff 4194304  -- Mute
-#msg "The baying of the Sisters in their dreams has driven one of your Blood Mages to madness. ##targname## been struck dumb and cannot speak a word."
+#msg "The Sisters have struck a Blood Mage mute in ##landname##!
+
+The baying of the Sisters in their dreams has driven one of your Blood Mages to madness. ##targname## been struck dumb and cannot speak a word."
+#header 2
 #nolog
 #gainaff 4194304  -- Mute
 #end
@@ -185626,7 +186164,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_rare 50
 #req_minunrest 101
 #req_maxunrest 125
-#msg "People have begun fighting in the province, fuelled by the evil magic inflaming their hearts! Several people have been killed."
+#msg "Fighting has broken out in ##landname##!
+
+People have begun fighting in the province, fuelled by the evil magic inflaming their hearts! Several people have been killed."
+#header 2
 #kill 5
 #end
 
@@ -185636,7 +186177,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_rare 33
 #req_minunrest 126
 #req_maxunrest 149
-#msg "Rival factions have formed in the province and armed gangs rule! Many people have been killed in the violence."
+#msg "Armed gangs rule ##landname##!
+
+Rival factions have formed in the province and armed gangs rule! Many people have been killed in the violence."
+#header 2
 #kill 10
 #end
 
@@ -185647,7 +186191,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_temple 1
 #req_maxtroops 20
 #req_minunrest 100
-#msg "Your temple has been vandalised by a rampaging mob!"
+#msg "A mob has attacked the temple in ##landname##!
+
+Your temple has been vandalised by a rampaging mob!"
+#header 2
 #temple 0
 #end
 
@@ -185658,7 +186205,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_lab 1
 #req_maxtroops 20
 #req_minunrest 100
-#msg "Your arcane laboratory has been destroyed by angry citizens!"
+#msg "A mob has destroyed the laboratory in ##landname##!
+
+Your arcane laboratory has been destroyed by angry citizens!"
+#header 2
 #lab 0
 #end
 
@@ -185668,7 +186218,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_rare 25
 #req_minunrest 150
 #req_maxunrest 199
-#msg "Open warfare has broken out amongst the populace. The casualties are horrific."
+#msg "Open warfare has broken out in ##landname##!
+
+Open warfare has broken out amongst the populace. The casualties are horrific."
+#header 2
 #kill 20
 #end
 
@@ -185679,7 +186232,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_maxtroops 20
 #req_minunrest 200
 #req_land 1
-#msg "Driven insane by the foul sorcery afflicting the land, the people have revolted against your rule!"
+#msg "The people of ##landname## have revolted!
+
+Driven insane by the foul sorcery afflicting the land, the people have revolted against your rule!"
+#header 2
 #kill 5
 #revolt
 #incdom -3
@@ -185694,7 +186250,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_minunrest 200
 #req_maxtroops 20
 #req_land 0
-#msg "Driven insane by the foul sorcery afflicting the province, the people have revolted against your benevolent rule!"
+#msg "The people of ##landname## have revolted!
+
+Driven insane by the foul sorcery afflicting the province, the people have revolted against your benevolent rule!"
+#header 2
 #kill 5
 #revolt
 #incdom -3
@@ -185785,7 +186344,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_land 1
 #req_targpath1 1
 #req_pop0ok
-#msg "A Sylph appeared to your mage and taught them secrets of the air. Your mage increased their skill with Air magic!"
+#msg "A Sylph has taught a mage in ##landname##!
+
+A Sylph appeared to your mage and taught them secrets of the air. Your mage increased their skill with Air magic!"
+#header 2
 #pathboost 1
 #end
 
@@ -185809,7 +186371,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_land 1
 #req_permonth 1
 #req_pop0ok
-#msg "Precious stones fell to earth and were collected to be brought to the treasury."
+#msg "Gemstones have rained from the heavens!
+
+Precious stones fell to earth and were collected to be brought to the treasury."
+#header 2
 #nolog
 #gold 250
 #end
@@ -185820,9 +186385,11 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_rare 5
 #req_land 1
 #req_permonth 2
-#msg "A great diamond was discovered by a local peasant. After rewarding them with a tenth of its worth it was taken to the treasury."
+#msg "A great diamond has been found in ##landname##!
+
+A great diamond was discovered by a local peasant. After rewarding them with a tenth of its worth it was taken to the treasury."
+#header 2
 #gold 150
-#header 1
 #end
 
 #newevent
@@ -185831,7 +186398,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_rare 10
 #req_land 1
 #req_permonth 3
-#msg "The wealth falling from the heavens has lead to conflict amongst the populace. Resentment and suspicion boils over into armed conflict and there have been several casualties."
+#msg "Falling riches have caused bloodshed in ##landname##!
+
+The wealth falling from the heavens has lead to conflict amongst the populace. Resentment and suspicion boils over into armed conflict and there have been several casualties."
+#header 2
 #unrest 15
 #kill 5
 #end
@@ -185842,12 +186412,14 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_land 1
 #req_permonth 1
 #req_pop0ok
-#msg "Your mages have inspected the gems that fell this month and identified several containing Elemental magic. These have been transported to your arcane laboratory."
+#msg "Elemental gems were found amongst the fallen gemstones!
+
+Your mages have inspected the gems that fell this month and identified several containing Elemental magic. These have been transported to your arcane laboratory."
+#header 2
 #nolog
 #force1d3vis 0
 #force2d6vis 1
 #force1d6vis 2
-#header 1
 #end
 
 #newevent
@@ -185856,12 +186428,14 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_land 1
 #req_permonth 1
 #req_pop0ok
-#msg "Your mages have inspected the gems that fell this month and identified several containing the magic of Sorcery. These have been transported to your arcane laboratory."
+#msg "Gems of Sorcery were found amongst the fallen gemstones!
+
+Your mages have inspected the gems that fell this month and identified several containing the magic of Sorcery. These have been transported to your arcane laboratory."
+#header 2
 #nolog
 #force2d6vis 4
 #force1d3vis 5
 #force1d6vis 6
-#header 1
 #end
 
 #newevent
@@ -185936,7 +186510,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_permonth 1
 #req_rare 50
 #req_pop0ok
-#msg "Magic is draining from the world!"
+#msg "Magia Mortuus is draining the world!
+
+Magic is draining from the world!"
+#header 2
 #nolog
 #worldincscale 5
 #end
@@ -185949,7 +186526,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targorder 4
 #req_pop0ok
 #req_targnoaff 33554432  -- Feeblemind
-#msg "One of your researchers was found babbling nonsense. It appears his mind has been permanently damaged by the effort."
+#msg "A researcher has lost their mind in ##landname##!
+
+One of your researchers was found babbling nonsense. It appears his mind has been permanently damaged by the effort."
+#header 2
 #nolog
 #gainaff 33554432  -- Feeblemind
 #end
@@ -185962,7 +186542,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targpath4 0
 #req_pop0ok
 #req_targnoaff 33554432  -- Feeblemind
-#msg "The magic draining from the world has affected your mage!"
+#msg "Fading magic has harmed a mage in ##landname##!
+
+The magic draining from the world has affected your mage!"
+#header 2
 #nolog
 #gainaff 33554432  -- Feeblemind
 #end
@@ -185975,7 +186558,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targpath4 1
 #req_pop0ok
 #req_targnoaff 33554432  -- Feeblemind
-#msg "The magic draining from the world has affected your mage!"
+#msg "Fading magic has harmed a mage in ##landname##!
+
+The magic draining from the world has affected your mage!"
+#header 2
 #nolog
 #gainaff 33554432  -- Feeblemind
 #end
@@ -185988,7 +186574,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targpath4 2
 #req_pop0ok
 #req_targnoaff 33554432  -- Feeblemind
-#msg "The magic draining from the world has affected your mage!"
+#msg "Fading magic has harmed a mage in ##landname##!
+
+The magic draining from the world has affected your mage!"
+#header 2
 #nolog
 #gainaff 33554432  -- Feeblemind
 #end
@@ -186001,7 +186590,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targpath4 3
 #req_pop0ok
 #req_targnoaff 33554432  -- Feeblemind
-#msg "The magic draining from the world has affected your mage!"
+#msg "Fading magic has harmed a mage in ##landname##!
+
+The magic draining from the world has affected your mage!"
+#header 2
 #nolog
 #gainaff 33554432  -- Feeblemind
 #end
@@ -186014,7 +186606,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targpath4 4
 #req_pop0ok
 #req_targnoaff 33554432  -- Feeblemind
-#msg "The magic draining from the world has affected your mage!"
+#msg "Fading magic has harmed a mage in ##landname##!
+
+The magic draining from the world has affected your mage!"
+#header 2
 #nolog
 #gainaff 33554432  -- Feeblemind
 #end
@@ -186027,7 +186622,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targpath4 5
 #req_pop0ok
 #req_targnoaff 33554432  -- Feeblemind
-#msg "The magic draining from the world has affected your mage!"
+#msg "Fading magic has harmed a mage in ##landname##!
+
+The magic draining from the world has affected your mage!"
+#header 2
 #nolog
 #gainaff 33554432  -- Feeblemind
 #end
@@ -186040,7 +186638,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targpath4 6
 #req_pop0ok
 #req_targnoaff 33554432  -- Feeblemind
-#msg "The magic draining from the world has affected your mage!"
+#msg "Fading magic has harmed a mage in ##landname##!
+
+The magic draining from the world has affected your mage!"
+#header 2
 #nolog
 #gainaff 33554432  -- Feeblemind
 #end
@@ -186053,7 +186654,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targpath4 7
 #req_pop0ok
 #req_targnoaff 33554432  -- Feeblemind
-#msg "The magic draining from the world has affected your mage!"
+#msg "Fading magic has harmed a mage in ##landname##!
+
+The magic draining from the world has affected your mage!"
+#header 2
 #nolog
 #gainaff 33554432  -- Feeblemind
 #end
@@ -186066,7 +186670,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targpath4 8
 #req_pop0ok
 #req_targnoaff 33554432  -- Feeblemind
-#msg "The magic draining from the world has affected your mage!"
+#msg "Fading magic has harmed a mage in ##landname##!
+
+The magic draining from the world has affected your mage!"
+#header 2
 #nolog
 #gainaff 33554432  -- Feeblemind
 #end
@@ -186093,7 +186700,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_permonth 1
 #nation -2
 #req_pop0ok
-#msg "A Moon Mage appeared to serve the True God!"
+#msg "A Moon Mage has arrived in ##landname##!
+
+A Moon Mage appeared to serve the True God!"
+#header 2
 #com 342  -- Moon Mage
 #nolog
 #end
@@ -186107,7 +186717,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_rare 5
 #req_forest 1
 #req_pop0ok
-#msg "A pack of Werewolves emerged from the forest and attacked our province!"
+#msg "Werewolves have attacked ##landname##!
+
+A pack of Werewolves emerged from the forest and attacked our province!"
+#header 2
 #6d6units 284  -- Wolf
 #2d6units 633  -- Werewolf
 #2com 633  -- Werewolf
@@ -186123,7 +186736,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_rare 5
 #req_forest 0
 #req_pop0ok
-#msg "A pack of Werewolves lead by a foul sorcerer attacked our province!"
+#msg "Werewolves have attacked ##landname##!
+
+A pack of Werewolves lead by a foul sorcerer attacked our province!"
+#header 2
 #3d6units 284  -- Wolf
 #1d6units 633  -- Werewolf
 #com 342  -- Moon Mage
@@ -186147,7 +186763,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targhumanoid 1
 #req_targmaxsize 4
 #req_pop0ok
-#msg "During the unnaturally full moon your commander was struck with a strange sensation! They have become a werewolf and are now ruled by the moon itself."
+#msg "A commander has become a werewolf in ##landname##!
+
+During the unnaturally full moon your commander was struck with a strange sensation! They have become a werewolf and are now ruled by the moon itself."
+#header 2
 #transform 633  -- Werewolf
 #nolog
 #end
@@ -186170,7 +186789,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targminsize 5
 #req_targmaxsize 7
 #req_pop0ok
-#msg "During the unnaturally full moon your commander was struck with a strange sensation! They have become a werewolf and are now ruled by the moon itself."
+#msg "A commander has become a werewolf in ##landname##!
+
+During the unnaturally full moon your commander was struck with a strange sensation! They have become a werewolf and are now ruled by the moon itself."
+#header 2
 #transform 7332 -- Jotun Werewolf
 #nolog
 #end
@@ -186182,7 +186804,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_rare 50
 #req_pop0ok
 #req_targmnr 2436  -- Annunaki of the moon
-#msg "Your God used their connection to the moon to draw power from the silvery light. Astral pearls and silver coins have been created."
+#msg "Your God has drawn wealth from the moon!
+
+Your God used their connection to the moon to draw power from the silvery light. Astral pearls and silver coins have been created."
+#header 2
 #force2d4vis 4
 #gold 200
 #nolog
@@ -186195,11 +186820,13 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_rare 50
 #req_pop0ok
 #req_targmnr 2464  -- Neter of the Moon
-#msg "Your God used their connection to the moon to draw power from the silvery light. Astral pearls and silver coins have been created."
+#msg "Your God has drawn wealth from the moon!
+
+Your God used their connection to the moon to draw power from the silvery light. Astral pearls and silver coins have been created."
+#header 2
 #force2d4vis 4
 #gold 200
 #nolog
-#header 1
 #end
 
 #newevent
@@ -186209,11 +186836,13 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_rare 50
 #req_pop0ok
 #req_targmnr 3073  -- Kami of the Moon
-#msg "Your God used their connection to the moon to draw power from the silvery light. Astral pearls and silver coins have been created."
+#msg "Your God has drawn wealth from the moon!
+
+Your God used their connection to the moon to draw power from the silvery light. Astral pearls and silver coins have been created."
+#header 2
 #force2d4vis 4
 #gold 200
 #nolog
-#header 1
 #end
 
 #newevent
@@ -186223,11 +186852,13 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_rare 50
 #req_pop0ok
 #req_targmnr 3388  -- Ilah of the Moon
-#msg "Your God used their connection to the moon to draw power from the silvery light. Astral pearls and silver coins have been created."
+#msg "Your God has drawn wealth from the moon!
+
+Your God used their connection to the moon to draw power from the silvery light. Astral pearls and silver coins have been created."
+#header 2
 #force2d4vis 4
 #gold 200
 #nolog
-#header 1
 #end
 
 #newevent
@@ -186530,7 +187161,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_growth 1
 #req_permonth 3
 #req_pop0ok
-#msg "Vine creatures have emerged from the forest!"
+#msg "Vine creatures have attacked ##landname##!
+
+Vine creatures have emerged from the forest!"
+#header 2
 #nolog
 #tempunits 1
 #1d6units 362  -- Vine Ogre
@@ -186768,7 +187402,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #rarity 5
 #req_permonth 1
 #req_pop0ok
-#msg "Death Gems were distilled from the icy winds."
+#msg "The Gates of Death have yielded Death gems!
+
+Death Gems were distilled from the icy winds."
+#header 2
 #nolog
 #force3d6vis 5
 #end
@@ -186903,7 +187540,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #nation -2
 #req_pop0ok
 #req_targmnr 1115  -- Augur Elder
-#msg "Through the power of the Gates of Death your Augur Elder has died and become a spectral creature!"
+#msg "An Augur Elder has become a spectre in ##landname##!
+
+Through the power of the Gates of Death your Augur Elder has died and become a spectral creature!"
+#header 2
 #nolog
 #transform 253  -- Dusk Elder
 #deathboost -1
@@ -187039,7 +187679,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #nation -2
 #req_pop0ok
 #req_targmnr 161  -- sauromancer
-#msg "Through the power of the Gates of Death your Sauromancer has passed beyond the veil and become a spectral creature!"
+#msg "A Sauromancer has become a spectre in ##landname##!
+
+Through the power of the Gates of Death your Sauromancer has passed beyond the veil and become a spectral creature!"
+#header 2
 #nolog
 #transform 7427 -- Spectral Sauromancer
 #end
@@ -187061,7 +187704,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #rarity 5
 #req_permonth 1
 #req_pop0ok
-#msg "Death Gems were distilled from the icy winds."
+#msg "The Soul Gate has yielded Death gems!
+
+Death Gems were distilled from the icy winds."
+#header 2
 #nolog
 #force3d6vis 5
 #end
@@ -187187,7 +187833,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #nation -2
 #req_pop0ok
 #req_targmnr 670  -- Grand Thaumaturg
-#msg "Through the power of the Soul Gate your Thauaturg's spirit has left his body and become a spectral creature!"
+#msg "A Thaumaturg has become a spectre in ##landname##!
+
+Through the power of the Soul Gate your Thauaturg's spirit has left his body and become a spectral creature!"
+#header 2
 #nolog
 #transform 2334  -- Lemur Thaumaturg
 #end
@@ -187210,10 +187859,11 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_ench 234 -- Ench34  -- Dreamtime
 #rarity 5
 #req_pop0ok
+#req_unmagic -3 -- only while Magic is +3 or lower, so it stops at +4
 #msg "The Dreamtime has brought magic into the world!"
 #notext
 #nolog
-#decscale3 5  -- +Magic
+#decscale 5  -- +Magic
 #end
 
 #newevent
@@ -187288,8 +187938,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_owncapital 1
 #nation -2
 #req_pop0ok
-#msg "A Dreamhunter has appeared from the Dreamtime to aid the Dreaming God!"
-#header 1
+#msg "A Dreamhunter has arrived in ##landname##!
+
+A Dreamhunter has appeared from the Dreamtime to aid the Dreaming God!"
+#header 2
 #nolog
 #com 6700 -- Dreamhunter
 #end
@@ -187562,7 +188214,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_owncapital 1
 #req_pop0ok
 #nation -2
-#msg "A Ghoul of unusual intelligence has arisen at ##landname##"
+#msg "A Ghoul leader has arisen in ##landname##!
+
+A Ghoul of unusual intelligence has arisen at ##landname##"
+#header 2
 #com 2477  -- Ghoul Commander
 #nolog
 #end
@@ -187577,7 +188232,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_owncapital 0
 #req_pop0ok
 #nation -2
-#msg "A Ghoul of unusual intelligence has arisen at ##landname##"
+#msg "A Ghoul leader has arisen in ##landname##!
+
+A Ghoul of unusual intelligence has arisen at ##landname##"
+#header 2
 #com 1020  -- Ghoul Guardian
 #nolog
 #end
@@ -187622,7 +188280,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_fort 1
 #req_owncapital 1
 #req_rare 15
-#msg "A Vampire Count has awoken at the castle of ##landname## and now serves ##godname##!"
+#msg "A Vampire Count has awoken in ##landname##!
+
+A Vampire Count has awoken at the castle of ##landname## and now serves ##godname##!"
+#header 2
 #nation -2
 #com 7822 -- Vampire Count
 #nolog
@@ -187643,7 +188304,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_land 1
 #req_targaff 8589934592 -- Flesh Eater
 #req_targmaxsize 3
-#msg "##targname## now suffers the curse of vampirism!"
+#msg "A commander has become a vampire in ##landname##!
+
+##targname## now suffers the curse of vampirism!"
+#header 2
 #transform 7823 -- Vampire Countess
 #nation -2
 #pathboost 8
@@ -187665,7 +188329,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targaff 8589934592 -- Flesh Eater
 #req_targmaxsize 3
 #req_land 1
-#msg "##targname## now suffers the curse of vampirism!"
+#msg "A commander has become a vampire in ##landname##!
+
+##targname## now suffers the curse of vampirism!"
+#header 2
 #nation -2
 #transform 7822 -- Vampire Count
 #pathboost 8
@@ -187687,7 +188354,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targmaxsize 3
 #req_land 1
 #req_targnoaff 8589934592 -- Flesh Eater
-#msg "##targname## has fallen victim to the Malediction and now suffers an unnatural urge to feast on human flesh."
+#msg "A commander craves human flesh in ##landname##!
+
+##targname## has fallen victim to the Malediction and now suffers an unnatural urge to feast on human flesh."
+#header 2
 #nation -2
 #gainaff 8589934592  -- Flesh Eater
 #nolog
@@ -187706,7 +188376,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targimmobile 0
 #req_land 1
 #req_targnoaff 2  -- Curse
-#msg "The curse of the Malediction is manifest!"
+#msg "A commander has been cursed in ##landname##!
+
+The curse of the Malediction is manifest!"
+#header 2
 #nation -2
 #gainaff 2  -- Curse
 #nolog
@@ -187718,7 +188391,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_enchdom 219 -- Ench19  -- Malediction
 #req_land 1
 #req_rare 5
-#msg "A local noble has suffered the curse of vampirism! He and his minions have tried to take control over the province."
+#msg "A vampire noble has rebelled in ##landname##!
+
+A local noble has suffered the curse of vampirism! He and his minions have tried to take control over the province."
+#header 2
 #extramsg 101
 #com 405  -- Vampire
 #2d6units 405  -- Vampires
@@ -187740,7 +188416,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targinanimate 0
 #req_targimmobile 0
 #req_targnoaff 8589934592 -- Flesh Eater
-#msg "Your commander has fallen victim to a terrible hunger and now suffers an unnatural urge to feast on human flesh."
+#msg "A commander craves human flesh in ##landname##!
+
+Your commander has fallen victim to a terrible hunger and now suffers an unnatural urge to feast on human flesh."
+#header 2
 #nation -2
 #gainaff 8589934592  -- Flesh Eater
 #nolog
@@ -187814,7 +188493,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_rare 10
 #req_swamp 1
 #req_maxdominion 5
-#msg "A foul swampborne disease has begun to afflict the populace! Many have succumbed to the plague."
+#msg "Plague has struck ##landname##!
+
+A foul swampborne disease has begun to afflict the populace! Many have succumbed to the plague."
+#header 2
 #decscale 2  -- +1 Heat
 #kill 10
 #code -309
@@ -187877,7 +188559,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_targpath1 8
 #req_permonth 1
 #req_pop0ok
-#msg "Your blood mage has learned more of the Old Ways."
+#msg "A blood mage has gained power in ##landname##!
+
+Your blood mage has learned more of the Old Ways."
+#header 2
 #pathboost 8
 #end
 
@@ -187888,7 +188573,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_enchdom 202 -- Ench02
 #req_growth 2
 #req_noseason 2  -- Autumn
-#msg "A great festival was celebrated in the province."
+#msg "A festival was held in ##landname##!
+
+A great festival was celebrated in the province."
+#header 2
 #taxboost 20
 #incdom 1
 #decscale 3
@@ -187901,7 +188589,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_enchdom 202 -- Ench02
 #req_growth 2
 #req_season 2  -- Autumn
-#msg "A great harvest festival was celebrated in the province."
+#msg "A harvest festival was held in ##landname##!
+
+A great harvest festival was celebrated in the province."
+#header 2
 #taxboost 100
 #incdom 2
 #decscale 3
@@ -188479,7 +189170,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #nation -2
 #req_site 1
 #req_pop0ok
-#msg "The stars are right once more and K'llulu arises in R'lyeh! Across the world seers have gone insane and the wise foretell a time of madness and death. The dreams of R'lyeh grow stronger and the Void has begun to seep into the world. [The Void Gate]"
+#msg "The stars are right!
+
+The stars are right once more and K'llulu arises in R'lyeh! Across the world seers have gone insane and the wise foretell a time of madness and death. The dreams of R'lyeh grow stronger and the Void has begun to seep into the world. [The Void Gate]"
+#header 2
 #worldunrest 30
 #revealprov
 #end
@@ -188493,7 +189187,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #nation -2
 #req_site 1
 #req_pop0ok
-#msg "The stars are right once more and K'llulu arises in R'lyeh! Across the world seers have gone insane and the wise foretell a time of madness and death. The dreams of R'lyeh grow stronger and the Void has begun to seep into the world. [Void Rift]"
+#msg "The stars are right!
+
+The stars are right once more and K'llulu arises in R'lyeh! Across the world seers have gone insane and the wise foretell a time of madness and death. The dreams of R'lyeh grow stronger and the Void has begun to seep into the world. [Void Rift]"
+#header 2
 #worldunrest 30
 #revealprov
 #end
@@ -188527,7 +189224,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_hostileench 228 -- Ench28
 #req_targmnr 7387
 #req_pop0ok
-#msg "K'llulu has joined with those who pretend to the name R'lyeh."
+#msg "K'llulu has changed allegiance!
+
+K'llulu has joined with those who pretend to the name R'lyeh."
+#header 2
 #nolog
 #forcetransform 7856 -- K'llulu Deserter
 #killmon 7387 -- K'llulu
@@ -188542,7 +189242,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_indepok 1
 #req_pop0ok
 #nationench 228 -- Ench28
-#msg "A strange priest has appeared chanting in an unknown language. Shortly after strange creatures from another plane of existence appeared in the province! They have attacked the province defenders."
+#msg "Void creatures have attacked ##landname##!
+
+A strange priest has appeared chanting in an unknown language. Shortly after strange creatures from another plane of existence appeared in the province! They have attacked the province defenders."
+#header 2
 #com 1575  -- Hybrid Priest
 #1d6units -1020  -- Void Beings
 #end
@@ -188725,7 +189428,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_waste 0
 #req_growth 3
 #req_pop0ok
-#msg "A creature of vines and bones animated to attack your commander!"
+#msg "A vine creature has attacked in ##landname##!
+
+A creature of vines and bones animated to attack your commander!"
+#header 2
 #nolog
 #assowner 53 -- Asphodel
 #assassin -1061
@@ -188742,7 +189448,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_waste 0
 #req_growth 2
 #req_pop0ok
-#msg "A creature of vines and bones animated to attack your commander!"
+#msg "A vine creature has attacked in ##landname##!
+
+A creature of vines and bones animated to attack your commander!"
+#header 2
 #nolog
 #assowner 53 -- Asphodel
 #assassin -1061
@@ -188759,7 +189468,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_waste 0
 #req_growth 1
 #req_pop0ok
-#msg "A creature of vines and bones animated to attack your commander!"
+#msg "A vine creature has attacked in ##landname##!
+
+A creature of vines and bones animated to attack your commander!"
+#header 2
 #nolog
 #assowner 53 -- Asphodel
 #assassin -1061
@@ -188776,7 +189488,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_waste 0
 #req_death -2
 #req_pop0ok
-#msg "A creature of vines and bones animated to attack your commander!"
+#msg "A vine creature has attacked in ##landname##!
+
+A creature of vines and bones animated to attack your commander!"
+#header 2
 #nolog
 #assowner 53 -- Asphodel
 #assassin -1061
@@ -188793,7 +189508,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_waste 0
 #req_growth 3
 #req_pop0ok
-#msg "A creature of vines and bones animated to attack your commander!"
+#msg "A vine creature has attacked in ##landname##!
+
+A creature of vines and bones animated to attack your commander!"
+#header 2
 #nolog
 #assowner 53 -- Asphodel
 #assassin -1061
@@ -188810,7 +189528,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_waste 0
 #req_growth 2
 #req_pop0ok
-#msg "A creature of vines and bones animated to attack your commander!"
+#msg "A vine creature has attacked in ##landname##!
+
+A creature of vines and bones animated to attack your commander!"
+#header 2
 #nolog
 #assowner 53 -- Asphodel
 #assassin -1061
@@ -188827,7 +189548,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_waste 0
 #req_growth 1
 #req_pop0ok
-#msg "A creature of vines and bones animated to attack your commander!"
+#msg "A vine creature has attacked in ##landname##!
+
+A creature of vines and bones animated to attack your commander!"
+#header 2
 #nolog
 #assowner 53 -- Asphodel
 #assassin -1061
@@ -188845,7 +189569,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_growth 0
 #req_death -2
 #req_pop0ok
-#msg "A creature of vines and bones animated to attack your commander!"
+#msg "A vine creature has attacked in ##landname##!
+
+A creature of vines and bones animated to attack your commander!"
+#header 2
 #nolog
 #assowner 53 -- Asphodel
 #assassin -1061
@@ -188862,7 +189589,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_waste 1
 #req_growth 3
 #req_pop0ok
-#msg "A creature of vines and bones animated to attack your commander!"
+#msg "A vine creature has attacked in ##landname##!
+
+A creature of vines and bones animated to attack your commander!"
+#header 2
 #nolog
 #assowner 53 -- Asphodel
 #assassin -1061
@@ -188879,7 +189609,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_waste 1
 #req_growth 2
 #req_pop0ok
-#msg "A creature of vines and bones animated to attack your commander!"
+#msg "A vine creature has attacked in ##landname##!
+
+A creature of vines and bones animated to attack your commander!"
+#header 2
 #nolog
 #assowner 53 -- Asphodel
 #assassin -1061
@@ -188896,7 +189629,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_waste 1
 #req_growth 1
 #req_pop0ok
-#msg "A creature of vines and bones animated to attack your commander!"
+#msg "A vine creature has attacked in ##landname##!
+
+A creature of vines and bones animated to attack your commander!"
+#header 2
 #nolog
 #assowner 53 -- Asphodel
 #assassin -1061
@@ -188912,7 +189648,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_permonth 2
 #nation -2
 #req_pop0ok
-#msg "A child of the Titans has revealed their heritage and pledged service to the Awakening God!"
+#msg "A child of the Titans has appeared in ##landname##!
+
+A child of the Titans has revealed their heritage and pledged service to the Awakening God!"
+#header 2
 #com -1019  -- Arco Hero
 #nolog
 #end
@@ -189237,7 +189976,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_land 1
 #nation 30
 #req_pop0ok
-#msg "A Vanir raiding party has attacked and pillaged the province."
+#msg "Vanir have raided ##landname##!
+
+A Vanir raiding party has attacked and pillaged the province."
+#header 2
 #extramsg 30 -- EA Vanheim
 #kill 5
 #tempunits 1
@@ -189254,7 +189996,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_fornation 33 -- Niefelheim
 #nation 30
 #req_pop0ok
-#msg "A Vanir raiding party has attacked and pillaged the province."
+#msg "Vanir have raided ##landname##!
+
+A Vanir raiding party has attacked and pillaged the province."
+#header 2
 #extramsg 30 -- EA Vanheim
 #kill 5
 #tempunits 1
@@ -189281,7 +190026,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_hostileench 230 -- Ench30
 #req_enchdom 230 -- Ench30
 #req_pop0ok
-#msg "Creatures have emerged from the deep to attack this coastal province!"
+#msg "Sea creatures have attacked ##landname##!
+
+Creatures have emerged from the deep to attack this coastal province!"
+#header 2
 #extramsg 41
 #nation 41 -- EA Oceania
 #tempunits 1
@@ -189296,7 +190044,10 @@ A great celestial light has been sighted over ##landname## bathing the land in i
 #req_hostileench 230 -- Ench30
 #req_enchdom 230 -- Ench30
 #req_pop0ok
-#msg "Creatures have emerged from the deep to attack this coastal province!"
+#msg "Sea creatures have attacked ##landname##!
+
+Creatures have emerged from the deep to attack this coastal province!"
+#header 2
 #extramsg 41
 #nation 41 -- EA Oceania
 #tempunits 1
@@ -192271,7 +193022,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #req_land 1
 #req_thronesite 0
 #req_pop0ok
-#msg "Jotuns have attacked!"
+#msg "Jotuns have attacked ##landname##!
+
+Jotuns have attacked!"
+#header 2
 #nation 1 -- special
 #tempunits 1
 #com 3954 -- herse
@@ -192287,7 +193041,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #req_land 1
 #req_thronesite 1
 #req_pop0ok
-#msg "Jotuns have attacked!"
+#msg "Jotuns have attacked ##landname##!
+
+Jotuns have attacked!"
+#header 2
 #nation 1 -- special
 #tempunits 1
 #2com 3954 -- herse
@@ -192302,7 +193059,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #req_rare 10
 #req_pop0ok
 #req_temple 1
-#msg "An earthquake has struck, killing many people and destroying our temple."
+#msg "An earthquake has struck ##landname##!
+
+An earthquake has struck, killing many people and destroying our temple."
+#header 2
 #nation -2
 #kill 30
 #temple 0
@@ -192316,7 +193076,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #req_rare 10
 #req_pop0ok
 #req_temple 0
-#msg "An earthquake has struck, killing many people."
+#msg "An earthquake has struck ##landname##!
+
+An earthquake has struck, killing many people."
+#header 2
 #nation -2
 #kill 30
 #unrest 15
@@ -192328,7 +193091,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #req_mnr 8683 -- Surtr Ragnarok
 #req_rare 10
 #req_pop0ok
-#msg "There has been a volcanic eruption in the province. Many have died as magma spews from the earth and the sky is filled with ash and soot."
+#msg "A volcano has erupted in ##landname##!
+
+There has been a volcanic eruption in the province. Many have died as magma spews from the earth and the sky is filled with ash and soot."
+#header 2
 #nation -2
 #kill 30
 #unrest 15
@@ -192678,7 +193444,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #req_ench 221 -- Ench21 -- Samhain
 #incscale3 0
 #req_rare 1
-#msg "A band of fay have terrorized the population. They disappeared as quickly as they appeared."
+#msg "Fay have terrorized ##landname##!
+
+A band of fay have terrorized the population. They disappeared as quickly as they appeared."
+#header 2
 #unrest 20
 #end
 
@@ -192688,7 +193457,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #req_ench 221 -- Ench21 -- Samhain
 #incscale3 4
 #req_rare 1
-#msg "Sinister voices have been heard in the wilds."
+#msg "Sinister voices were heard in ##landname##!
+
+Sinister voices have been heard in the wilds."
+#header 2
 #unrest 10
 #end
 
@@ -192698,7 +193470,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #req_ench 221 -- Ench21 -- Samhain
 #decscale3 5
 #req_rare 1
-#msg "The magic of Samhain can be felt throughout the province."
+#msg "The magic of Samhain fills ##landname##!
+
+The magic of Samhain can be felt throughout the province."
+#header 2
 #end
 
 #newevent
@@ -192707,7 +193482,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #req_ench 221 -- Ench21 -- Samhain
 #decscale3 4
 #req_rare 1
-#msg "A faerie procession was seen at the edge of civilization."
+#msg "A faerie procession was seen in ##landname##!
+
+A faerie procession was seen at the edge of civilization."
+#header 2
 #end
 
 #newevent
@@ -192717,7 +193495,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #incscale3 0
 #incscale3 3
 #req_rare 1
-#msg "A dark fog hangs heavy on the province as the people become distrustful of one another. Some have vanished into the night."
+#msg "A dark fog hangs over ##landname##!
+
+A dark fog hangs heavy on the province as the people become distrustful of one another. Some have vanished into the night."
+#header 2
 #unrest 10
 #kill 1
 #end
@@ -192729,7 +193510,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #incscale3 0
 #decscale3 4
 #req_rare 1
-#msg "Fay beings have been seen throughout the province. Their intentions seem friendly."
+#msg "Fay beings were seen in ##landname##!
+
+Fay beings have been seen throughout the province. Their intentions seem friendly."
+#header 2
 #end
 
 #newevent
@@ -192739,7 +193523,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #incscale3 0
 #incscale3 4
 #req_rare 1
-#msg "Fay beings have been causing mischief throughout the province."
+#msg "Fay mischief troubles ##landname##!
+
+Fay beings have been causing mischief throughout the province."
+#header 2
 #unrest 20
 #end
 
@@ -192750,7 +193537,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #incscale3 0
 #decscale3 5
 #req_rare 1
-#msg "Magic of the fay has been prevalent throughout the province. People are having a hard time telling truth from unreality."
+#msg "Fay magic clouds minds in ##landname##!
+
+Magic of the fay has been prevalent throughout the province. People are having a hard time telling truth from unreality."
+#header 2
 #unrest 10
 #end
 
@@ -192761,7 +193551,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #incscale3 3
 #incscale3 4
 #req_rare 1
-#msg "Grain and crops have vanished from storehouses."
+#msg "Crops have vanished in ##landname##!
+
+Grain and crops have vanished from storehouses."
+#header 2
 #unrest 10
 #end
 
@@ -192772,7 +193565,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #incscale3 3
 #decscale3 5
 #req_rare 1
-#msg "Ghostly processions have traversed through the province."
+#msg "Ghostly processions crossed ##landname##!
+
+Ghostly processions have traversed through the province."
+#header 2
 #unrest 10
 #end
 
@@ -192783,7 +193579,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #incscale3 3
 #incscale3 2
 #req_rare 1
-#msg "A chill of death has been felt through the province and crops are beginning to fail."
+#msg "A chill of death fell on ##landname##!
+
+A chill of death has been felt through the province and crops are beginning to fail."
+#header 2
 #end
 
 #newevent
@@ -192793,7 +193592,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #decscale3 4
 #decscale3 5
 #req_rare 1
-#msg "Celebrations of Samhain were held here as the fay world drifts closer."
+#msg "Samhain was celebrated in ##landname##!
+
+Celebrations of Samhain were held here as the fay world drifts closer."
+#header 2
 #end
 
 #newevent
@@ -192803,7 +193605,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #incscale3 4
 #decscale3 5
 #req_rare 1
-#msg "Fay creatures have been seen skulking the wilderness."
+#msg "Fay creatures skulk in ##landname##!
+
+Fay creatures have been seen skulking the wilderness."
+#header 2
 #unrest 10
 #end
 
@@ -192814,7 +193619,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #decscale3 5
 #incscale3 2
 #req_rare 1
-#msg "There was a fel winter in the province for a day and a night."
+#msg "A fel winter struck ##landname##!
+
+There was a fel winter in the province for a day and a night."
+#header 2
 #unrest 20
 #end
 
@@ -192828,7 +193636,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #req_capital 1
 #req_pop0ok
 --#msg "Conjuration and Enchantment spells are cheaper to cast due to the season of Samhain."
-#msg "The season of Samhain has opened a gate to the Otherworld in ##landname##, making Conjuration and Enchantment spells easier to cast."
+#msg "A gate to the Otherworld has opened in ##landname##!
+
+The season of Samhain has opened a gate to the Otherworld in ##landname##, making Conjuration and Enchantment spells easier to cast."
+#header 2
 --#worldritrebate 0 -- conj
 --#worldritrebate 4 -- ench 
 #req_nositenbr 2149
@@ -192854,7 +193665,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #req_rare 15
 #req_permonth 3 -- ~20 provs to max out
 #req_fornation 10 -- Fomoria
-#msg "Plague has claimed many in ##landname## as Death gems were collected during Samhain."
+#msg "Samhain has brought plague to ##landname##!
+
+Plague has claimed many in ##landname## as Death gems were collected during Samhain."
+#header 2
 #force1d6vis 5 -- death
 #nation -2
 #kill 10
@@ -192881,7 +193695,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #req_ench 221 -- Ench21 -- Samhain
 #req_owncapital 1
 #req_fornation 12 -- Marverni
-#msg "During the season of Samhain the Druids have collected Blood slaves for sacrifice."
+#msg "The Druids have collected Blood slaves!
+
+During the season of Samhain the Druids have collected Blood slaves for sacrifice."
+#header 2
 #force3d6vis 8 -- blood
 #nation -2
 #end
@@ -192907,7 +193724,10 @@ This event did not directly reduce income, and is only reporting on the income a
 #req_fornation 11 -- Tir
 #req_fornation 58 -- Eriu
 #req_fornation 85 -- Ys
-#msg "Glamour gems have been collected during the season of Samhain."
+#msg "Samhain has yielded Glamour gems!
+
+Glamour gems have been collected during the season of Samhain."
+#header 2
 #force1d6vis 7 -- Glamour
 #nation -2
 #end
