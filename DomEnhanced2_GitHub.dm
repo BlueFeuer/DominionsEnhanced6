@@ -3827,7 +3827,7 @@
 #copyweapon 25
 #name "Hand Crossbow"
 #dmg 10
-#ammo 2
+#ammo 4 -- 2 -> 4
 #range 30
 #end
 
@@ -34705,13 +34705,12 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #clearweapons
 #cleararmor
 #name "Mechanical Fire Ant"
-#descr "A mechanical ant filled with magical fire, its inner structure is rather fragile, but its tough iron plating make it very difficult to destroy. It can shoot flames from an opening placed near the mouth. The ant is not affected by heat, cold, or poison, however if ruptured the flaming tanks may explode. These are mindless, magical beings that will cease to function if left without magical leadership."
+#descr "A mechanical ant filled with magical fire, its inner structure is rather fragile, but its tough iron plating make it very difficult to destroy. It can shoot flames from an opening placed near the mouth. The ant is not affected by heat, cold, shock, or poison, however if ruptured the flaming tanks may explode. These are mindless, magical beings that will cease to function if left without magical leadership."
 #size 6
 #hp 16
 #str 14
 #ap 12
 #prec 10
-#shockres 0
 #deathfire 5
 #weapon 1886 -- Fire Breath
 #weapon 20  -- Bite
@@ -129546,6 +129545,12 @@ Sailing: All commanders can sail. Only Schippers can transport troops."
 #addgod 8418 -- Peacock Angel
 #addgod 8349 -- Great Gull
 #addgod 8508 -- Great Navigator
+#cheapgod20 8452 -- Plague Idol
+#cheapgod20 2239 -- Asynja (healer)
+#cheapgod20 269 -- Wyrm
+#cheapgod20 8349 -- Great Gull
+#cheapgod20 8418 -- Peacock Angel
+#cheapgod20 8433 -- Deives of Spring
 
 #startsite "Ancient Windmill"
 #startsite "Ostlem Dike"
@@ -134940,7 +134945,7 @@ Dominion: Increases unrest, spreads turmoil, creates Dreamers, Madmen and Void B
 #selectspell 2000
 #copyspell 1085 -- Clockwork Soldiers
 #name "Mechanical Fire Ants"
-#descr "The caster fashions several mechanical ants and fills them with a magical flaming liquid. The ants can shoot flames from an opening placed near the mouth. The ants are not affected by heat, cold, or poison, however if ruptured the flaming tanks may explode. These are mindless, magical beings that will cease to function if left without magical leadership."
+#descr "The caster fashions several mechanical ants and fills them with a magical flaming liquid. The ants can shoot flames from an opening placed near the mouth. The ants are not affected by heat, cold, shock, or poison, however if ruptured the flaming tanks may explode. These are mindless, magical beings that will cease to function if left without magical leadership."
 #researchlevel 6
 #path 0 0
 #damage 7693
@@ -135103,7 +135108,7 @@ Dominion: Increases unrest, spreads turmoil, creates Dreamers, Madmen and Void B
 #effect 10  -- buff
 #damage 8  -- Air Shield
 #aoe 15
-#range 0
+#range 3 -- 0 -> 3
 #flightspr -1
 #explspr 10121  -- Colourful Mist
 #sound 44
@@ -135135,7 +135140,7 @@ Dominion: Increases unrest, spreads turmoil, creates Dreamers, Madmen and Void B
 #effect 17  -- Morale buff
 #damage 5  -- +5 morale
 #aoe 15
-#range 2
+#range 3 -- 2 -> 3
 #flightspr -1
 #explspr 10121  -- Colourful Mist
 #sound 44
@@ -135774,8 +135779,8 @@ Floating units cannot be targeted by some spells like earth grip or earthquakes.
 #pathlevel 0 1
 #effect 142
 #nreff 1
-#aoe 1
-#damage 1
+#aoe 1000 -- 1+1
+#damage 3
 #range 10
 #casttime 75
 #fatiguecost 20
@@ -136324,10 +136329,10 @@ Swamp Effect: Defense negates or Earth Grip Str +DRN vs 23 to get free for non-f
 #effect 142
 #nreff 1
 #aoe 1
-#damage 1
+#damage 3
 #range 3
-#casttime 100
-#fatiguecost 10
+#casttime 50
+#fatiguecost 5
 #explspr 10119
 #sound 21
 #spec 128
@@ -136842,10 +136847,24 @@ Swamp Effect: Defense negates or Earth Grip Str +DRN vs 23 to get free for non-f
 #provrange 3
 #end
 
+#selectspell 4413 -- Astral Barrier nextspell, must be defined before it
+#name "Astral Barrier Fatigue"
+#school -1
+#researchlevel 0
+#effect 3 -- Fatigue
+#damage 10
+#nreff 1
+#range 0
+#aoe 666 -- whole battlefield; 1 only hits the caster's own square
+#spec 8933512  -- Demons only, AN, ignores shields, MR negates, UWOK
+#fatiguecost 0
+#explspr -1
+#end
+
 #selectspell 2174
 #name "Astral Barrier"
 #descr "The caster creates a magical barrier weakening the local connection between the mortal sphere and the lower realms. Demonic creatures will begin to weaken and may become unconscious unless they can pierce the barrier and draw strength from the infernal planes once more. The duration of the weakening depends on the magic resistance of the targets."
-#details "Demons gain 2d8 fatigue each turn. MR +DRN vs 22 ends the effect."
+#details "Demons take 10 fatigue (magic resistance negates), then gain 2d8 fatigue each turn. MR +DRN vs 22 ends the effect."
 #school 5
 #researchlevel 7
 #path 0 4
@@ -136858,6 +136877,7 @@ Swamp Effect: Defense negates or Earth Grip Str +DRN vs 23 to get free for non-f
 #fatiguecost 200
 #explspr 10250
 #sound 23
+#nextspell 4413 -- Astral Barrier Fatigue
 #end
 
 #selectspell 2178
@@ -137156,11 +137176,11 @@ Requires a Ring of Returning equipped to the recipient."
 #effect 4  -- fear
 #damage 2
 #aoe 15
-#range 0
+#range 3
 #flightspr -1
 #explspr 10121  -- Colourful Mist
 #sound 23
-#fatiguecost 40
+#fatiguecost 30 -- 40 -> 30
 #casttime 100
 #reqspellsinger
 #spec 546181248  -- AN, MR Neg, Enemies Only, No effect on Mindless/Undead/Lifeless, UW OK
@@ -137177,11 +137197,11 @@ Requires a Ring of Returning equipped to the recipient."
 #effect 11
 #damage 17179869184  -- Confusion
 #aoe 25
-#range 2
+#range 3 -- 2 -> 3
 #flightspr -1
 #explspr 10121  -- Colourful Mist
 #sound 23
-#fatiguecost 60
+#fatiguecost 50 -- 60 -> 50
 #casttime 100
 #reqspellsinger
 #spec 546181248  -- AN, MR Neg, Enemies Only, No effect on Mindless/Undead/Lifeless, UW OK
@@ -137529,11 +137549,11 @@ Restore order to the world, return the dead to their rest, and end this terrible
 #effect 11
 #damage 1024  -- Sleep
 #aoe 15
-#range 0
+#range 3
 #flightspr -1
 #explspr 10121  -- Colourful Mist
 #sound 44
-#fatiguecost 40
+#fatiguecost 30 -- 40 -> 30
 #casttime 100
 #reqspellsinger
 #spec 546181248  -- AN, MR Neg, No effect on friendlies or Mindless/Undead/Lifeless, UW OK
@@ -137560,7 +137580,7 @@ Restore order to the world, return the dead to their rest, and end this terrible
 #effect 13  -- Heal
 #damage 3
 #aoe 20
-#range 0
+#range 3 -- 0 -> 3
 #flightspr -1
 #explspr 10121  -- Colourful Mist
 #sound 44
@@ -139815,6 +139835,7 @@ Restore order to the world, return the dead to their rest, and end this terrible
 #school -1
 #researchlevel 0
 #aoe 1
+#spec 278560 -- Fire, ignores shields, enemies only
 #fatiguecost 1
 #end
 
@@ -139827,7 +139848,7 @@ Restore order to the world, return the dead to their rest, and end this terrible
 #pathlevel 0 1
 #path 1 0
 #pathlevel 1 1
-#spec 70368744194048  -- Flyers immune, enemies only, ignores shields
+#spec 70368744456192  -- Flyers immune, enemies only, ignores shields
 #restricted 95 -- LA Arco
 #nextspell 2418
 #end
@@ -142700,7 +142721,7 @@ Marverni: Collect 3d6 Blood Slaves per month. 1d6 Wicker Men spawn in friendly t
 #pathlevel 0 1
 #path 1 0
 #pathlevel 1 1
-#spec 70368744194048  -- Flyers immune, enemies only, ignores shields
+#spec 70368744456192  -- Flyers immune, enemies only, ignores shields
 #restricted 16 -- EA Abysia
 #restricted 63 -- MA Abysia
 #nextspell 2418
@@ -145320,8 +145341,8 @@ Defeat Surtr and put a halt to the end times, before the world is reduced to a s
 #school 4
 #path 0 7
 #pathlevel 0 2
-#fatiguecost 5
-#range 10
+#fatiguecost 30 -- 20 -> 30
+#range 3 -- 10 -> 3
 #aoe 15
 #restricted 115 -- LA Midgard
 #spec 17592195367040 -- AN, ignore shields, MRNH, mindless/friendly/undead immune
@@ -145336,9 +145357,9 @@ Defeat Surtr and put a halt to the end times, before the world is reduced to a s
 #researchlevel 3
 #school 4
 #pathlevel 0 2
-#fatiguecost 80
+#fatiguecost 60 -- 80 -> 60
 #aoe 25
-#range 0
+#range 3 -- 0 -> 3
 #restricted 115 -- LA Midgard
 #reqspellsinger
 #end
@@ -145356,7 +145377,7 @@ Defeat Surtr and put a halt to the end times, before the world is reduced to a s
 #aoe 50
 #damage 343597383680  -- Slashing & Piercing resistance
 #spec 12599296  -- Ignores shields, Friendlies only, Use UW
-#range 0
+#range 3 -- 0 -> 3
 #restricted 115 -- LA Midgard
 #reqspellsinger
 #end
@@ -146909,6 +146930,7 @@ Defeat Surtr and put a halt to the end times, before the world is reduced to a s
 #path 0 8
 #effect 116
 #damage 1
+#range 2
 #spec 4398058045568  -- Armor negating, Def negates, Affects according to size, can use UW
 #restricted 17 -- Hinnom
 #restricted 107 -- Gath
@@ -157231,6 +157253,12 @@ All effects scale with friendly Dominion."
 #end
 
 
+#selectspell 3798 -- Ignite Souls nextspell, whole army
+#copyspell 3786 -- Cold Resistance
+#aoe 666
+#spec 12730496  -- Same as Ignite Souls, mindless immune
+#end
+
 #selectspell 3799
 #name "Ignite Souls"
 #descr "The caster ignites the souls of all friendly soldiers, wreathing them in protective flames. Anyone trying to strike those protected by the flames in melee combat will be burned by the Fire Shield first, however friendly mindless units will be unaffected."
@@ -157248,7 +157276,7 @@ All effects scale with friendly Dominion."
 #sound 16  -- Fire
 #fatiguecost 200
 #spec 12730496  -- Ignore shields & armor, friendlies only, mindless immune, UWOK
-#nextspell 3786 -- cold res
+#nextspell 3798 -- cold res
 #end
 
 #selectspell 3800 -- Summon Incubus
@@ -158541,7 +158569,7 @@ Underwater: AoE 25" -- at least, a number close to 25, but probably bigger
 #damage 4
 #aoe 0
 #range 0
-#spec 70368790315136
+#spec 46137472 -- Must affect floaters, the main spell makes them float first
 #end
 
 #selectspell 3892 -- Fishfins nextspell
@@ -158550,13 +158578,13 @@ Underwater: AoE 25" -- at least, a number close to 25, but probably bigger
 #effect 23
 #damage 4
 #aoe 1
-#spec 70368790315136
+#spec 46137472 -- Must affect floaters, the main spell makes them float first
 #end
 
 #selectspell 3893 -- Fishfins
 #copyspell 768 -- Personal Barkskin
 #name "Fish-fins"
-#descr "The caster alters their body to allow them to swim in the water like a fish. This spell has no effect on those that can already float."
+#descr "The caster alters their body to allow them to swim in the water like a fish. Creatures that can already swim become faster."
 #details "Floating units cannot be targeted by some spells like earth grip or earthquakes. Movement speed increased by 50%."
 #path 0 6 -- Nature
 #school 1 -- Alt
@@ -158573,7 +158601,7 @@ Underwater: AoE 25" -- at least, a number close to 25, but probably bigger
 #selectspell 3894 -- Gift of Fishfins
 #copyspell "Tangle Vines"
 #name "Gift of Fish-fins"
-#descr "The caster alters the bodys of a group of soldiers to allow them to swim in the water like a fish. This spell has no effect on those that can already float."
+#descr "The caster alters the bodys of a group of soldiers to allow them to swim in the water like a fish. Creatures that can already swim become faster."
 #details "Floating units cannot be targeted by some spells like earth grip or earthquakes. Movement speed increased by 50%."
 #path 0 6 -- Nature
 #pathlevel 0 1
@@ -158590,7 +158618,7 @@ Underwater: AoE 25" -- at least, a number close to 25, but probably bigger
 #selectspell 3895 -- Fishfinnned Warriors
 #copyspell "Tangle Vines"
 #name "Fish-finned Warriors"
-#descr "The caster alters the bodys of a whole battalion of soldiers to allow them to swim in the water like a fish. This spell has no effect on those that can already float."
+#descr "The caster alters the bodys of a whole battalion of soldiers to allow them to swim in the water like a fish. Creatures that can already swim become faster."
 #details "Floating units cannot be targeted by some spells like earth grip or earthquakes. Movement speed increased by 50%."
 #path 0 6 -- Nature
 #pathlevel 0 2
@@ -158606,10 +158634,15 @@ Underwater: AoE 25" -- at least, a number close to 25, but probably bigger
 #end
 
 
+#selectspell 3861 -- Fish-finned Army nextspell, whole army
+#copyspell 3892 -- Fish-fins Speed
+#aoe 666
+#end
+
 #selectspell 3896 -- Fishfinnned Army
 #copyspell "Tangle Vines"
 #name "Fish-finned Army"
-#descr "The caster alters the bodys of an entire army to allow them to swim in the water like a fish. This spell has no effect on those that can already float."
+#descr "The caster alters the bodys of an entire army to allow them to swim in the water like a fish. Creatures that can already swim become faster."
 #details "Floating units cannot be targeted by some spells like earth grip or earthquakes. Movement speed increased by 50%."
 #path 0 6 -- Nature
 #pathlevel 0 3
@@ -158621,7 +158654,7 @@ Underwater: AoE 25" -- at least, a number close to 25, but probably bigger
 #effect 10
 #damage 4503599627370496 -- Levitate
 #spec 70368790315136
-#nextspell 3892
+#nextspell 3861
 #end
 
 #selectspell 3897 -- Summon Sea Monster
@@ -158647,7 +158680,7 @@ Underwater: AoE 25" -- at least, a number close to 25, but probably bigger
 #descr "The caster attempts to dispel all illusions and phantasms on the battlefield."
 #school -1
 #path 0 4 -- S
-#pathlevel 0 4
+#pathlevel 0 3
 #path 1 7 -- G
 #pathlevel 1 1
 #fatiguecost 100
@@ -158663,7 +158696,7 @@ Underwater: AoE 25" -- at least, a number close to 25, but probably bigger
 #school 5
 #researchlevel 6
 #path 0 4 -- S
-#pathlevel 0 4
+#pathlevel 0 3
 #path 1 7 -- G
 #pathlevel 1 1
 #damage 144 -- pillar of truths
@@ -165604,7 +165637,7 @@ This spell may only target friendly provinces."
 #researchlevel 7
 #path 0 3
 #pathlevel 0 4
-#fatiguecost 40
+#fatiguecost 100 -- 1 earth gem
 #range 5010 --30+
 #aoe 4004 -- 20++++
 #spec 8540288 -- AN, MRN, UWOK, mindless immune.
@@ -166741,6 +166774,14 @@ This spell may only target friendly provinces."
 #damage 13
 #end
 
+#selectspell 372 -- Unholy Command (MA Ermor, MA Sceleria)
+#aoe 1 -- one unit -> one square
+#end
+
+#selectspell 403 -- Unholy Command (LA Lemuria)
+#aoe 1 -- one unit -> one square
+#end
+
 #selectspell 448 -- Holy Pyre
 #descr "The Holy Pyre ignites it's targets with a holy flame. This flame is made of pure holy energy and cannot be resisted by normal fire resistance, and does increased damage to undead and demons."
 #damage 1008 -- 10+
@@ -167526,6 +167567,8 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 
 #selectspell 648 -- Fire Blast
 #notfornation 16 -- EA Abysia
+#notfornation 63 -- MA Abysia
+#notfornation 104 -- LA Abysia
 #researchlevel 1
 #end
 
@@ -167540,8 +167583,18 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 #precision 5
 #end
 
+#selectspell 4412 -- Burn effect of Solar Rays, must be defined before it
+#copyspell 804 -- Combustion
+#name "Sunfire"
+#school -1
+#researchlevel 0
+#aoe 3
+#spec 268714024 -- Undead only, fire, ignore shields, enemies only
+#end
+
 #selectspell 655 -- Solar Rays
 #damage 1012
+#nextspell 4412 -- Sunfire
 #end
 
 #selectspell 656 -- Web
@@ -168332,6 +168385,12 @@ The Hashmalim can proselytize the faithless, teaching them of the true God, and 
 
 #selectspell 1198 -- Earthquake Warriors
 #aoe 4004 -- 20+4
+#end
+
+#selectspell 894 -- All-consuming Pyre
+#descr "The caster erupts in a pyre of white-hot flames, incinerating everyone and everything in a large area around him. Armor offers little protection against the flames."
+#range 3 -- 0 -> 3
+#pathlevel 0 4 -- 5 -> 4
 #end
 
 #selectspell 899 -- Iron Warriors
@@ -170287,6 +170346,7 @@ Floating units cannot be targeted by some spells like earth grip or earthquakes.
 
 #selectspell 4215 -- Bloodletting clone
 #copyspell 1411
+#fatiguecost 300 -- 3 blood slaves
 #effect 133
 #damage 354 -- Ench154 -- Bloodletting
 #spec 0
