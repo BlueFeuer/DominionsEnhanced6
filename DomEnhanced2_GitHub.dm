@@ -54965,6 +54965,13 @@ Cost 56 RP."
 #armor 158 -- Robes
 #end
 
+#newmonster 9039 -- la ctis heavy
+#copystats 165 -- C'tissian Heavy Infantry
+#spr1 "vanilla/lactisheavy1.tga"
+#spr2 "vanilla/lactisheavy2.tga"
+#wastesurvival
+#end
+
 #newmonster 9061 -- la ctis light
 #copystats 167
 #spr1 "vanilla/lactislight1.tga"
@@ -94239,13 +94246,6 @@ Like all Aboleths, he can travel on land, but doing so will dry out their skin, 
 #selectmonster 3855 -- la ctis halb
 #spr1 "vanilla/lactishalb1.tga"
 #spr2 "vanilla/lactishalb2.tga"
-#wastesurvival
-#end
-
-#newmonster 9039 -- la ctis heavy
-#copystats 165 -- C'tissian Heavy Infantry
-#spr1 "vanilla/lactisheavy1.tga"
-#spr2 "vanilla/lactisheavy2.tga"
 #wastesurvival
 #end
 
@@ -165926,6 +165926,62 @@ This spell may only target friendly provinces."
 #spec 74766801174592 -- AP, nonmagic, UWOK, sizeneg, no fliers
 #end
 
+#selectspell 4441 -- Opposition of Astral
+#copyspell 725 -- Elemental Opposition of Fire
+#name "Opposition of Astral"
+#descr "The caster channels a vast amount of Glamour Arcana backed by the solidifying presence of Earth to give it substance to counter the effects of all Global Astral Enchantments. The gems spent, in excess of the cost to cast the spell, is compared to the gems used to overcast each of the Global Enchantments. If the Opposition matches any of the Globals, that Global is dispelled."
+#school 5 -- Thaumaturgy
+#researchlevel 6
+#path 0 7 -- Glamour
+#pathlevel 0 4
+#path 1 3 -- Earth
+#pathlevel 1 3
+#damage 4 -- dispels Astral globals
+#fatiguecost 4000
+#end
+
+#selectspell 4442 -- Opposition of Death
+#copyspell 725 -- Elemental Opposition of Fire
+#name "Opposition of Death"
+#descr "The caster channels a vast amount of Nature Arcana, backed by the life-giving forces of Water to counter the effects of all Global Death Enchantments. The gems spent, in excess of the cost to cast the spell, is compared to the gems used to overcast each of the Global Enchantments. If the Opposition matches any of the Globals, that Global is dispelled."
+#school 5 -- Thaumaturgy
+#researchlevel 6
+#path 0 6 -- Nature
+#pathlevel 0 4
+#path 1 2 -- Water
+#pathlevel 1 3
+#damage 5 -- dispels Death globals
+#fatiguecost 4000
+#end
+
+#selectspell 4443 -- Opposition of Nature
+#copyspell 725 -- Elemental Opposition of Fire
+#name "Opposition of Nature"
+#descr "The caster channels a vast amount of Death Arcana, backed by the destructive forces of Fire to counter the effects of all Global Nature Enchantments. The gems spent, in excess of the cost to cast the spell, is compared to the gems used to overcast each of the Global Enchantments. If the Opposition matches any of the Globals, that Global is dispelled."
+#school 5 -- Thaumaturgy
+#researchlevel 6
+#path 0 5 -- Death
+#pathlevel 0 4
+#path 1 0 -- Fire
+#pathlevel 1 3
+#damage 6 -- dispels Nature globals
+#fatiguecost 4000
+#end
+
+#selectspell 4444 -- Opposition of Glamour
+#copyspell 725 -- Elemental Opposition of Fire
+#name "Opposition of Glamour"
+#descr "The caster channels a vast amount of Astral Arcana, backed by the ever-scouring forces of Air to counter the effects of all Global Glamour Enchantments. The gems spent, in excess of the cost to cast the spell, is compared to the gems used to overcast each of the Global Enchantments. If the Opposition matches any of the Globals, that Global is dispelled."
+#school 5 -- Thaumaturgy
+#researchlevel 6
+#path 0 4 -- Astral
+#pathlevel 0 4
+#path 1 1 -- Air
+#pathlevel 1 3
+#damage 7 -- dispels Glamour globals
+#fatiguecost 4000
+#end
+
 
 -- END OF NEW SPELLS
 
@@ -169786,6 +169842,7 @@ Floating units cannot be targeted by some spells like earth grip or earthquakes.
 #end
 
 #selectspell 727 -- Elemental Opposition of Air
+#descr "The caster channels vast amounts of Earth Arcana against all active Global Air Enchantments to simultaneously dispel them. The gems spent, in excess of the cost to cast the spell, is compared to the gems used to overcast each of the Global Enchantments. If the Opposition matches any of the Globals, that Global is dispelled."
 #fatiguecost 4000
 #researchlevel 6
 #end
