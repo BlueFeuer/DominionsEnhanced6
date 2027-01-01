@@ -26197,7 +26197,7 @@ The Pantokrator beheld this slight, and called Iblis sinner, and banished him to
 #saltvul 1
 #amphibian
 #neednoteat
-#floating
+#float
 #mr 15
 #mor 18
 #weapon 202
@@ -43083,7 +43083,7 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #skirmisher 1
 #ressize 2
 #rcost 1
-#itemslots 860165 -- No Feet
+#itemslots 860678 -- No Feet
 #weapon 357  -- Light Lance
 #armor 120  -- Leather Cap
 #armor 2  -- Shield
@@ -43477,7 +43477,7 @@ Eventually Tiamat was cut asunder and her children scattered to the four corners
 #magicskill 9 1
 #holy
 #spiritsight
-#itemslots 860165 -- No Feet
+#itemslots 860678 -- No Feet
 #custommagic 13312 100  -- 100% EDN
 #custommagic 13312 50  -- 100% EDN
 #weapon 7  -- Quarterstaff
@@ -68318,7 +68318,7 @@ Boost all paths except blood by +1. Becomes a Yar Bori upon death or after two s
 #armor "Lifidi Barding" 
 #animal
 #holy
-#itemslots 17309696
+#itemslots 1 -- barding only
 #nametype 144
 #noleader
 #end
@@ -68363,7 +68363,7 @@ Boost all paths except blood by +1. Becomes a Yar Bori upon death or after two s
 #animal
 #holy
 #lizard -- Quadruped bugged
-#itemslots 17309696
+#itemslots 1 -- barding only
 #nametype 144
 #noleader
 #end
@@ -138485,7 +138485,7 @@ Restore order to the world, return the dead to their rest, and end this terrible
 #school -1
 #researchlevel 0
 #effect 10042
-#damage 285 -- Ench85 -- Cleanse Well of Pestilence
+#damage 46 -- Cleanse Well of Pestilence
 #fatiguecost 0
 #nreff 1
 #nextspell 3709
