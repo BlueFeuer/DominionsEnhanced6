@@ -190485,6 +190485,7 @@ Creatures have emerged from the deep to attack this coastal province!"
 #newevent -- capricornus
 #rarity 5
 #req_targmnr 8609 -- capricornus
+#req_targforeignok
 #nation 0
 #assassin 8611
 #req_land 0
@@ -190498,6 +190499,7 @@ Creatures have emerged from the deep to attack this coastal province!"
 #newevent -- capricornus
 #rarity 5
 #req_targmnr 8609 -- capricornus
+#req_targforeignok
 #nation 0
 #assassin 8611
 #req_land 0
@@ -190511,6 +190513,7 @@ Creatures have emerged from the deep to attack this coastal province!"
 #newevent -- capricornus
 #rarity 5
 #req_targmnr 8609 -- capricornus
+#req_targforeignok
 #nation 0
 #assassin 8611
 #req_land 0
@@ -190524,6 +190527,7 @@ Creatures have emerged from the deep to attack this coastal province!"
 #newevent -- capricornus
 #rarity 5
 #req_targmnr 8609 -- capricornus
+#req_targforeignok
 #nation 0
 #assassin 8611
 #req_land 0
@@ -190537,6 +190541,7 @@ Creatures have emerged from the deep to attack this coastal province!"
 #newevent -- capricornus
 #rarity 5
 #req_targmnr 8609 -- capricornus
+#req_targforeignok
 #nation 0
 #assassin 8611
 #req_land 0
