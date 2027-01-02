@@ -5003,6 +5003,10 @@
 #att 2
 #end
 
+#selectweapon 761 -- Throw Salt
+#dmg 3
+#end
+
 #selectweapon 794 -- Imagined Wound
 #clear
 #name "Imagined Wound"
@@ -172605,7 +172609,7 @@ This item is unique. Only one can exist at a time."
 #type 8
 #mainpath 6
 #mainlevel 2
-#itemcost1 -50 -- 5 gems
+#itemcost1 -30 -- 7 gems
 #secondarypath 4
 #secondarylevel 1
 #batstartsum1 7589 -- Nymph of Gaia
