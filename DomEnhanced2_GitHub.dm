@@ -148649,17 +148649,28 @@ Defeat Surtr and put a halt to the end times, before the world is reduced to a s
 #pathlevel 0 3
 #pathlevel 1 1
 #nreff 1
-#effect 108
+#effect 66 -- Paralyze. The AI casts it even when far ahead, which effect 108 isn't. The banishment is spell 3034
 #range 30
 #precision 100
 #sound 28
 #flightspr -1
 #explspr 10200
-#damage -11
+#damage 9042 -- as Paralyze
 #fatiguecost 50
-#spec 9437312  -- AN, Def Negates, UW ok
+#spec 1152921504616284288 -- AN, Def Negates, UW ok, Extra effect on damage (fires 3034)
+#aispellmod 1000
 #restricted 89
 #restricted 127
+#end
+
+#selectspell 3034 -- Extra effect of Dimensional Shambler, must stay at 3033 + 1
+#name "Dragged into the Void"
+#school -1
+#researchlevel 0
+#effect 108
+#damage -11 -- The Void
+#nreff 1
+#spec 8388736 -- AN, UW ok
 #end
 
 #selectspell 3036
@@ -157151,27 +157162,10 @@ All effects scale with friendly Dominion."
 
 
 
-#selectspell 3786
-#name "Cold Resistance"
-#descr "Cold resist for Inferno Warriors."
-#school -1
-#researchlevel 1
-#path 0 0
-#pathlevel 0 0
-#effect 10
-#damage 4096  -- Cold Resistance
-#spec 4210688  -- Friendlies only, ignores Shields
-#range 10
-#precision 0
-#aoe 1
-#nreff 1
-#fatiguecost 0
-#end
-
 #selectspell 3787
 #name "Inferno Warriors"
-#descr "The caster extends their hand and a torrent of fire erupts over a group of friendly soldiers. This causes them to burst into flames, however they miraculously remain unharmed. The flames surrounding them will burn enemies that get too close, and the heat will protect them from ice and cold used against them."
-#details "Fire dmg: 9 AP fire dmg (reduced by weapon length), Cold Resistance +5"
+#descr "The caster extends their hand and a torrent of fire erupts over a group of friendly soldiers. This causes them to burst into flames, however they miraculously remain unharmed. The flames surrounding them will burn enemies that get too close."
+#details "Fire dmg: 9 AP fire dmg (reduced by weapon length)"
 #school 4
 #researchlevel 7
 #path 0 0
@@ -157186,7 +157180,6 @@ All effects scale with friendly Dominion."
 #aoe 4008 -- 20+4
 #nreff 1
 #fatiguecost 100
-#nextspell 3786
 #end
 
 #selectspell 3792
@@ -157253,16 +157246,10 @@ All effects scale with friendly Dominion."
 #end
 
 
-#selectspell 3798 -- Ignite Souls nextspell, whole army
-#copyspell 3786 -- Cold Resistance
-#aoe 666
-#spec 12730496  -- Same as Ignite Souls, mindless immune
-#end
-
 #selectspell 3799
 #name "Ignite Souls"
 #descr "The caster ignites the souls of all friendly soldiers, wreathing them in protective flames. Anyone trying to strike those protected by the flames in melee combat will be burned by the Fire Shield first, however friendly mindless units will be unaffected."
-#details "Fire dmg: 9 AP fire dmg (reduced by weapon length), Cold Resistance +5"
+#details "Fire dmg: 9 AP fire dmg (reduced by weapon length)"
 #school 4
 #researchlevel 8
 #path 0 0
@@ -157276,7 +157263,6 @@ All effects scale with friendly Dominion."
 #sound 16  -- Fire
 #fatiguecost 200
 #spec 12730496  -- Ignore shields & armor, friendlies only, mindless immune, UWOK
-#nextspell 3798 -- cold res
 #end
 
 #selectspell 3800 -- Summon Incubus
@@ -160049,7 +160035,7 @@ This Great Prayer is in the path of Blood, and may be extra potent depending on 
 #path 0 0
 #pathlevel 0 1
 #range 10
-#aoe 1
+#aoe 666
 #ainocast 1
 #effect 23
 #damage 256 -- wind guide
@@ -160064,7 +160050,7 @@ This Great Prayer is in the path of Blood, and may be extra potent depending on 
 #path 0 0
 #pathlevel 0 1
 #range 10
-#aoe 1
+#aoe 666
 #ainocast 1
 #effect 10
 #damage 1024 -- 5fr
@@ -162611,14 +162597,17 @@ Applies the effects of Holy Avenger to the caster"
 #spec 34368147456 -- UWOK, MRN, Ignore Shields, Bypass mirror image
 #end
 
-#selectspell 4174 -- Confusion
-#copyspell 44 -- Extra Cripple
-#name "Directionless"
-#effect 11
-#damage 17179869184 -- Confusion
+#selectspell 4445 -- Banishment of Into Thin Air
+#name "Lost in Dreams"
+#school -1
+#researchlevel 0
+#effect 108
+#damage -9
 #aoe 0
-#spec 34368147456 -- UWOK, MRN, Ignore Shields, Bypass mirror image
-#nextspell 4117
+#nreff 1
+#precision 100
+#spec 34368147456 -- MRN, Ignore Shield, Bypass Mirror Image, UWOK
+#nextspell 4117 -- A New Place
 #end
 
 #selectspell 4175 -- Into Thin Air
@@ -162634,11 +162623,12 @@ Applies the effects of Holy Avenger to the caster"
 #pathlevel 1 1
 #precision 100
 #aoe 0
-#effect 108
-#damage -9
+#effect 11 -- The AI casts it even when far ahead, which effect 108 isn't. The banishment is spell 4445
+#damage 17179869184 -- Confusion
 #fatiguecost 20
 #spec 34368147456 -- MRN, Ignore Shield, Bypass Mirror Image, UWOK
-#nextspell 4174 -- Lack of Direction
+#nextspell 4445 -- Lost in Dreams
+#aispellmod 1000
 #end
 
 
@@ -164774,7 +164764,7 @@ Incompatible with other Constellations, and Light of the Northern Star when cast
 #copyspell 19 -- Fire Resistance
 #name "Aries Resistance"
 #descr "."
-#aoe 1
+#aoe 666
 #researchlevel -1
 #school -1
 #path 0 4
@@ -176006,7 +175996,7 @@ This item is unique. Only one can exist at a time."
 
 #selectitem 242 -- Gossamer Gown
 #itemcost1 -40
-#awe 7
+#awe 3
 #end
 
 #selectitem 251 -- Robe of the Sea
